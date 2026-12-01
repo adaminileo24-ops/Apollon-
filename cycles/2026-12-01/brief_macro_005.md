@@ -1,6 +1,6 @@
-# BRIEF MACRO n° 005 — arrêté au 2026-11-27
+# BRIEF MACRO n° 005 — arrêté au 2026-11-30
 
-*Produit par `apollon_macro.py` le 2026-12-01T09:05:36+00:00. Aucune valeur de ce document n'est saisie à la main : chacune porte sa série, sa date et sa profondeur. Bloc à copier tel quel.*
+*Produit par `apollon_macro.py` le 2026-12-01T23:52:36+00:00. Aucune valeur de ce document n'est saisie à la main : chacune porte sa série, sa date et sa profondeur. Bloc à copier tel quel.*
 
 **Grille de scénarios (R-029, §11), déclarée avant toute lecture de données et empreintée :** `[-2.0, -1.0, -0.5, 0.0, 0.5, 1.0, 2.0]` · empreinte SHA-256 `6aaeb3863c875923…` · symétrique : True · horizon 60 séances (3 mois pour les séries mensuelles).
 
@@ -12,7 +12,7 @@
 
 **Abstention. Aucune thèse ne survit.** Ce n'est pas un silence : c'est un résultat, produit par le même portier que celui qui aurait admis une thèse. Le détail des échecs, critère par critère, figure au §6. La Section Macro ne transmet rien à la Section Risque ce cycle.
 
-**Position détenue (contrôle 9, E-020) — 100 % cash, testée sur la même grille.** Espérance excédentaire du cash : +0.000 % de NAV. Référence 60/40 : +1.263 % (hors dérive : -0.211 %). **Écart du cash contre la référence : -1.263 % de NAV** sur 60 séances.
+**Position détenue (contrôle 9, E-020) — 100 % cash, testée sur la même grille.** Espérance excédentaire du cash : +0.000 % de NAV. Référence 60/40 : +1.257 % (hors dérive : -0.215 %). **Écart du cash contre la référence : -1.257 % de NAV** sur 60 séances.
 
 ---
 
@@ -28,32 +28,32 @@ Toutes les valeurs sont des FAITS lus dans le dépôt. Le retard est compté en 
 
 | série | rôle déclaré | valeur | date | retard | n obs | profondeur | pct 1 an | pct 5 ans | pct complet |
 |---|---|---:|---|---:|---:|---:|---:|---:|---:|
-| BAMLC0A0CM | risque_credit_ig | 0.97 | 2026-11-27 | 0 | 783 | 2.99 ans | 98.4 | REFUSÉ (insuffisante, -38 %) | 85.2 |
-| BAMLH0A0HYM2 | risque_credit_hy | 3.68 | 2026-11-27 | 0 | 784 | 2.99 ans | 98.4 | REFUSÉ (insuffisante, -38 %) | 95.4 |
-| CPIAUCSL | inflation_globale | 337.5 | 2026-10-01 | 57 | 118 | 9.83 ans | 100.0 | 100.0 | 100.0 |
-| CPILFESL | inflation_sous_jacente | 339.9 | 2026-10-01 | 57 | 118 | 9.83 ans | 100.0 | 100.0 | 100.0 |
-| DCOILBRENTEU | prix_energie | 91.8 | 2026-11-24 | 3 | 2529 | 9.97 ans | 44.4 | 72.7 | 86.4 |
-| DCOILWTICO | prix_energie_wti | 82.24 | 2026-11-24 | 3 | 2494 | 9.97 ans | 38.9 | 63.7 | 81.1 |
-| DEXJPUS | devise_usdjpy | 159.3 | 2026-11-23 | 4 | 2489 | 9.97 ans | 70.6 | 93.1 | 96.5 |
-| DEXUSEU | devise_eurusd | 1.089 | 2026-11-23 | 4 | 2489 | 9.97 ans | 0.4 | 46.3 | 29.1 |
-| DFF | politique_monetaire | 3.88 | 2026-11-27 | 0 | 3647 | 9.98 ans | 100.0 | 30.2 | 70.9 |
-| DFII10 | taux_reel_10a | 2.79 | 2026-11-27 | 0 | 2495 | 9.98 ans | 91.7 | 98.3 | 99.2 |
-| DGS10 | taux_nominal_10a | 4.94 | 2026-11-27 | 0 | 2495 | 9.98 ans | 83.3 | 96.5 | 98.2 |
-| DGS2 | taux_nominal_2a | 4.69 | 2026-11-27 | 0 | 2495 | 9.98 ans | 87.3 | 82.5 | 91.1 |
-| DGS30 | taux_nominal_30a | 5.33 | 2026-11-27 | 0 | 2495 | 9.98 ans | 86.5 | 97.3 | 98.6 |
-| DTWEXBGS | dollar_large | 124 | 2026-11-27 | 0 | 2490 | 9.98 ans | 98.8 | 85.2 | 92.2 |
-| INDPRO | activite_industrielle | 102.2 | 2026-10-01 | 57 | 119 | 9.83 ans | 91.7 | 98.3 | 94.1 |
-| NASDAQ100 | prix_actions_tech | 2.673e+04 | 2026-11-27 | 0 | 2510 | 9.98 ans | 41.7 | 88.3 | 94.1 |
-| OVXCLS | volatilite_implicite_petrole | 45.86 | 2026-11-27 | 0 | 2511 | 9.98 ans | 20.6 | 63.7 | 75.0 |
-| PAYEMS | emploi | 1.593e+05 | 2026-10-01 | 57 | 119 | 9.83 ans | 100.0 | 100.0 | 100.0 |
-| SP500 | prix_actions | 7297 | 2026-11-27 | 0 | 2509 | 9.98 ans | 46.0 | 89.2 | 94.6 |
-| T10Y2Y | pente_courbe | 0.25 | 2026-11-27 | 0 | 2495 | 9.98 ans | 2.8 | 55.0 | 40.5 |
-| T10YIE | point_mort_10a | 2.15 | 2026-11-27 | 0 | 2495 | 9.98 ans | 2.0 | 3.7 | 42.6 |
-| T5YIFR | point_mort_5a5a | 2.14 | 2026-11-27 | 0 | 2495 | 9.98 ans | 18.3 | 11.4 | 40.9 |
-| UNRATE | chomage | 4.1 | 2026-10-01 | 57 | 118 | 9.83 ans | 25.0 | 66.7 | 56.8 |
-| VIXCLS | volatilite_implicite | 23.81 | 2026-11-27 | 0 | 2543 | 9.98 ans | 88.1 | 81.7 | 82.2 |
-| VXDCLS | volatilite_implicite_dow | 19.87 | 2026-11-27 | 0 | 2512 | 9.98 ans | 85.7 | 77.1 | 74.3 |
-| VXVCLS | volatilite_implicite_3m | 23.82 | 2026-11-27 | 0 | 2509 | 9.98 ans | 87.3 | 74.7 | 75.6 |
+| BAMLC0A0CM | risque_credit_ig | 0.96 | 2026-11-30 | 0 | 783 | 2.99 ans | 97.6 | REFUSÉ (insuffisante, -38 %) | 83.7 |
+| BAMLH0A0HYM2 | risque_credit_hy | 3.6 | 2026-11-30 | 0 | 784 | 2.99 ans | 97.6 | REFUSÉ (insuffisante, -38 %) | 94.4 |
+| CPIAUCSL | inflation_globale | 337.5 | 2026-10-01 | 60 | 118 | 9.83 ans | 100.0 | 100.0 | 100.0 |
+| CPILFESL | inflation_sous_jacente | 339.9 | 2026-10-01 | 60 | 118 | 9.83 ans | 100.0 | 100.0 | 100.0 |
+| DCOILBRENTEU | prix_energie | 91.8 | 2026-11-24 | 4 | 2529 | 9.97 ans | 44.4 | 72.7 | 86.4 |
+| DCOILWTICO | prix_energie_wti | 82.24 | 2026-11-24 | 4 | 2494 | 9.97 ans | 38.9 | 63.7 | 81.1 |
+| DEXJPUS | devise_usdjpy | 159.3 | 2026-11-23 | 5 | 2489 | 9.97 ans | 70.6 | 93.1 | 96.5 |
+| DEXUSEU | devise_eurusd | 1.089 | 2026-11-23 | 5 | 2489 | 9.97 ans | 0.4 | 46.3 | 29.1 |
+| DFF | politique_monetaire | 3.89 | 2026-11-30 | 0 | 3650 | 9.99 ans | 100.0 | 31.5 | 71.2 |
+| DFII10 | taux_reel_10a | 2.78 | 2026-11-30 | 0 | 2496 | 9.98 ans | 90.5 | 98.1 | 99.0 |
+| DGS10 | taux_nominal_10a | 4.93 | 2026-11-30 | 0 | 2496 | 9.98 ans | 82.1 | 96.3 | 98.1 |
+| DGS2 | taux_nominal_2a | 4.74 | 2026-11-30 | 0 | 2496 | 9.98 ans | 89.3 | 85.7 | 92.8 |
+| DGS30 | taux_nominal_30a | 5.31 | 2026-11-30 | 0 | 2496 | 9.98 ans | 84.9 | 97.0 | 98.5 |
+| DTWEXBGS | dollar_large | 124 | 2026-11-27 | 1 | 2490 | 9.98 ans | 98.8 | 85.2 | 92.2 |
+| INDPRO | activite_industrielle | 102.2 | 2026-10-01 | 60 | 119 | 9.83 ans | 91.7 | 98.3 | 94.1 |
+| NASDAQ100 | prix_actions_tech | 2.707e+04 | 2026-11-30 | 0 | 2511 | 9.98 ans | 44.0 | 88.8 | 94.4 |
+| OVXCLS | volatilite_implicite_petrole | 43.45 | 2026-11-30 | 0 | 2512 | 9.98 ans | 16.7 | 58.6 | 71.3 |
+| PAYEMS | emploi | 1.593e+05 | 2026-10-01 | 60 | 119 | 9.83 ans | 100.0 | 100.0 | 100.0 |
+| SP500 | prix_actions | 7345 | 2026-11-30 | 0 | 2510 | 9.98 ans | 47.6 | 89.5 | 94.7 |
+| T10Y2Y | pente_courbe | 0.19 | 2026-11-30 | 0 | 2496 | 9.98 ans | 0.4 | 51.4 | 34.0 |
+| T10YIE | point_mort_10a | 2.15 | 2026-11-30 | 0 | 2496 | 9.98 ans | 2.4 | 3.8 | 42.6 |
+| T5YIFR | point_mort_5a5a | 2.13 | 2026-11-30 | 0 | 2496 | 9.98 ans | 15.9 | 9.9 | 39.3 |
+| UNRATE | chomage | 4.1 | 2026-10-01 | 60 | 118 | 9.83 ans | 25.0 | 66.7 | 56.8 |
+| VIXCLS | volatilite_implicite | 21.96 | 2026-11-30 | 0 | 2544 | 9.98 ans | 85.3 | 75.9 | 76.7 |
+| VXDCLS | volatilite_implicite_dow | 18.54 | 2026-11-30 | 0 | 2513 | 9.98 ans | 82.9 | 70.3 | 68.2 |
+| VXVCLS | volatilite_implicite_3m | 22.63 | 2026-11-30 | 0 | 2510 | 9.98 ans | 85.3 | 69.9 | 72.0 |
 
 **Couples obligatoires contrôlés :** CPIAUCSL/CPILFESL, DGS10/DFII10, DGS10/T10YIE, BAMLH0A0HYM2/BAMLC0A0CM, UNRATE/PAYEMS, VIXCLS/SP500 — 0 manquement(s).
 
@@ -65,22 +65,22 @@ Toutes les valeurs sont des FAITS lus dans le dépôt. Le retard est compté en 
 
 | identité | vérifiable | n dates | résidu absolu max | tolérance | vérifiée |
 |---|:---:|---:|---:|---:|:---:|
-| T10YIE = DGS10 - DFII10 | oui | 2495 | 0.0000 | 0.02 | OUI |
-| T10Y2Y = DGS10 - DGS2 | oui | 2495 | 0.0000 | 0.02 | OUI |
+| T10YIE = DGS10 - DFII10 | oui | 2496 | 0.0000 | 0.02 | OUI |
+| T10Y2Y = DGS10 - DGS2 | oui | 2496 | 0.0000 | 0.02 | OUI |
 
 **Redondances détectées (11) — deux séries liées ne comptent jamais pour deux confirmations indépendantes :**
 
 - identité comptable : T10YIE = DGS10 - DFII10 — T10YIE, DGS10, DFII10 (résidu max 0.0000)
 - identité comptable : T10Y2Y = DGS10 - DGS2 — T10Y2Y, DGS10, DGS2 (résidu max 0.0000)
-- corrélation des variations à 60 séances : BAMLC0A0CM / BAMLH0A0HYM2 = +0.938 sur 723 points (seuil 0.9)
-- corrélation des variations à 60 séances : DGS10 / DGS30 = +0.966 sur 2435 points (seuil 0.9)
+- corrélation des variations à 60 séances : BAMLC0A0CM / BAMLH0A0HYM2 = +0.937 sur 723 points (seuil 0.9)
+- corrélation des variations à 60 séances : DGS10 / DGS30 = +0.966 sur 2436 points (seuil 0.9)
 - corrélation des variations à 60 séances : INDPRO / PAYEMS = +0.916 sur 116 points (seuil 0.9)
 - corrélation des variations à 60 séances : INDPRO / UNRATE = -0.920 sur 115 points (seuil 0.9)
-- corrélation des variations à 60 séances : NASDAQ100 / SP500 = +0.904 sur 2449 points (seuil 0.9)
+- corrélation des variations à 60 séances : NASDAQ100 / SP500 = +0.904 sur 2450 points (seuil 0.9)
 - corrélation des variations à 60 séances : PAYEMS / UNRATE = -0.983 sur 115 points (seuil 0.9)
-- corrélation des variations à 60 séances : VIXCLS / VXDCLS = +0.929 sur 2449 points (seuil 0.9)
-- corrélation des variations à 60 séances : VIXCLS / VXVCLS = +0.958 sur 2449 points (seuil 0.9)
-- corrélation des variations à 60 séances : VXDCLS / VXVCLS = +0.933 sur 2449 points (seuil 0.9)
+- corrélation des variations à 60 séances : VIXCLS / VXDCLS = +0.929 sur 2450 points (seuil 0.9)
+- corrélation des variations à 60 séances : VIXCLS / VXVCLS = +0.958 sur 2450 points (seuil 0.9)
+- corrélation des variations à 60 séances : VXDCLS / VXVCLS = +0.933 sur 2450 points (seuil 0.9)
 
 ---
 
@@ -88,17 +88,17 @@ Toutes les valeurs sont des FAITS lus dans le dépôt. Le retard est compté en 
 
 σ est **mesuré** sur chaque série, jamais choisi. Les probabilités sont les **fréquences historiques** dans chaque bande, jamais un jugement. L'effectif de chaque bande est publié ; sous 20 observations la bande est déclarée NON ESTIMABLE. La colonne « emp./gauss. » est la double confrontation exigée par §11.5 : tout écart supérieur à un facteur 2 est déclaré (⚠).
 
-**BAMLH0A0HYM2** (niveau) — σ à 60 pas = **0.45964** · estimateurs croisés : racine-h 0.54266, blocs disjoints 0.73055 (écart relatif 58.9 %) · dérive d'échantillon -0.02785 (-0.06 σ) · 724 variations chevauchantes, 12 blocs indépendants · 2023-12-01 → 2026-11-27
+**BAMLH0A0HYM2** (niveau) — σ à 60 pas = **0.46042** · estimateurs croisés : racine-h 0.54277, blocs disjoints 0.68022 (écart relatif 47.7 %) · dérive d'échantillon -0.02569 (-0.06 σ) · 724 variations chevauchantes, 12 blocs indépendants · 2023-12-04 → 2026-11-30
 
 | kσ | borne basse | borne haute | n | n indép. | p empirique | p gaussienne | emp./gauss. | estimable |
 |---:|---:|---:|---:|---:|---:|---:|---:|:---:|
-| -2.0 | −∞ | -0.6895 | 35 | 1 | 0.0483 | 0.0668 | 0.72 | oui |
-| -1.0 | -0.6895 | -0.3447 | 94 | 2 | 0.1298 | 0.1598 | 0.81 | oui |
-| -0.5 | -0.3447 | -0.1149 | 194 | 3 | 0.2680 | 0.1747 | 1.53 | oui |
-| +0.0 | -0.1149 | +0.1149 | 195 | 3 | 0.2693 | 0.1974 | 1.36 | oui |
-| +0.5 | +0.1149 | +0.3447 | 83 | 1 | 0.1146 | 0.1747 | 0.66 | oui |
-| +1.0 | +0.3447 | +0.6895 | 81 | 1 | 0.1119 | 0.1598 | 0.70 | oui |
-| +2.0 | +0.6895 | +∞ | 42 | 1 | 0.0580 | 0.0668 | 0.87 | oui |
+| -2.0 | −∞ | -0.6906 | 34 | 1 | 0.0470 | 0.0668 | 0.70 | oui |
+| -1.0 | -0.6906 | -0.3453 | 94 | 2 | 0.1298 | 0.1598 | 0.81 | oui |
+| -0.5 | -0.3453 | -0.1151 | 194 | 3 | 0.2680 | 0.1747 | 1.53 | oui |
+| +0.0 | -0.1151 | +0.1151 | 195 | 3 | 0.2693 | 0.1974 | 1.36 | oui |
+| +0.5 | +0.1151 | +0.3453 | 83 | 1 | 0.1146 | 0.1747 | 0.66 | oui |
+| +1.0 | +0.3453 | +0.6906 | 81 | 1 | 0.1119 | 0.1598 | 0.70 | oui |
+| +2.0 | +0.6906 | +∞ | 43 | 1 | 0.0594 | 0.0668 | 0.89 | oui |
 
 **DCOILBRENTEU** (log) — σ à 60 pas = **0.24906** · estimateurs croisés : racine-h 0.25141, blocs disjoints 0.23003 (écart relatif 9.3 %) · dérive d'échantillon +0.01753 (+0.07 σ) · 2469 variations chevauchantes, 41 blocs indépendants · 2016-12-05 → 2026-11-24
 
@@ -138,41 +138,41 @@ Toutes les valeurs sont des FAITS lus dans le dépôt. Le retard est compté en 
 | +1.0 | +0.0258 | +0.0517 | 304 | 5 | 0.1252 | 0.1598 | 0.78 | oui |
 | +2.0 | +0.0517 | +∞ | 224 | 4 | 0.0922 | 0.0668 | 1.38 | oui |
 
-**DGS10** (niveau) — σ à 60 pas = **0.42171** · estimateurs croisés : racine-h 0.41565, blocs disjoints 0.40225 (écart relatif 4.8 %) · dérive d'échantillon +0.06362 (+0.15 σ) · 2435 variations chevauchantes, 41 blocs indépendants · 2016-12-05 → 2026-11-27
+**DGS10** (niveau) — σ à 60 pas = **0.42162** · estimateurs croisés : racine-h 0.41557, blocs disjoints 0.40225 (écart relatif 4.8 %) · dérive d'échantillon +0.06365 (+0.15 σ) · 2436 variations chevauchantes, 41 blocs indépendants · 2016-12-05 → 2026-11-30
 
 | kσ | borne basse | borne haute | n | n indép. | p empirique | p gaussienne | emp./gauss. | estimable |
 |---:|---:|---:|---:|---:|---:|---:|---:|:---:|
-| -2.0 | −∞ | -0.6326 | 123 | 2 | 0.0505 | 0.0668 | 0.76 | oui |
-| -1.0 | -0.6326 | -0.3163 | 284 | 5 | 0.1166 | 0.1598 | 0.73 | oui |
-| -0.5 | -0.3163 | -0.1054 | 371 | 6 | 0.1524 | 0.1747 | 0.87 | oui |
-| +0.0 | -0.1054 | +0.1054 | 520 | 9 | 0.2136 | 0.1974 | 1.08 | oui |
-| +0.5 | +0.1054 | +0.3163 | 561 | 9 | 0.2304 | 0.1747 | 1.32 | oui |
-| +1.0 | +0.3163 | +0.6326 | 375 | 6 | 0.1540 | 0.1598 | 0.96 | oui |
-| +2.0 | +0.6326 | +∞ | 201 | 3 | 0.0825 | 0.0668 | 1.24 | oui |
+| -2.0 | −∞ | -0.6324 | 123 | 2 | 0.0505 | 0.0668 | 0.76 | oui |
+| -1.0 | -0.6324 | -0.3162 | 284 | 5 | 0.1166 | 0.1598 | 0.73 | oui |
+| -0.5 | -0.3162 | -0.1054 | 371 | 6 | 0.1523 | 0.1747 | 0.87 | oui |
+| +0.0 | -0.1054 | +0.1054 | 520 | 9 | 0.2135 | 0.1974 | 1.08 | oui |
+| +0.5 | +0.1054 | +0.3162 | 562 | 9 | 0.2307 | 0.1747 | 1.32 | oui |
+| +1.0 | +0.3162 | +0.6324 | 375 | 6 | 0.1539 | 0.1598 | 0.96 | oui |
+| +2.0 | +0.6324 | +∞ | 201 | 3 | 0.0825 | 0.0668 | 1.24 | oui |
 
-**DGS2** (niveau) — σ à 60 pas = **0.49783** · estimateurs croisés : racine-h 0.42529, blocs disjoints 0.48391 (écart relatif 17.1 %) · dérive d'échantillon +0.08584 (+0.17 σ) · 2435 variations chevauchantes, 41 blocs indépendants · 2016-12-05 → 2026-11-27
-
-| kσ | borne basse | borne haute | n | n indép. | p empirique | p gaussienne | emp./gauss. | estimable |
-|---:|---:|---:|---:|---:|---:|---:|---:|:---:|
-| -2.0 | −∞ | -0.7467 | 115 | 2 | 0.0472 | 0.0668 | 0.71 | oui |
-| -1.0 | -0.7467 | -0.3734 | 228 | 4 | 0.0936 | 0.1598 | 0.59 | oui |
-| -0.5 | -0.3734 | -0.1245 | 323 | 5 | 0.1326 | 0.1747 | 0.76 | oui |
-| +0.0 | -0.1245 | +0.1245 | 734 | 12 | 0.3014 | 0.1974 | 1.53 | oui |
-| +0.5 | +0.1245 | +0.3734 | 462 | 8 | 0.1897 | 0.1747 | 1.09 | oui |
-| +1.0 | +0.3734 | +0.7467 | 372 | 6 | 0.1528 | 0.1598 | 0.96 | oui |
-| +2.0 | +0.7467 | +∞ | 201 | 3 | 0.0825 | 0.0668 | 1.24 | oui |
-
-**DGS30** (niveau) — σ à 60 pas = **0.36372** · estimateurs croisés : racine-h 0.39189, blocs disjoints 0.33941 (écart relatif 15.5 %) · dérive d'échantillon +0.05764 (+0.16 σ) · 2435 variations chevauchantes, 41 blocs indépendants · 2016-12-05 → 2026-11-27
+**DGS2** (niveau) — σ à 60 pas = **0.49775** · estimateurs croisés : racine-h 0.42527, blocs disjoints 0.48391 (écart relatif 17.0 %) · dérive d'échantillon +0.08594 (+0.17 σ) · 2436 variations chevauchantes, 41 blocs indépendants · 2016-12-05 → 2026-11-30
 
 | kσ | borne basse | borne haute | n | n indép. | p empirique | p gaussienne | emp./gauss. | estimable |
 |---:|---:|---:|---:|---:|---:|---:|---:|:---:|
-| -2.0 | −∞ | -0.5456 | 128 | 2 | 0.0526 | 0.0668 | 0.79 | oui |
-| -1.0 | -0.5456 | -0.2728 | 276 | 5 | 0.1133 | 0.1598 | 0.71 | oui |
-| -0.5 | -0.2728 | -0.0909 | 338 | 6 | 0.1388 | 0.1747 | 0.79 | oui |
-| +0.0 | -0.0909 | +0.0909 | 622 | 10 | 0.2554 | 0.1974 | 1.29 | oui |
-| +0.5 | +0.0909 | +0.2728 | 478 | 8 | 0.1963 | 0.1747 | 1.12 | oui |
-| +1.0 | +0.2728 | +0.5456 | 386 | 6 | 0.1585 | 0.1598 | 0.99 | oui |
-| +2.0 | +0.5456 | +∞ | 207 | 3 | 0.0850 | 0.0668 | 1.27 | oui |
+| -2.0 | −∞ | -0.7466 | 115 | 2 | 0.0472 | 0.0668 | 0.71 | oui |
+| -1.0 | -0.7466 | -0.3733 | 228 | 4 | 0.0936 | 0.1598 | 0.59 | oui |
+| -0.5 | -0.3733 | -0.1244 | 323 | 5 | 0.1326 | 0.1747 | 0.76 | oui |
+| +0.0 | -0.1244 | +0.1244 | 734 | 12 | 0.3013 | 0.1974 | 1.53 | oui |
+| +0.5 | +0.1244 | +0.3733 | 463 | 8 | 0.1901 | 0.1747 | 1.09 | oui |
+| +1.0 | +0.3733 | +0.7466 | 372 | 6 | 0.1527 | 0.1598 | 0.96 | oui |
+| +2.0 | +0.7466 | +∞ | 201 | 3 | 0.0825 | 0.0668 | 1.24 | oui |
+
+**DGS30** (niveau) — σ à 60 pas = **0.36364** · estimateurs croisés : racine-h 0.39182, blocs disjoints 0.33941 (écart relatif 15.4 %) · dérive d'échantillon +0.05763 (+0.16 σ) · 2436 variations chevauchantes, 41 blocs indépendants · 2016-12-05 → 2026-11-30
+
+| kσ | borne basse | borne haute | n | n indép. | p empirique | p gaussienne | emp./gauss. | estimable |
+|---:|---:|---:|---:|---:|---:|---:|---:|:---:|
+| -2.0 | −∞ | -0.5455 | 128 | 2 | 0.0525 | 0.0668 | 0.79 | oui |
+| -1.0 | -0.5455 | -0.2727 | 276 | 5 | 0.1133 | 0.1598 | 0.71 | oui |
+| -0.5 | -0.2727 | -0.0909 | 338 | 6 | 0.1388 | 0.1747 | 0.79 | oui |
+| +0.0 | -0.0909 | +0.0909 | 623 | 10 | 0.2557 | 0.1974 | 1.30 | oui |
+| +0.5 | +0.0909 | +0.2727 | 478 | 8 | 0.1962 | 0.1747 | 1.12 | oui |
+| +1.0 | +0.2727 | +0.5455 | 386 | 6 | 0.1585 | 0.1598 | 0.99 | oui |
+| +2.0 | +0.5455 | +∞ | 207 | 3 | 0.0850 | 0.0668 | 1.27 | oui |
 
 **DTWEXBGS** (log) — σ à 60 pas = **0.02584** · estimateurs croisés : racine-h 0.02390, blocs disjoints 0.02437 (écart relatif 8.1 %) · dérive d'échantillon +0.00079 (+0.03 σ) · 2430 variations chevauchantes, 40 blocs indépendants · 2016-12-05 → 2026-11-27
 
@@ -186,40 +186,40 @@ Toutes les valeurs sont des FAITS lus dans le dépôt. Le retard est compté en 
 | +1.0 | +0.0194 | +0.0388 | 300 | 5 | 0.1235 | 0.1598 | 0.77 | oui |
 | +2.0 | +0.0388 | +∞ | 210 | 4 | 0.0864 | 0.0668 | 1.29 | oui |
 
-**NASDAQ100** (log) — σ à 60 pas = **0.08931** · estimateurs croisés : racine-h 0.11333, blocs disjoints 0.09011 (écart relatif 26.9 %) · dérive d'échantillon +0.04267 (+0.48 σ) · 2450 variations chevauchantes, 41 blocs indépendants · 2016-12-05 → 2026-11-27
+**NASDAQ100** (log) — σ à 60 pas = **0.08933** · estimateurs croisés : racine-h 0.11332, blocs disjoints 0.09011 (écart relatif 26.9 %) · dérive d'échantillon +0.04262 (+0.48 σ) · 2451 variations chevauchantes, 41 blocs indépendants · 2016-12-05 → 2026-11-30
 
 | kσ | borne basse | borne haute | n | n indép. | p empirique | p gaussienne | emp./gauss. | estimable |
 |---:|---:|---:|---:|---:|---:|---:|---:|:---:|
 | -2.0 | −∞ | -0.1340 | 107 | 2 | 0.0437 | 0.0668 | 0.65 | oui |
-| -1.0 | -0.1340 | -0.0670 | 178 | 3 | 0.0727 | 0.1598 | 0.45 ⚠ | oui |
+| -1.0 | -0.1340 | -0.0670 | 179 | 3 | 0.0730 | 0.1598 | 0.46 ⚠ | oui |
 | -0.5 | -0.0670 | -0.0223 | 194 | 3 | 0.0792 | 0.1747 | 0.45 ⚠ | oui |
 | +0.0 | -0.0223 | +0.0223 | 358 | 6 | 0.1461 | 0.1974 | 0.74 | oui |
-| +0.5 | +0.0223 | +0.0670 | 597 | 10 | 0.2437 | 0.1747 | 1.40 | oui |
-| +1.0 | +0.0670 | +0.1340 | 704 | 12 | 0.2873 | 0.1598 | 1.80 | oui |
+| +0.5 | +0.0223 | +0.0670 | 598 | 10 | 0.2440 | 0.1747 | 1.40 | oui |
+| +1.0 | +0.0670 | +0.1340 | 703 | 12 | 0.2868 | 0.1598 | 1.79 | oui |
 | +2.0 | +0.1340 | +∞ | 312 | 5 | 0.1273 | 0.0668 | 1.91 | oui |
 
-**SP500** (log) — σ à 60 pas = **0.06933** · estimateurs croisés : racine-h 0.08950, blocs disjoints 0.06861 (écart relatif 30.4 %) · dérive d'échantillon +0.02941 (+0.42 σ) · 2449 variations chevauchantes, 41 blocs indépendants · 2016-12-05 → 2026-11-27
+**SP500** (log) — σ à 60 pas = **0.06934** · estimateurs croisés : racine-h 0.08948, blocs disjoints 0.06861 (écart relatif 30.4 %) · dérive d'échantillon +0.02937 (+0.42 σ) · 2450 variations chevauchantes, 41 blocs indépendants · 2016-12-05 → 2026-11-30
 
 | kσ | borne basse | borne haute | n | n indép. | p empirique | p gaussienne | emp./gauss. | estimable |
 |---:|---:|---:|---:|---:|---:|---:|---:|:---:|
-| -2.0 | −∞ | -0.1040 | 115 | 2 | 0.0470 | 0.0668 | 0.70 | oui |
-| -1.0 | -0.1040 | -0.0520 | 165 | 3 | 0.0674 | 0.1598 | 0.42 ⚠ | oui |
+| -2.0 | −∞ | -0.1040 | 115 | 2 | 0.0469 | 0.0668 | 0.70 | oui |
+| -1.0 | -0.1040 | -0.0520 | 166 | 3 | 0.0678 | 0.1598 | 0.42 ⚠ | oui |
 | -0.5 | -0.0520 | -0.0173 | 184 | 3 | 0.0751 | 0.1747 | 0.43 ⚠ | oui |
 | +0.0 | -0.0173 | +0.0173 | 302 | 5 | 0.1233 | 0.1974 | 0.62 | oui |
-| +0.5 | +0.0173 | +0.0520 | 762 | 13 | 0.3111 | 0.1747 | 1.78 | oui |
-| +1.0 | +0.0520 | +0.1040 | 715 | 12 | 0.2920 | 0.1598 | 1.83 | oui |
+| +0.5 | +0.0173 | +0.0520 | 762 | 13 | 0.3110 | 0.1747 | 1.78 | oui |
+| +1.0 | +0.0520 | +0.1040 | 715 | 12 | 0.2918 | 0.1598 | 1.83 | oui |
 | +2.0 | +0.1040 | +∞ | 206 | 3 | 0.0841 | 0.0668 | 1.26 | oui |
 
-**VIXCLS** (log) — σ à 60 pas = **0.34748** · estimateurs croisés : racine-h 0.62260, blocs disjoints 0.32640 (écart relatif 90.7 %) · dérive d'échantillon +0.01081 (+0.03 σ) · 2483 variations chevauchantes, 41 blocs indépendants · 2016-12-05 → 2026-11-27
+**VIXCLS** (log) — σ à 60 pas = **0.34748** · estimateurs croisés : racine-h 0.62260, blocs disjoints 0.32640 (écart relatif 90.7 %) · dérive d'échantillon +0.01095 (+0.03 σ) · 2484 variations chevauchantes, 41 blocs indépendants · 2016-12-05 → 2026-11-30
 
 | kσ | borne basse | borne haute | n | n indép. | p empirique | p gaussienne | emp./gauss. | estimable |
 |---:|---:|---:|---:|---:|---:|---:|---:|:---:|
 | -2.0 | −∞ | -0.5212 | 73 | 1 | 0.0294 | 0.0668 | 0.44 ⚠ | oui |
 | -1.0 | -0.5212 | -0.2606 | 373 | 6 | 0.1502 | 0.1598 | 0.94 | oui |
-| -0.5 | -0.2606 | -0.0869 | 597 | 10 | 0.2404 | 0.1747 | 1.38 | oui |
-| +0.0 | -0.0869 | +0.0869 | 617 | 10 | 0.2485 | 0.1974 | 1.26 | oui |
+| -0.5 | -0.2606 | -0.0869 | 597 | 10 | 0.2403 | 0.1747 | 1.38 | oui |
+| +0.0 | -0.0869 | +0.0869 | 617 | 10 | 0.2484 | 0.1974 | 1.26 | oui |
 | +0.5 | +0.0869 | +0.2606 | 383 | 6 | 0.1542 | 0.1747 | 0.88 | oui |
-| +1.0 | +0.2606 | +0.5212 | 256 | 4 | 0.1031 | 0.1598 | 0.65 | oui |
+| +1.0 | +0.2606 | +0.5212 | 257 | 4 | 0.1035 | 0.1598 | 0.65 | oui |
 | +2.0 | +0.5212 | +∞ | 184 | 3 | 0.0741 | 0.0668 | 1.11 | oui |
 
 ---
@@ -238,38 +238,38 @@ Toutes les valeurs sont des FAITS lus dans le dépôt. Le retard est compté en 
 | M005-DCOILWTICO-HAUSSE-CONTRARIEN | REFUSEE | n/d | n/d | n/d | n/d | n/d | n/d | n/d | 5_bandes_estimables, 12_esperance_positive, 13_esperance_non_portee_par_derive, 16_arete_conditionnelle_mesuree, 14_esperance_stable_dans_le_temps |
 | M005-DCOILWTICO-BAISSE-ALIGNE | REFUSEE | n/d | n/d | n/d | n/d | n/d | n/d | n/d | 5_bandes_estimables, 11_invalidation_non_deja_survenue, 12_esperance_positive, 13_esperance_non_portee_par_derive, 16_arete_conditionnelle_mesuree, 14_esperance_stable_dans_le_temps |
 | M005-DCOILWTICO-BAISSE-CONTRARIEN | REFUSEE | n/d | n/d | n/d | n/d | n/d | n/d | n/d | 5_bandes_estimables, 11_invalidation_non_deja_survenue, 12_esperance_positive, 13_esperance_non_portee_par_derive, 16_arete_conditionnelle_mesuree, 14_esperance_stable_dans_le_temps |
-| M005-DEXJPUS-HAUSSE-ALIGNE | REFUSEE | -0.008 | -0.067 | -0.079 | +0.036 | +0.62 | -0.71 | 0.87:1 | 10_invalidation_fait_date, 11_invalidation_non_deja_survenue, 12_esperance_positive, 16_arete_conditionnelle_mesuree, 14_esperance_stable_dans_le_temps |
-| M005-DEXJPUS-HAUSSE-CONTRARIEN | REFUSEE | -0.008 | -0.067 | -0.079 | +0.036 | +0.62 | -0.71 | 0.87:1 | 10_invalidation_fait_date, 11_invalidation_non_deja_survenue, 12_esperance_positive, 16_arete_conditionnelle_mesuree, 14_esperance_stable_dans_le_temps |
-| M005-DEXJPUS-BAISSE-ALIGNE | REFUSEE | +0.008 | +0.067 | +0.079 | -0.036 | +0.71 | -0.62 | 1.15:1 | 10_invalidation_fait_date, 11_invalidation_non_deja_survenue, 16_arete_conditionnelle_mesuree, 14_esperance_stable_dans_le_temps |
-| M005-DEXJPUS-BAISSE-CONTRARIEN | REFUSEE | +0.008 | +0.067 | +0.079 | -0.036 | +0.71 | -0.62 | 1.15:1 | 10_invalidation_fait_date, 11_invalidation_non_deja_survenue, 16_arete_conditionnelle_mesuree, 14_esperance_stable_dans_le_temps |
-| M005-DEXUSEU-HAUSSE-ALIGNE | REFUSEE | -0.061 | -0.075 | -0.032 | -0.075 | +0.50 | -0.61 | 0.82:1 | 10_invalidation_fait_date, 11_invalidation_non_deja_survenue, 12_esperance_positive, 16_arete_conditionnelle_mesuree, 14_esperance_stable_dans_le_temps |
-| M005-DEXUSEU-HAUSSE-CONTRARIEN | REFUSEE | -0.061 | -0.075 | -0.032 | -0.075 | +0.50 | -0.61 | 0.82:1 | 10_invalidation_fait_date, 11_invalidation_non_deja_survenue, 12_esperance_positive, 16_arete_conditionnelle_mesuree, 14_esperance_stable_dans_le_temps |
-| M005-DEXUSEU-BAISSE-ALIGNE | REFUSEE | +0.061 | +0.075 | +0.032 | +0.075 | +0.61 | -0.50 | 1.22:1 | 10_invalidation_fait_date, 11_invalidation_non_deja_survenue, 16_arete_conditionnelle_mesuree |
-| M005-DEXUSEU-BAISSE-CONTRARIEN | REFUSEE | +0.061 | +0.075 | +0.032 | +0.075 | +0.61 | -0.50 | 1.22:1 | 10_invalidation_fait_date, 11_invalidation_non_deja_survenue, 16_arete_conditionnelle_mesuree |
-| M005-DGS10-HAUSSE-ALIGNE | REFUSEE | +0.012 | -0.022 | -0.049 | +0.064 | +0.49 | -0.57 | 0.86:1 | 13_esperance_non_portee_par_derive, 16_arete_conditionnelle_mesuree, 14_esperance_stable_dans_le_temps |
-| M005-DGS10-HAUSSE-CONTRARIEN | REFUSEE | +0.012 | -0.022 | -0.049 | +0.064 | +0.49 | -0.57 | 0.86:1 | 13_esperance_non_portee_par_derive, 16_arete_conditionnelle_mesuree, 14_esperance_stable_dans_le_temps |
-| M005-DGS10-BAISSE-ALIGNE | REFUSEE | -0.012 | +0.022 | +0.049 | -0.064 | +0.57 | -0.49 | 1.17:1 | 11_invalidation_non_deja_survenue, 12_esperance_positive, 13_esperance_non_portee_par_derive, 16_arete_conditionnelle_mesuree, 14_esperance_stable_dans_le_temps |
-| M005-DGS10-BAISSE-CONTRARIEN | REFUSEE | -0.012 | +0.022 | +0.049 | -0.064 | +0.57 | -0.49 | 1.17:1 | 11_invalidation_non_deja_survenue, 12_esperance_positive, 13_esperance_non_portee_par_derive, 16_arete_conditionnelle_mesuree, 14_esperance_stable_dans_le_temps |
-| M005-DGS2-HAUSSE-ALIGNE | REFUSEE | -0.004 | -0.015 | -0.021 | +0.006 | +0.13 | -0.17 | 0.79:1 | 12_esperance_positive, 16_arete_conditionnelle_mesuree, 14_esperance_stable_dans_le_temps |
-| M005-DGS2-HAUSSE-CONTRARIEN | REFUSEE | -0.004 | -0.015 | -0.021 | +0.006 | +0.13 | -0.17 | 0.79:1 | 12_esperance_positive, 16_arete_conditionnelle_mesuree, 14_esperance_stable_dans_le_temps |
-| M005-DGS2-BAISSE-ALIGNE | REFUSEE | +0.004 | +0.015 | +0.021 | -0.006 | +0.17 | -0.13 | 1.26:1 | 11_invalidation_non_deja_survenue, 16_arete_conditionnelle_mesuree, 14_esperance_stable_dans_le_temps |
-| M005-DGS2-BAISSE-CONTRARIEN | REFUSEE | +0.004 | +0.015 | +0.021 | -0.006 | +0.17 | -0.13 | 1.26:1 | 11_invalidation_non_deja_survenue, 16_arete_conditionnelle_mesuree, 14_esperance_stable_dans_le_temps |
-| M005-DGS30-HAUSSE-ALIGNE | REFUSEE | +0.017 | -0.039 | -0.103 | +0.131 | +0.77 | -0.97 | 0.80:1 | 13_esperance_non_portee_par_derive, 16_arete_conditionnelle_mesuree, 14_esperance_stable_dans_le_temps |
-| M005-DGS30-HAUSSE-CONTRARIEN | REFUSEE | +0.017 | -0.039 | -0.103 | +0.131 | +0.77 | -0.97 | 0.80:1 | 13_esperance_non_portee_par_derive, 16_arete_conditionnelle_mesuree, 14_esperance_stable_dans_le_temps |
-| M005-DGS30-BAISSE-ALIGNE | REFUSEE | -0.017 | +0.039 | +0.103 | -0.131 | +0.97 | -0.77 | 1.25:1 | 11_invalidation_non_deja_survenue, 12_esperance_positive, 13_esperance_non_portee_par_derive, 16_arete_conditionnelle_mesuree, 14_esperance_stable_dans_le_temps |
-| M005-DGS30-BAISSE-CONTRARIEN | REFUSEE | -0.017 | +0.039 | +0.103 | -0.131 | +0.97 | -0.77 | 1.25:1 | 11_invalidation_non_deja_survenue, 12_esperance_positive, 13_esperance_non_portee_par_derive, 16_arete_conditionnelle_mesuree, 14_esperance_stable_dans_le_temps |
-| M005-DTWEXBGS-HAUSSE-ALIGNE | REFUSEE | -0.065 | -0.072 | -0.084 | -0.050 | +0.35 | -0.48 | 0.73:1 | 10_invalidation_fait_date, 11_invalidation_non_deja_survenue, 12_esperance_positive, 16_arete_conditionnelle_mesuree, 14_esperance_stable_dans_le_temps |
-| M005-DTWEXBGS-HAUSSE-CONTRARIEN | REFUSEE | -0.065 | -0.072 | -0.084 | -0.050 | +0.35 | -0.48 | 0.73:1 | 10_invalidation_fait_date, 11_invalidation_non_deja_survenue, 12_esperance_positive, 16_arete_conditionnelle_mesuree, 14_esperance_stable_dans_le_temps |
-| M005-DTWEXBGS-BAISSE-ALIGNE | REFUSEE | +0.065 | +0.072 | +0.084 | +0.050 | +0.48 | -0.35 | 1.36:1 | 10_invalidation_fait_date, 11_invalidation_non_deja_survenue, 16_arete_conditionnelle_mesuree |
-| M005-DTWEXBGS-BAISSE-CONTRARIEN | REFUSEE | +0.065 | +0.072 | +0.084 | +0.050 | +0.48 | -0.35 | 1.36:1 | 10_invalidation_fait_date, 11_invalidation_non_deja_survenue, 16_arete_conditionnelle_mesuree |
-| M005-NASDAQ100-HAUSSE-ALIGNE | REFUSEE | +0.295 | -0.035 | +0.449 | +0.197 | +1.49 | -1.38 | 1.08:1 | 13_esperance_non_portee_par_derive, 16_arete_conditionnelle_mesuree |
-| M005-NASDAQ100-HAUSSE-CONTRARIEN | REFUSEE | +0.295 | -0.035 | +0.449 | +0.197 | +1.49 | -1.38 | 1.08:1 | 13_esperance_non_portee_par_derive, 16_arete_conditionnelle_mesuree |
-| M005-NASDAQ100-BAISSE-ALIGNE | REFUSEE | -0.295 | +0.035 | -0.449 | -0.197 | +1.38 | -1.49 | 0.93:1 | 11_invalidation_non_deja_survenue, 12_esperance_positive, 13_esperance_non_portee_par_derive, 16_arete_conditionnelle_mesuree, 14_esperance_stable_dans_le_temps |
-| M005-NASDAQ100-BAISSE-CONTRARIEN | REFUSEE | -0.295 | +0.035 | -0.449 | -0.197 | +1.38 | -1.49 | 0.93:1 | 11_invalidation_non_deja_survenue, 12_esperance_positive, 13_esperance_non_portee_par_derive, 14_esperance_stable_dans_le_temps |
-| M005-SP500-HAUSSE-ALIGNE | REFUSEE | +0.176 | -0.043 | +0.208 | +0.155 | +1.12 | -1.11 | 1.01:1 | 8_confirmations_independantes, 9_test_execute_et_vrai, 13_esperance_non_portee_par_derive, 16_arete_conditionnelle_mesuree |
-| M005-SP500-HAUSSE-CONTRARIEN | REFUSEE | +0.176 | -0.043 | +0.208 | +0.155 | +1.12 | -1.11 | 1.01:1 | 13_esperance_non_portee_par_derive, 16_arete_conditionnelle_mesuree |
-| M005-SP500-BAISSE-ALIGNE | REFUSEE | -0.176 | +0.043 | -0.208 | -0.155 | +1.11 | -1.12 | 0.99:1 | 11_invalidation_non_deja_survenue, 12_esperance_positive, 13_esperance_non_portee_par_derive, 16_arete_conditionnelle_mesuree, 14_esperance_stable_dans_le_temps |
-| M005-SP500-BAISSE-CONTRARIEN | REFUSEE | -0.176 | +0.043 | -0.208 | -0.155 | +1.11 | -1.12 | 0.99:1 | 8_confirmations_independantes, 9_test_execute_et_vrai, 11_invalidation_non_deja_survenue, 12_esperance_positive, 13_esperance_non_portee_par_derive, 16_arete_conditionnelle_mesuree, 14_esperance_stable_dans_le_temps |
+| M005-DEXJPUS-HAUSSE-ALIGNE | REFUSEE | -0.008 | -0.067 | -0.079 | +0.035 | +0.62 | -0.71 | 0.87:1 | 10_invalidation_fait_date, 11_invalidation_non_deja_survenue, 12_esperance_positive, 16_arete_conditionnelle_mesuree, 14_esperance_stable_dans_le_temps |
+| M005-DEXJPUS-HAUSSE-CONTRARIEN | REFUSEE | -0.008 | -0.067 | -0.079 | +0.035 | +0.62 | -0.71 | 0.87:1 | 10_invalidation_fait_date, 11_invalidation_non_deja_survenue, 12_esperance_positive, 16_arete_conditionnelle_mesuree, 14_esperance_stable_dans_le_temps |
+| M005-DEXJPUS-BAISSE-ALIGNE | REFUSEE | +0.008 | +0.067 | +0.079 | -0.035 | +0.71 | -0.62 | 1.15:1 | 10_invalidation_fait_date, 11_invalidation_non_deja_survenue, 16_arete_conditionnelle_mesuree, 14_esperance_stable_dans_le_temps |
+| M005-DEXJPUS-BAISSE-CONTRARIEN | REFUSEE | +0.008 | +0.067 | +0.079 | -0.035 | +0.71 | -0.62 | 1.15:1 | 10_invalidation_fait_date, 11_invalidation_non_deja_survenue, 16_arete_conditionnelle_mesuree, 14_esperance_stable_dans_le_temps |
+| M005-DEXUSEU-HAUSSE-ALIGNE | REFUSEE | -0.062 | -0.075 | -0.032 | -0.075 | +0.50 | -0.61 | 0.82:1 | 10_invalidation_fait_date, 11_invalidation_non_deja_survenue, 12_esperance_positive, 16_arete_conditionnelle_mesuree, 14_esperance_stable_dans_le_temps |
+| M005-DEXUSEU-HAUSSE-CONTRARIEN | REFUSEE | -0.062 | -0.075 | -0.032 | -0.075 | +0.50 | -0.61 | 0.82:1 | 10_invalidation_fait_date, 11_invalidation_non_deja_survenue, 12_esperance_positive, 16_arete_conditionnelle_mesuree, 14_esperance_stable_dans_le_temps |
+| M005-DEXUSEU-BAISSE-ALIGNE | REFUSEE | +0.062 | +0.075 | +0.032 | +0.075 | +0.61 | -0.50 | 1.22:1 | 10_invalidation_fait_date, 11_invalidation_non_deja_survenue, 16_arete_conditionnelle_mesuree |
+| M005-DEXUSEU-BAISSE-CONTRARIEN | REFUSEE | +0.062 | +0.075 | +0.032 | +0.075 | +0.61 | -0.50 | 1.22:1 | 10_invalidation_fait_date, 11_invalidation_non_deja_survenue, 16_arete_conditionnelle_mesuree |
+| M005-DGS10-HAUSSE-ALIGNE | REFUSEE | +0.013 | -0.022 | -0.049 | +0.064 | +0.49 | -0.57 | 0.86:1 | 13_esperance_non_portee_par_derive, 16_arete_conditionnelle_mesuree, 14_esperance_stable_dans_le_temps |
+| M005-DGS10-HAUSSE-CONTRARIEN | REFUSEE | +0.013 | -0.022 | -0.049 | +0.064 | +0.49 | -0.57 | 0.86:1 | 13_esperance_non_portee_par_derive, 16_arete_conditionnelle_mesuree, 14_esperance_stable_dans_le_temps |
+| M005-DGS10-BAISSE-ALIGNE | REFUSEE | -0.013 | +0.022 | +0.049 | -0.064 | +0.57 | -0.49 | 1.17:1 | 11_invalidation_non_deja_survenue, 12_esperance_positive, 13_esperance_non_portee_par_derive, 16_arete_conditionnelle_mesuree, 14_esperance_stable_dans_le_temps |
+| M005-DGS10-BAISSE-CONTRARIEN | REFUSEE | -0.013 | +0.022 | +0.049 | -0.064 | +0.57 | -0.49 | 1.17:1 | 11_invalidation_non_deja_survenue, 12_esperance_positive, 13_esperance_non_portee_par_derive, 16_arete_conditionnelle_mesuree, 14_esperance_stable_dans_le_temps |
+| M005-DGS2-HAUSSE-ALIGNE | REFUSEE | -0.005 | -0.016 | -0.022 | +0.005 | +0.13 | -0.17 | 0.79:1 | 12_esperance_positive, 16_arete_conditionnelle_mesuree, 14_esperance_stable_dans_le_temps |
+| M005-DGS2-HAUSSE-CONTRARIEN | REFUSEE | -0.005 | -0.016 | -0.022 | +0.005 | +0.13 | -0.17 | 0.79:1 | 12_esperance_positive, 16_arete_conditionnelle_mesuree, 14_esperance_stable_dans_le_temps |
+| M005-DGS2-BAISSE-ALIGNE | REFUSEE | +0.005 | +0.016 | +0.022 | -0.005 | +0.17 | -0.13 | 1.27:1 | 11_invalidation_non_deja_survenue, 16_arete_conditionnelle_mesuree, 14_esperance_stable_dans_le_temps |
+| M005-DGS2-BAISSE-CONTRARIEN | REFUSEE | +0.005 | +0.016 | +0.022 | -0.005 | +0.17 | -0.13 | 1.27:1 | 11_invalidation_non_deja_survenue, 16_arete_conditionnelle_mesuree, 14_esperance_stable_dans_le_temps |
+| M005-DGS30-HAUSSE-ALIGNE | REFUSEE | +0.017 | -0.039 | -0.103 | +0.132 | +0.77 | -0.97 | 0.80:1 | 13_esperance_non_portee_par_derive, 16_arete_conditionnelle_mesuree, 14_esperance_stable_dans_le_temps |
+| M005-DGS30-HAUSSE-CONTRARIEN | REFUSEE | +0.017 | -0.039 | -0.103 | +0.132 | +0.77 | -0.97 | 0.80:1 | 13_esperance_non_portee_par_derive, 16_arete_conditionnelle_mesuree, 14_esperance_stable_dans_le_temps |
+| M005-DGS30-BAISSE-ALIGNE | REFUSEE | -0.017 | +0.039 | +0.103 | -0.132 | +0.97 | -0.77 | 1.25:1 | 11_invalidation_non_deja_survenue, 12_esperance_positive, 13_esperance_non_portee_par_derive, 16_arete_conditionnelle_mesuree, 14_esperance_stable_dans_le_temps |
+| M005-DGS30-BAISSE-CONTRARIEN | REFUSEE | -0.017 | +0.039 | +0.103 | -0.132 | +0.97 | -0.77 | 1.25:1 | 11_invalidation_non_deja_survenue, 12_esperance_positive, 13_esperance_non_portee_par_derive, 16_arete_conditionnelle_mesuree, 14_esperance_stable_dans_le_temps |
+| M005-DTWEXBGS-HAUSSE-ALIGNE | REFUSEE | -0.066 | -0.072 | -0.084 | -0.050 | +0.35 | -0.48 | 0.73:1 | 10_invalidation_fait_date, 11_invalidation_non_deja_survenue, 12_esperance_positive, 16_arete_conditionnelle_mesuree, 14_esperance_stable_dans_le_temps |
+| M005-DTWEXBGS-HAUSSE-CONTRARIEN | REFUSEE | -0.066 | -0.072 | -0.084 | -0.050 | +0.35 | -0.48 | 0.73:1 | 10_invalidation_fait_date, 11_invalidation_non_deja_survenue, 12_esperance_positive, 16_arete_conditionnelle_mesuree, 14_esperance_stable_dans_le_temps |
+| M005-DTWEXBGS-BAISSE-ALIGNE | REFUSEE | +0.066 | +0.072 | +0.084 | +0.050 | +0.48 | -0.35 | 1.36:1 | 10_invalidation_fait_date, 11_invalidation_non_deja_survenue, 16_arete_conditionnelle_mesuree |
+| M005-DTWEXBGS-BAISSE-CONTRARIEN | REFUSEE | +0.066 | +0.072 | +0.084 | +0.050 | +0.48 | -0.35 | 1.36:1 | 10_invalidation_fait_date, 11_invalidation_non_deja_survenue, 16_arete_conditionnelle_mesuree |
+| M005-NASDAQ100-HAUSSE-ALIGNE | REFUSEE | +0.294 | -0.035 | +0.448 | +0.196 | +1.49 | -1.38 | 1.08:1 | 13_esperance_non_portee_par_derive, 16_arete_conditionnelle_mesuree |
+| M005-NASDAQ100-HAUSSE-CONTRARIEN | REFUSEE | +0.294 | -0.035 | +0.448 | +0.196 | +1.49 | -1.38 | 1.08:1 | 13_esperance_non_portee_par_derive, 16_arete_conditionnelle_mesuree |
+| M005-NASDAQ100-BAISSE-ALIGNE | REFUSEE | -0.294 | +0.035 | -0.448 | -0.196 | +1.38 | -1.49 | 0.93:1 | 11_invalidation_non_deja_survenue, 12_esperance_positive, 13_esperance_non_portee_par_derive, 16_arete_conditionnelle_mesuree, 14_esperance_stable_dans_le_temps |
+| M005-NASDAQ100-BAISSE-CONTRARIEN | REFUSEE | -0.294 | +0.035 | -0.448 | -0.196 | +1.38 | -1.49 | 0.93:1 | 11_invalidation_non_deja_survenue, 12_esperance_positive, 13_esperance_non_portee_par_derive, 14_esperance_stable_dans_le_temps |
+| M005-SP500-HAUSSE-ALIGNE | REFUSEE | +0.176 | -0.043 | +0.208 | +0.156 | +1.12 | -1.11 | 1.01:1 | 8_confirmations_independantes, 9_test_execute_et_vrai, 13_esperance_non_portee_par_derive, 16_arete_conditionnelle_mesuree |
+| M005-SP500-HAUSSE-CONTRARIEN | REFUSEE | +0.176 | -0.043 | +0.208 | +0.156 | +1.12 | -1.11 | 1.01:1 | 13_esperance_non_portee_par_derive, 16_arete_conditionnelle_mesuree |
+| M005-SP500-BAISSE-ALIGNE | REFUSEE | -0.176 | +0.043 | -0.208 | -0.156 | +1.11 | -1.12 | 0.99:1 | 11_invalidation_non_deja_survenue, 12_esperance_positive, 13_esperance_non_portee_par_derive, 16_arete_conditionnelle_mesuree, 14_esperance_stable_dans_le_temps |
+| M005-SP500-BAISSE-CONTRARIEN | REFUSEE | -0.176 | +0.043 | -0.208 | -0.156 | +1.11 | -1.12 | 0.99:1 | 8_confirmations_independantes, 9_test_execute_et_vrai, 11_invalidation_non_deja_survenue, 12_esperance_positive, 13_esperance_non_portee_par_derive, 16_arete_conditionnelle_mesuree, 14_esperance_stable_dans_le_temps |
 
 **Décompte des échecs par critère** (un candidat peut échouer sur plusieurs) :
 
@@ -335,11 +335,11 @@ Aucune prédiction émise ce cycle : aucune thèse n'a été transmise. Une pré
 
 **Source unique : dépôt Apollon `data/history/*.csv`, 26 séries FRED.** Aucune valeur n'a d'autre origine. Portée temporelle complète publiée série par série au §3 (E-004).
 
-- `BAMLC0A0CM` : percentile REFUSÉ sur 5 ans — profondeur réelle 783 obs / 2.99 ans (début 2023-12-01). R-011 : un percentile calculé sur une série tronquée est sans valeur.
-- `BAMLH0A0HYM2` : percentile REFUSÉ sur 5 ans — profondeur réelle 784 obs / 2.99 ans (début 2023-12-01). R-011 : un percentile calculé sur une série tronquée est sans valeur.
+- `BAMLC0A0CM` : percentile REFUSÉ sur 5 ans — profondeur réelle 783 obs / 2.99 ans (début 2023-12-04). R-011 : un percentile calculé sur une série tronquée est sans valeur.
+- `BAMLH0A0HYM2` : percentile REFUSÉ sur 5 ans — profondeur réelle 784 obs / 2.99 ans (début 2023-12-04). R-011 : un percentile calculé sur une série tronquée est sans valeur.
 - `BAMLH0A0HYM2` : instrument NON ADMISSIBLE — P&L non calculable depuis le dépôt : l'OAS est un spread, et le dépôt ne contient pas le rendement de l'indice, donc pas la duration de spread. Aucune valeur ne peut être produite sans un chiffre extérieur aux données (E-002).
 - `BAMLC0A0CM` : instrument NON ADMISSIBLE — P&L non calculable depuis le dépôt : l'OAS est un spread, et le dépôt ne contient pas le rendement de l'indice, donc pas la duration de spread. Aucune valeur ne peut être produite sans un chiffre extérieur aux données (E-002).
-- Retards sur la date d'arrêté unique (E-014) : DCOILBRENTEU 3 séance(s), DCOILWTICO 3 séance(s), DEXJPUS 4 séance(s), DEXUSEU 4 séance(s)
+- Retards sur la date d'arrêté unique (E-014) : DCOILBRENTEU 4 séance(s), DCOILWTICO 4 séance(s), DEXJPUS 5 séance(s), DEXUSEU 5 séance(s), DTWEXBGS 1 séance(s)
 
 **Vérification tierce (R-032) : NON SATISFAITE pour ce brief.** Le moteur ne dispose d'aucune source extérieure au dépôt. Trois estimateurs **internes** de σ sont publiés côte à côte au §5 ; ce sont des contrôles de cohérence interne, **pas** une vérification tierce, et ils ne sont pas présentés comme telle.
 
