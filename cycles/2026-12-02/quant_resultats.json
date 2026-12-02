@@ -1,0 +1,811 @@
+{
+  "version": "2.0",
+  "hypothese": "Le rendement du S&P 500 est conditionnel au régime. Un signal de régime construit sur la volatilité, la pente de la courbe ou les taux réels sépare des périodes de rendement significativement différent.",
+  "n_essais_declares": 90,
+  "n_evalues": 90,
+  "reference_bh_sharpe": 0.6808634310853318,
+  "moyenne_grille": 0.3792108358413593,
+  "variance_grille": 0.06593046851716658,
+  "seuil_nul_centre_zero": 0.640205057928117,
+  "seuil_recentre_derive": 1.0194158937694762,
+  "meilleur_sharpe": 0.8754575190155396,
+  "ecart_au_seuil_recentre": -0.14395837475393658,
+  "controle_positif": {
+    "disponible": true,
+    "beta_injecte": 0.35,
+    "n_tirages": 200,
+    "courbe": [
+      {
+        "alpha_injecte_pct": 0.0,
+        "taux_detection": 0.03,
+        "alpha_moyen_recupere_pct": -0.2022324077068287,
+        "t_moyen": -0.08533636135390629,
+        "se_alpha_pct": 2.378881673263585
+      },
+      {
+        "alpha_injecte_pct": 3.0,
+        "taux_detection": 0.235,
+        "alpha_moyen_recupere_pct": 2.7977675922931713,
+        "t_moyen": 1.1903398149038644,
+        "se_alpha_pct": 2.378881673263585
+      },
+      {
+        "alpha_injecte_pct": 6.0,
+        "taux_detection": 0.67,
+        "alpha_moyen_recupere_pct": 5.797767592293171,
+        "t_moyen": 2.466015991161635,
+        "se_alpha_pct": 2.378881673263585
+      },
+      {
+        "alpha_injecte_pct": 9.0,
+        "taux_detection": 0.945,
+        "alpha_moyen_recupere_pct": 8.797767592293171,
+        "t_moyen": 3.7416921674194055,
+        "se_alpha_pct": 2.3788816732635847
+      },
+      {
+        "alpha_injecte_pct": 12.0,
+        "taux_detection": 1.0,
+        "alpha_moyen_recupere_pct": 11.797767592293171,
+        "t_moyen": 5.017368343677176,
+        "se_alpha_pct": 2.378881673263585
+      }
+    ],
+    "taux_faux_positifs": 0.03,
+    "puissance_alpha_6pct": 0.67,
+    "banc_etalonne": true
+  },
+  "pbo_grille": 0.2698412698412698,
+  "examens": [
+    {
+      "nom": "T10Y2Y|60|0.75|dessus",
+      "sharpe": 0.8754575190155396,
+      "dsr": 0.3226386908438775,
+      "stabilite": {
+        "disponible": true,
+        "n_plis_total": 8,
+        "n_plis_evalues": 5,
+        "n_plis_plats": 3,
+        "n_plis_courts": 0,
+        "mediane": 1.150985886039967,
+        "positifs": 5,
+        "note": "stabilité par sous-période — PAS une validation croisée"
+      },
+      "facteurs": {
+        "disponible": true,
+        "n_obs": 2431,
+        "alpha_annualise_pct": 2.0258063479162085,
+        "alpha_t": 0.7220139711907684,
+        "betas": {
+          "Mkt-RF": 0.38796402533339774,
+          "SMB": 0.038084220096656136,
+          "HML": -0.0097869362228253,
+          "RMW": 0.03589508145891582,
+          "CMA": 0.19131845332918135
+        },
+        "r2": 0.3958349664600893
+      },
+      "treynor_mazuy": {
+        "disponible": true,
+        "alpha_annualise_pct": -6.409753921473957,
+        "alpha_t": -2.248629419390901,
+        "beta": 0.37513035377385506,
+        "gamma_timing": 2.4394119742211084,
+        "gamma_t": 12.417703916837052
+      },
+      "alpha_min_detectable": 5.611543346107789,
+      "retenue": false
+    },
+    {
+      "nom": "T10Y2Y|20|0.75|dessus",
+      "sharpe": 0.8660695809028663,
+      "dsr": 0.3122922238200061,
+      "stabilite": {
+        "disponible": true,
+        "n_plis_total": 8,
+        "n_plis_evalues": 5,
+        "n_plis_plats": 3,
+        "n_plis_courts": 0,
+        "mediane": 1.0710992546946043,
+        "positifs": 5,
+        "note": "stabilité par sous-période — PAS une validation croisée"
+      },
+      "facteurs": {
+        "disponible": true,
+        "n_obs": 2431,
+        "alpha_annualise_pct": 1.805747073848835,
+        "alpha_t": 0.6450306468876355,
+        "betas": {
+          "Mkt-RF": 0.39996414141464093,
+          "SMB": 0.03331355897149497,
+          "HML": -0.01469939913764043,
+          "RMW": 0.04686759558495422,
+          "CMA": 0.22587701841275634
+        },
+        "r2": 0.4088557335748777
+      },
+      "treynor_mazuy": {
+        "disponible": true,
+        "alpha_annualise_pct": -6.352394465199403,
+        "alpha_t": -2.2181160885673523,
+        "beta": 0.38140625021084057,
+        "gamma_timing": 2.3923371032987073,
+        "gamma_t": 12.121289019989472
+      },
+      "alpha_min_detectable": 5.598949701264029,
+      "retenue": false
+    },
+    {
+      "nom": "VIXCLS|20|0.75|dessous",
+      "sharpe": 0.8032312794952166,
+      "dsr": 0.25247100306129394,
+      "stabilite": {
+        "disponible": true,
+        "n_plis_total": 8,
+        "n_plis_evalues": 8,
+        "n_plis_plats": 0,
+        "n_plis_courts": 0,
+        "mediane": 0.9466385243706947,
+        "positifs": 6,
+        "note": "stabilité par sous-période — PAS une validation croisée"
+      },
+      "facteurs": {
+        "disponible": true,
+        "n_obs": 2431,
+        "alpha_annualise_pct": 2.047052135736986,
+        "alpha_t": 0.7250002745214379,
+        "betas": {
+          "Mkt-RF": 0.3564700998324298,
+          "SMB": 0.02699035441051125,
+          "HML": -0.05124501730424963,
+          "RMW": -0.02108001747798083,
+          "CMA": -0.07387987189661442
+        },
+        "r2": 0.3993092054084385
+      },
+      "treynor_mazuy": {
+        "disponible": true,
+        "alpha_annualise_pct": 1.1879824774601442,
+        "alpha_t": 0.4045073568973445,
+        "beta": 0.37594404696039607,
+        "gamma_timing": 0.16071391995641748,
+        "gamma_t": 0.7940530191453662
+      },
+      "alpha_min_detectable": 5.6470382361943665,
+      "retenue": false
+    }
+  ],
+  "retenues": [],
+  "grille_complete": [
+    {
+      "nom": "T10Y2Y|60|0.75|dessus",
+      "sharpe": 0.8754575190155396,
+      "n_obs": 2473,
+      "expo_moy": 0.3384553174282248,
+      "rotations_an": 1.4050179211469536
+    },
+    {
+      "nom": "T10Y2Y|20|0.75|dessus",
+      "sharpe": 0.8660695809028663,
+      "n_obs": 2473,
+      "expo_moy": 0.3372422159320663,
+      "rotations_an": 1.806451612903226
+    },
+    {
+      "nom": "VIXCLS|20|0.75|dessous",
+      "sharpe": 0.8032312794952166,
+      "n_obs": 2473,
+      "expo_moy": 0.6732713303679742,
+      "rotations_an": 2.810035842293907
+    },
+    {
+      "nom": "DGS10|60|0.75|dessous",
+      "sharpe": 0.7920644104856293,
+      "n_obs": 2473,
+      "expo_moy": 0.5507480792559644,
+      "rotations_an": 1.4050179211469536
+    },
+    {
+      "nom": "T10Y2Y|60|0.25|dessus",
+      "sharpe": 0.7510108569339572,
+      "n_obs": 2473,
+      "expo_moy": 0.5394257986251516,
+      "rotations_an": 1.4050179211469536
+    },
+    {
+      "nom": "T10Y2Y|20|0.25|dessus",
+      "sharpe": 0.7404461138079923,
+      "n_obs": 2473,
+      "expo_moy": 0.5398301657905378,
+      "rotations_an": 1.4050179211469536
+    },
+    {
+      "nom": "T10Y2Y|120|0.5|dessus",
+      "sharpe": 0.7183380404527595,
+      "n_obs": 2473,
+      "expo_moy": 0.4395471087747675,
+      "rotations_an": 0.4014336917562724
+    },
+    {
+      "nom": "T10Y2Y|120|0.25|dessus",
+      "sharpe": 0.7046287976167251,
+      "n_obs": 2473,
+      "expo_moy": 0.7137080469065912,
+      "rotations_an": 2.4086021505376345
+    },
+    {
+      "nom": "VIXCLS|20|0.25|dessous",
+      "sharpe": 0.7030425775911687,
+      "n_obs": 2473,
+      "expo_moy": 0.2175495349777598,
+      "rotations_an": 3.4121863799283156
+    },
+    {
+      "nom": "T10Y2Y|20|0.5|dessus",
+      "sharpe": 0.6971886454132403,
+      "n_obs": 2473,
+      "expo_moy": 0.4545086938940558,
+      "rotations_an": 1.2043010752688172
+    },
+    {
+      "nom": "DFII10|60|0.75|dessous",
+      "sharpe": 0.6924425752208614,
+      "n_obs": 2473,
+      "expo_moy": 0.5863323898099474,
+      "rotations_an": 2.4086021505376345
+    },
+    {
+      "nom": "T10YIE|60|0.25|dessous",
+      "sharpe": 0.6680220497572266,
+      "n_obs": 2473,
+      "expo_moy": 0.2244237767893247,
+      "rotations_an": 2.4086021505376345
+    },
+    {
+      "nom": "DFII10|20|0.75|dessous",
+      "sharpe": 0.6614979192710743,
+      "n_obs": 2473,
+      "expo_moy": 0.55438738374444,
+      "rotations_an": 2.609318996415771
+    },
+    {
+      "nom": "DGS10|120|0.25|dessus",
+      "sharpe": 0.6608539556024918,
+      "n_obs": 2473,
+      "expo_moy": 0.8018600889607764,
+      "rotations_an": 1.9068100358422941
+    },
+    {
+      "nom": "T10Y2Y|120|0.75|dessus",
+      "sharpe": 0.649544337298954,
+      "n_obs": 2473,
+      "expo_moy": 0.1819652244237768,
+      "rotations_an": 3.8136200716845883
+    },
+    {
+      "nom": "DFII10|120|0.75|dessous",
+      "sharpe": 0.6239948390325976,
+      "n_obs": 2473,
+      "expo_moy": 0.6740800646987465,
+      "rotations_an": 2.4086021505376345
+    },
+    {
+      "nom": "VIXCLS|20|0.5|dessous",
+      "sharpe": 0.6239836723463381,
+      "n_obs": 2473,
+      "expo_moy": 0.4116457743631217,
+      "rotations_an": 3.8136200716845883
+    },
+    {
+      "nom": "DGS10|20|0.75|dessous",
+      "sharpe": 0.6220591929965273,
+      "n_obs": 2473,
+      "expo_moy": 0.5159725030327538,
+      "rotations_an": 3.0107526881720434
+    },
+    {
+      "nom": "T10Y2Y|60|0.5|dessus",
+      "sharpe": 0.6108020042823935,
+      "n_obs": 2473,
+      "expo_moy": 0.4488475535786494,
+      "rotations_an": 1.2043010752688172
+    },
+    {
+      "nom": "T10YIE|120|0.75|dessous",
+      "sharpe": 0.6074685426071752,
+      "n_obs": 2473,
+      "expo_moy": 0.7792155276991508,
+      "rotations_an": 2.709677419354839
+    },
+    {
+      "nom": "T10YIE|120|0.5|dessous",
+      "sharpe": 0.5958436294724243,
+      "n_obs": 2473,
+      "expo_moy": 0.47189648200566114,
+      "rotations_an": 2.3082437275985663
+    },
+    {
+      "nom": "VIXCLS|120|0.5|dessous",
+      "sharpe": 0.5922849428990231,
+      "n_obs": 2473,
+      "expo_moy": 0.3493732308936514,
+      "rotations_an": 2.207885304659498
+    },
+    {
+      "nom": "VIXCLS|120|0.25|dessus",
+      "sharpe": 0.5898212637659235,
+      "n_obs": 2473,
+      "expo_moy": 0.8710068742418116,
+      "rotations_an": 0.7025089605734768
+    },
+    {
+      "nom": "DFII10|60|0.25|dessus",
+      "sharpe": 0.5705238760307516,
+      "n_obs": 2473,
+      "expo_moy": 0.6793368378487666,
+      "rotations_an": 1.5053763440860217
+    },
+    {
+      "nom": "DGS10|120|0.75|dessous",
+      "sharpe": 0.5596225113063569,
+      "n_obs": 2473,
+      "expo_moy": 0.6761019005256773,
+      "rotations_an": 2.207885304659498
+    },
+    {
+      "nom": "DFII10|120|0.25|dessus",
+      "sharpe": 0.5593618797225904,
+      "n_obs": 2473,
+      "expo_moy": 0.7897290739991912,
+      "rotations_an": 2.709677419354839
+    },
+    {
+      "nom": "T10YIE|60|0.75|dessous",
+      "sharpe": 0.5478189254894996,
+      "n_obs": 2473,
+      "expo_moy": 0.6663970885564092,
+      "rotations_an": 2.1075268817204305
+    },
+    {
+      "nom": "T10YIE|20|0.5|dessous",
+      "sharpe": 0.5239522406307477,
+      "n_obs": 2473,
+      "expo_moy": 0.41447634452082494,
+      "rotations_an": 2.5089605734767026
+    },
+    {
+      "nom": "T10YIE|20|0.25|dessous",
+      "sharpe": 0.5120022833335466,
+      "n_obs": 2473,
+      "expo_moy": 0.25394257986251517,
+      "rotations_an": 3.111111111111111
+    },
+    {
+      "nom": "DFII10|20|0.5|dessus",
+      "sharpe": 0.503239596650253,
+      "n_obs": 2473,
+      "expo_moy": 0.5317428224828143,
+      "rotations_an": 1.5053763440860217
+    },
+    {
+      "nom": "T10YIE|120|0.25|dessous",
+      "sharpe": 0.5008985086760067,
+      "n_obs": 2473,
+      "expo_moy": 0.09017387788111605,
+      "rotations_an": 2.207885304659498
+    },
+    {
+      "nom": "VIXCLS|60|0.75|dessous",
+      "sharpe": 0.4885075882770362,
+      "n_obs": 2473,
+      "expo_moy": 0.672866963202588,
+      "rotations_an": 1.9068100358422941
+    },
+    {
+      "nom": "T10YIE|20|0.75|dessous",
+      "sharpe": 0.4849294372762672,
+      "n_obs": 2473,
+      "expo_moy": 0.6130206227254347,
+      "rotations_an": 3.3118279569892475
+    },
+    {
+      "nom": "VIXCLS|60|0.25|dessus",
+      "sharpe": 0.48141615635700963,
+      "n_obs": 2473,
+      "expo_moy": 0.7646583097452487,
+      "rotations_an": 1.3046594982078854
+    },
+    {
+      "nom": "DFII10|20|0.25|dessus",
+      "sharpe": 0.4673206816907912,
+      "n_obs": 2473,
+      "expo_moy": 0.6324302466639709,
+      "rotations_an": 2.3082437275985663
+    },
+    {
+      "nom": "DFII10|60|0.5|dessous",
+      "sharpe": 0.46568662852512294,
+      "n_obs": 2473,
+      "expo_moy": 0.3623129801860089,
+      "rotations_an": 0.8028673835125448
+    },
+    {
+      "nom": "VIXCLS|120|0.75|dessous",
+      "sharpe": 0.4589727436432099,
+      "n_obs": 2473,
+      "expo_moy": 0.6938940558026688,
+      "rotations_an": 2.1075268817204305
+    },
+    {
+      "nom": "DGS10|20|0.25|dessus",
+      "sharpe": 0.45342135280707035,
+      "n_obs": 2473,
+      "expo_moy": 0.6898503841488072,
+      "rotations_an": 1.103942652329749
+    },
+    {
+      "nom": "DGS10|20|0.5|dessus",
+      "sharpe": 0.4495487213898035,
+      "n_obs": 2473,
+      "expo_moy": 0.5928022644561262,
+      "rotations_an": 1.9068100358422941
+    },
+    {
+      "nom": "T10YIE|60|0.5|dessus",
+      "sharpe": 0.44203989155116324,
+      "n_obs": 2473,
+      "expo_moy": 0.47998382531338457,
+      "rotations_an": 1.6057347670250897
+    },
+    {
+      "nom": "DFII10|120|0.5|dessus",
+      "sharpe": 0.4271347076362942,
+      "n_obs": 2473,
+      "expo_moy": 0.5418520016174687,
+      "rotations_an": 1.3046594982078854
+    },
+    {
+      "nom": "DGS10|60|0.5|dessous",
+      "sharpe": 0.4247517410805403,
+      "n_obs": 2473,
+      "expo_moy": 0.2850788515972503,
+      "rotations_an": 1.0035842293906811
+    },
+    {
+      "nom": "DGS10|120|0.5|dessus",
+      "sharpe": 0.4246247679676281,
+      "n_obs": 2473,
+      "expo_moy": 0.5661140315406389,
+      "rotations_an": 1.3046594982078854
+    },
+    {
+      "nom": "DGS10|60|0.25|dessus",
+      "sharpe": 0.41982680984195797,
+      "n_obs": 2473,
+      "expo_moy": 0.6926809543065103,
+      "rotations_an": 0.903225806451613
+    },
+    {
+      "nom": "VIXCLS|60|0.25|dessous",
+      "sharpe": 0.39731600729356026,
+      "n_obs": 2473,
+      "expo_moy": 0.1338455317428225,
+      "rotations_an": 1.2043010752688172
+    },
+    {
+      "nom": "VIXCLS|60|0.5|dessus",
+      "sharpe": 0.39552833459175796,
+      "n_obs": 2473,
+      "expo_moy": 0.5002021835826931,
+      "rotations_an": 3.3118279569892475
+    },
+    {
+      "nom": "VIXCLS|60|0.5|dessous",
+      "sharpe": 0.3904555761743628,
+      "n_obs": 2473,
+      "expo_moy": 0.3983016579053781,
+      "rotations_an": 3.4121863799283156
+    },
+    {
+      "nom": "DGS10|60|0.25|dessous",
+      "sharpe": 0.3884648329125924,
+      "n_obs": 2473,
+      "expo_moy": 0.20582288718156086,
+      "rotations_an": 0.8028673835125448
+    },
+    {
+      "nom": "DGS10|60|0.5|dessus",
+      "sharpe": 0.3830627870144065,
+      "n_obs": 2473,
+      "expo_moy": 0.6134249898908208,
+      "rotations_an": 0.903225806451613
+    },
+    {
+      "nom": "DGS10|120|0.5|dessous",
+      "sharpe": 0.37237058042082766,
+      "n_obs": 2473,
+      "expo_moy": 0.3323898099474323,
+      "rotations_an": 1.4050179211469536
+    },
+    {
+      "nom": "DFII10|120|0.5|dessous",
+      "sharpe": 0.37141544534087967,
+      "n_obs": 2473,
+      "expo_moy": 0.3566518398706025,
+      "rotations_an": 1.2043010752688172
+    },
+    {
+      "nom": "T10YIE|60|0.5|dessous",
+      "sharpe": 0.3618356131097507,
+      "n_obs": 2473,
+      "expo_moy": 0.4181156490093004,
+      "rotations_an": 1.7060931899641578
+    },
+    {
+      "nom": "DGS10|20|0.25|dessous",
+      "sharpe": 0.35787091410904304,
+      "n_obs": 2473,
+      "expo_moy": 0.20824909017387788,
+      "rotations_an": 1.0035842293906811
+    },
+    {
+      "nom": "T10YIE|120|0.25|dessus",
+      "sharpe": 0.3546502506625954,
+      "n_obs": 2473,
+      "expo_moy": 0.8083299636069551,
+      "rotations_an": 2.3082437275985663
+    },
+    {
+      "nom": "VIXCLS|20|0.25|dessus",
+      "sharpe": 0.3420809361804163,
+      "n_obs": 2473,
+      "expo_moy": 0.6809543065103114,
+      "rotations_an": 3.512544802867384
+    },
+    {
+      "nom": "DFII10|60|0.5|dessus",
+      "sharpe": 0.3409821040736543,
+      "n_obs": 2473,
+      "expo_moy": 0.5361908613020623,
+      "rotations_an": 0.903225806451613
+    },
+    {
+      "nom": "VIXCLS|120|0.5|dessus",
+      "sharpe": 0.3282996830085921,
+      "n_obs": 2473,
+      "expo_moy": 0.5491306105944197,
+      "rotations_an": 2.1075268817204305
+    },
+    {
+      "nom": "DGS10|20|0.5|dessous",
+      "sharpe": 0.30991244486069647,
+      "n_obs": 2473,
+      "expo_moy": 0.3048928427011727,
+      "rotations_an": 1.806451612903226
+    },
+    {
+      "nom": "VIXCLS|120|0.75|dessus",
+      "sharpe": 0.3079543373163676,
+      "n_obs": 2473,
+      "expo_moy": 0.20460978568540233,
+      "rotations_an": 2.0071684587813623
+    },
+    {
+      "nom": "VIXCLS|60|0.75|dessus",
+      "sharpe": 0.30193106732360786,
+      "n_obs": 2473,
+      "expo_moy": 0.2256368782854832,
+      "rotations_an": 1.806451612903226
+    },
+    {
+      "nom": "DFII10|20|0.25|dessous",
+      "sharpe": 0.2982763472003077,
+      "n_obs": 2473,
+      "expo_moy": 0.26607359482410026,
+      "rotations_an": 2.207885304659498
+    },
+    {
+      "nom": "DFII10|20|0.5|dessous",
+      "sharpe": 0.2961635276608237,
+      "n_obs": 2473,
+      "expo_moy": 0.36595228467448443,
+      "rotations_an": 1.6057347670250897
+    },
+    {
+      "nom": "VIXCLS|20|0.5|dessus",
+      "sharpe": 0.2788123101066677,
+      "n_obs": 2473,
+      "expo_moy": 0.48685806712494945,
+      "rotations_an": 3.71326164874552
+    },
+    {
+      "nom": "T10Y2Y|120|0.75|dessous",
+      "sharpe": 0.2740716556712584,
+      "n_obs": 2473,
+      "expo_moy": 0.7161342498989082,
+      "rotations_an": 3.9139784946236564
+    },
+    {
+      "nom": "T10YIE|20|0.25|dessus",
+      "sharpe": 0.25170534128400257,
+      "n_obs": 2473,
+      "expo_moy": 0.644561261625556,
+      "rotations_an": 3.2114695340501793
+    },
+    {
+      "nom": "T10YIE|20|0.75|dessus",
+      "sharpe": 0.22716235301294696,
+      "n_obs": 2473,
+      "expo_moy": 0.28305701577031944,
+      "rotations_an": 3.2114695340501793
+    },
+    {
+      "nom": "T10YIE|60|0.25|dessus",
+      "sharpe": 0.19733003398344406,
+      "n_obs": 2473,
+      "expo_moy": 0.6736756975333603,
+      "rotations_an": 2.5089605734767026
+    },
+    {
+      "nom": "DFII10|60|0.25|dessous",
+      "sharpe": 0.19518677459884698,
+      "n_obs": 2473,
+      "expo_moy": 0.21876263647391833,
+      "rotations_an": 1.4050179211469536
+    },
+    {
+      "nom": "T10Y2Y|60|0.5|dessous",
+      "sharpe": 0.14926701150569152,
+      "n_obs": 2473,
+      "expo_moy": 0.4492519207440356,
+      "rotations_an": 1.3046594982078854
+    },
+    {
+      "nom": "T10YIE|60|0.75|dessus",
+      "sharpe": 0.1477153709888857,
+      "n_obs": 2473,
+      "expo_moy": 0.23210675293166194,
+      "rotations_an": 2.0071684587813623
+    },
+    {
+      "nom": "T10YIE|120|0.5|dessus",
+      "sharpe": 0.13356383735681016,
+      "n_obs": 2473,
+      "expo_moy": 0.42620299231702385,
+      "rotations_an": 2.207885304659498
+    },
+    {
+      "nom": "DFII10|120|0.25|dessous",
+      "sharpe": 0.11728121671337653,
+      "n_obs": 2473,
+      "expo_moy": 0.1087747674888799,
+      "rotations_an": 2.609318996415771
+    },
+    {
+      "nom": "T10YIE|20|0.5|dessus",
+      "sharpe": 0.11283356040951936,
+      "n_obs": 2473,
+      "expo_moy": 0.4820056611403154,
+      "rotations_an": 2.4086021505376345
+    },
+    {
+      "nom": "DGS10|120|0.75|dessus",
+      "sharpe": 0.10748599864391582,
+      "n_obs": 2473,
+      "expo_moy": 0.22199757379700769,
+      "rotations_an": 2.1075268817204305
+    },
+    {
+      "nom": "T10Y2Y|20|0.5|dessous",
+      "sharpe": 0.059634477686249646,
+      "n_obs": 2473,
+      "expo_moy": 0.44399514759401537,
+      "rotations_an": 1.3046594982078854
+    },
+    {
+      "nom": "DGS10|20|0.75|dessus",
+      "sharpe": 0.050972943832051025,
+      "n_obs": 2473,
+      "expo_moy": 0.3821269712899313,
+      "rotations_an": 2.9103942652329753
+    },
+    {
+      "nom": "VIXCLS|20|0.75|dessus",
+      "sharpe": 0.04928535538021681,
+      "n_obs": 2473,
+      "expo_moy": 0.22523251112009704,
+      "rotations_an": 2.709677419354839
+    },
+    {
+      "nom": "T10Y2Y|120|0.5|dessous",
+      "sharpe": 0.04467551796854469,
+      "n_obs": 2473,
+      "expo_moy": 0.4589567327133037,
+      "rotations_an": 0.5017921146953406
+    },
+    {
+      "nom": "T10Y2Y|60|0.75|dessous",
+      "sharpe": 0.03506438316909857,
+      "n_obs": 2473,
+      "expo_moy": 0.5596441568944601,
+      "rotations_an": 1.5053763440860217
+    },
+    {
+      "nom": "T10Y2Y|20|0.75|dessous",
+      "sharpe": 0.03258522905331347,
+      "n_obs": 2473,
+      "expo_moy": 0.5608572583906187,
+      "rotations_an": 2.1075268817204305
+    },
+    {
+      "nom": "DFII10|20|0.75|dessus",
+      "sharpe": 0.027677387795430566,
+      "n_obs": 2473,
+      "expo_moy": 0.34371209057824503,
+      "rotations_an": 2.5089605734767026
+    },
+    {
+      "nom": "DFII10|120|0.75|dessus",
+      "sharpe": -0.0006139214445442802,
+      "n_obs": 2473,
+      "expo_moy": 0.22401940962393854,
+      "rotations_an": 2.3082437275985663
+    },
+    {
+      "nom": "DGS10|120|0.25|dessous",
+      "sharpe": -0.003576342880618086,
+      "n_obs": 2473,
+      "expo_moy": 0.09623938536190861,
+      "rotations_an": 1.806451612903226
+    },
+    {
+      "nom": "DFII10|60|0.75|dessus",
+      "sharpe": -0.041642696951475155,
+      "n_obs": 2473,
+      "expo_moy": 0.3109583501819652,
+      "rotations_an": 2.3082437275985663
+    },
+    {
+      "nom": "T10Y2Y|20|0.25|dessous",
+      "sharpe": -0.04890681594477355,
+      "n_obs": 2473,
+      "expo_moy": 0.35867367569753333,
+      "rotations_an": 1.5053763440860217
+    },
+    {
+      "nom": "T10Y2Y|60|0.25|dessous",
+      "sharpe": -0.06867846887657096,
+      "n_obs": 2473,
+      "expo_moy": 0.35867367569753333,
+      "rotations_an": 1.5053763440860217
+    },
+    {
+      "nom": "VIXCLS|120|0.25|dessous",
+      "sharpe": -0.09884534133691131,
+      "n_obs": 2473,
+      "expo_moy": 0.027496967246259604,
+      "rotations_an": 0.6021505376344086
+    },
+    {
+      "nom": "DGS10|60|0.75|dessus",
+      "sharpe": -0.10197756984548755,
+      "n_obs": 2473,
+      "expo_moy": 0.3469470279013344,
+      "rotations_an": 1.5053763440860217
+    },
+    {
+      "nom": "T10YIE|120|0.75|dessus",
+      "sharpe": -0.11400294198628455,
+      "n_obs": 2473,
+      "expo_moy": 0.11888394662353417,
+      "rotations_an": 2.609318996415771
+    },
+    {
+      "nom": "T10Y2Y|120|0.25|dessous",
+      "sharpe": -0.19936001957726138,
+      "n_obs": 2473,
+      "expo_moy": 0.18398706025070763,
+      "rotations_an": 2.5089605734767026
+    }
+  ]
+}
