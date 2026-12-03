@@ -1,9 +1,9 @@
 {
   "fraicheur": {
-    "genere_le_utc": "2026-12-03T05:01:18+00:00",
+    "genere_le_utc": "2026-12-03T20:18:27+00:00",
     "date_donnees": "2026-12-01",
     "validite_heures": 24.0,
-    "perime_apres_utc": "2026-12-04T05:01:18+00:00",
+    "perime_apres_utc": "2026-12-04T20:18:27+00:00",
     "execution_complete": true,
     "controle_attendu_de_l_aval": "REFUSER ce fichier si l'heure UTC courante dépasse `perime_apres_utc`, si `date_donnees` ne correspond pas à la date d'arrêté examinée, ou si `execution_complete` est absent ou faux."
   },
@@ -4760,7 +4760,7 @@
           "ok": true,
           "esperance_avec_derive": -0.06158260414823165,
           "esperance_sans_derive": -0.07515341254072329,
-          "derive_en_sigma": 0.04545294717792044,
+          "derive_en_sigma": 0.04545294717792045,
           "note": "bandes recentrées sur la moyenne d'échantillon : si le signe de l'espérance change, elle était portée par la dérive en échantillon, pas par la forme de la distribution"
         },
         "16_arete_conditionnelle_mesuree": {
@@ -5147,7 +5147,7 @@
           "ok": true,
           "esperance_avec_derive": -0.06158260414823165,
           "esperance_sans_derive": -0.07515341254072329,
-          "derive_en_sigma": 0.04545294717792044,
+          "derive_en_sigma": 0.04545294717792045,
           "note": "bandes recentrées sur la moyenne d'échantillon : si le signe de l'espérance change, elle était portée par la dérive en échantillon, pas par la forme de la distribution"
         },
         "16_arete_conditionnelle_mesuree": {
@@ -5536,7 +5536,7 @@
           "ok": true,
           "esperance_avec_derive": 0.06158260414823165,
           "esperance_sans_derive": 0.07515341254072329,
-          "derive_en_sigma": 0.04545294717792044,
+          "derive_en_sigma": 0.04545294717792045,
           "note": "bandes recentrées sur la moyenne d'échantillon : si le signe de l'espérance change, elle était portée par la dérive en échantillon, pas par la forme de la distribution"
         },
         "16_arete_conditionnelle_mesuree": {
@@ -5922,7 +5922,7 @@
           "ok": true,
           "esperance_avec_derive": 0.06158260414823165,
           "esperance_sans_derive": 0.07515341254072329,
-          "derive_en_sigma": 0.04545294717792044,
+          "derive_en_sigma": 0.04545294717792045,
           "note": "bandes recentrées sur la moyenne d'échantillon : si le signe de l'espérance change, elle était portée par la dérive en échantillon, pas par la forme de la distribution"
         },
         "16_arete_conditionnelle_mesuree": {
