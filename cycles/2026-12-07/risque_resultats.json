@@ -1,0 +1,2192 @@
+{
+  "date_arrete": "2026-12-04",
+  "date_donnees_sp500": "2026-12-03",
+  "n_series": 26,
+  "n_cotations_sp500": 2509,
+  "n_rendements": 2508,
+  "methode_var_retenue_ex_ante": "historique",
+  "regle_fenetre_limite": "la plus longue fenêtre non rejetée par LR_cc",
+  "regle_valeur_critique_backtest_ex_ante": "calibrée par simulation sous H0, tailles réelles",
+  "var_retenue_pct": -3.1,
+  "var_limite_fondee": true,
+  "cellule_de_limite": {
+    "methode": "historique",
+    "fenetre": "1260",
+    "niveau": 0.99,
+    "LR_cc": 3.918,
+    "valeur_critique_calibree": 4.5221,
+    "p_conjoint_calibree": 0.0895,
+    "p_conjoint_asymptotique": 0.141
+  },
+  "fenetres": [
+    {
+      "fenetre": "252",
+      "n_obs": 252,
+      "debut_effectif": "2025-12-03",
+      "fin_effective": "2026-12-03",
+      "contient_drawdown_max": false,
+      "date_drawdown_max": "2020-03-23"
+    },
+    {
+      "fenetre": "504",
+      "n_obs": 504,
+      "debut_effectif": "2024-11-29",
+      "fin_effective": "2026-12-03",
+      "contient_drawdown_max": false,
+      "date_drawdown_max": "2020-03-23"
+    },
+    {
+      "fenetre": "1260",
+      "n_obs": 1260,
+      "debut_effectif": "2021-11-26",
+      "fin_effective": "2026-12-03",
+      "contient_drawdown_max": false,
+      "date_drawdown_max": "2020-03-23"
+    },
+    {
+      "fenetre": "complet",
+      "n_obs": 2508,
+      "debut_effectif": "2016-12-12",
+      "fin_effective": "2026-12-03",
+      "contient_drawdown_max": true,
+      "date_drawdown_max": "2020-03-23"
+    }
+  ],
+  "aucune_fenetre_courte_ne_contient_de_crise": true,
+  "var": [
+    {
+      "niveau": 0.95,
+      "fenetre": "252",
+      "n_obs": 252,
+      "debut_effectif": "2025-12-03",
+      "contient_drawdown_max": false,
+      "historique_pct": -1.5,
+      "historique_erreur_type_pct": 0.14760491353148883,
+      "johnson_su_pct": -1.5,
+      "annexe_parametrique_pct": -1.5,
+      "annexe_cornish_fisher_pct": null,
+      "cornish_fisher_motif": "kurtosis excédentaire 4.51 > seuil 1.2 : hors domaine de validité de l'expansion tronquée à l'ordre 4",
+      "cvar": {
+        "disponible": false,
+        "n_queue": 13,
+        "motif": "queue de 13 observation(s) < MIN_OBS_QUEUE=20 : refus de publier"
+      },
+      "statut_annexes": "publiées pour information, n'entrent dans aucune limite"
+    },
+    {
+      "niveau": 0.95,
+      "fenetre": "504",
+      "n_obs": 504,
+      "debut_effectif": "2024-11-29",
+      "contient_drawdown_max": false,
+      "historique_pct": -1.6,
+      "historique_erreur_type_pct": 0.10404729064169474,
+      "johnson_su_pct": -1.5,
+      "annexe_parametrique_pct": -1.7,
+      "annexe_cornish_fisher_pct": null,
+      "cornish_fisher_motif": "kurtosis excédentaire 13.77 > seuil 1.2 : hors domaine de validité de l'expansion tronquée à l'ordre 4",
+      "cvar": {
+        "disponible": true,
+        "n_queue": 26,
+        "valeur_pct": -2.5169089931122786,
+        "erreur_type_pct": 0.2301404988838544,
+        "valeur_arrondie_pct": -2.5,
+        "ic95_pct": [
+          -3.0,
+          -2.1
+        ]
+      },
+      "statut_annexes": "publiées pour information, n'entrent dans aucune limite"
+    },
+    {
+      "niveau": 0.95,
+      "fenetre": "1260",
+      "n_obs": 1260,
+      "debut_effectif": "2021-11-26",
+      "contient_drawdown_max": false,
+      "historique_pct": -1.69,
+      "historique_erreur_type_pct": 0.08052812898582826,
+      "johnson_su_pct": -1.65,
+      "annexe_parametrique_pct": -1.77,
+      "annexe_cornish_fisher_pct": null,
+      "cornish_fisher_motif": "kurtosis excédentaire 6.09 > seuil 1.2 : hors domaine de validité de l'expansion tronquée à l'ordre 4",
+      "cvar": {
+        "disponible": true,
+        "n_queue": 63,
+        "valeur_pct": -2.574308537874671,
+        "erreur_type_pct": 0.11517295717331151,
+        "valeur_arrondie_pct": -2.6,
+        "ic95_pct": [
+          -2.8,
+          -2.3
+        ]
+      },
+      "statut_annexes": "publiées pour information, n'entrent dans aucune limite"
+    },
+    {
+      "niveau": 0.95,
+      "fenetre": "complet",
+      "n_obs": 2508,
+      "debut_effectif": "2016-12-12",
+      "contient_drawdown_max": true,
+      "historique_pct": -1.72,
+      "historique_erreur_type_pct": 0.06986834624921327,
+      "johnson_su_pct": -1.72,
+      "annexe_parametrique_pct": -1.85,
+      "annexe_cornish_fisher_pct": null,
+      "cornish_fisher_motif": "kurtosis excédentaire 16.10 > seuil 1.2 : hors domaine de validité de l'expansion tronquée à l'ordre 4",
+      "cvar": {
+        "disponible": true,
+        "n_queue": 126,
+        "valeur_pct": -2.8468085975724393,
+        "erreur_type_pct": 0.13509928877556351,
+        "valeur_arrondie_pct": -2.8,
+        "ic95_pct": [
+          -3.1,
+          -2.6
+        ]
+      },
+      "statut_annexes": "publiées pour information, n'entrent dans aucune limite"
+    },
+    {
+      "niveau": 0.99,
+      "fenetre": "252",
+      "n_obs": 252,
+      "debut_effectif": "2025-12-03",
+      "contient_drawdown_max": false,
+      "historique_pct": -2.4,
+      "historique_erreur_type_pct": 0.7245126337022559,
+      "johnson_su_pct": -2.6,
+      "annexe_parametrique_pct": -2.2,
+      "annexe_cornish_fisher_pct": null,
+      "cornish_fisher_motif": "kurtosis excédentaire 4.51 > seuil 1.2 : hors domaine de validité de l'expansion tronquée à l'ordre 4",
+      "cvar": {
+        "disponible": false,
+        "n_queue": 3,
+        "motif": "queue de 3 observation(s) < MIN_OBS_QUEUE=20 : refus de publier"
+      },
+      "statut_annexes": "publiées pour information, n'entrent dans aucune limite"
+    },
+    {
+      "niveau": 0.99,
+      "fenetre": "504",
+      "n_obs": 504,
+      "debut_effectif": "2024-11-29",
+      "contient_drawdown_max": false,
+      "historique_pct": -3.0,
+      "historique_erreur_type_pct": 0.6806806837096278,
+      "johnson_su_pct": -2.8,
+      "annexe_parametrique_pct": -2.5,
+      "annexe_cornish_fisher_pct": null,
+      "cornish_fisher_motif": "kurtosis excédentaire 13.77 > seuil 1.2 : hors domaine de validité de l'expansion tronquée à l'ordre 4",
+      "cvar": {
+        "disponible": false,
+        "n_queue": 6,
+        "motif": "queue de 6 observation(s) < MIN_OBS_QUEUE=20 : refus de publier"
+      },
+      "statut_annexes": "publiées pour information, n'entrent dans aucune limite"
+    },
+    {
+      "niveau": 0.99,
+      "fenetre": "1260",
+      "n_obs": 1260,
+      "debut_effectif": "2021-11-26",
+      "contient_drawdown_max": false,
+      "historique_pct": -3.1,
+      "historique_erreur_type_pct": 0.2675395664306811,
+      "johnson_su_pct": -2.9,
+      "annexe_parametrique_pct": -2.5,
+      "annexe_cornish_fisher_pct": null,
+      "cornish_fisher_motif": "kurtosis excédentaire 6.09 > seuil 1.2 : hors domaine de validité de l'expansion tronquée à l'ordre 4",
+      "cvar": {
+        "disponible": false,
+        "n_queue": 13,
+        "motif": "queue de 13 observation(s) < MIN_OBS_QUEUE=20 : refus de publier"
+      },
+      "statut_annexes": "publiées pour information, n'entrent dans aucune limite"
+    },
+    {
+      "niveau": 0.99,
+      "fenetre": "complet",
+      "n_obs": 2508,
+      "debut_effectif": "2016-12-12",
+      "contient_drawdown_max": true,
+      "historique_pct": -3.4,
+      "historique_erreur_type_pct": 0.18872588226914308,
+      "johnson_su_pct": -3.4,
+      "annexe_parametrique_pct": -2.6,
+      "annexe_cornish_fisher_pct": null,
+      "cornish_fisher_motif": "kurtosis excédentaire 16.10 > seuil 1.2 : hors domaine de validité de l'expansion tronquée à l'ordre 4",
+      "cvar": {
+        "disponible": true,
+        "n_queue": 26,
+        "valeur_pct": -4.950206012248133,
+        "erreur_type_pct": 0.42997644777944977,
+        "valeur_arrondie_pct": -5.0,
+        "ic95_pct": [
+          -5.8,
+          -4.1
+        ]
+      },
+      "statut_annexes": "publiées pour information, n'entrent dans aucune limite"
+    }
+  ],
+  "ecart_max_methodes_valides_pt": 0.20000000000000018,
+  "backtest": [
+    {
+      "fenetre": "252",
+      "niveau": 0.95,
+      "methode": "historique",
+      "hors_echantillon": true,
+      "n_tests": 2256,
+      "n_jours_calibrables": 2256,
+      "n_jours_ecartes_sans_var": 0,
+      "taux_echec_modele_pct": 0.0,
+      "depassements_observes": 129,
+      "depassements_attendus": 112.8,
+      "ic95_binomial": [
+        93,
+        134
+      ],
+      "LR_uc": 2.3453,
+      "p_kupiec": 0.1257,
+      "LR_ind": 22.5929,
+      "p_christoffersen": 0.0,
+      "LR_cc": 24.9383,
+      "p_conjoint": 0.0,
+      "regle_de_decision": "calibrée par simulation sous H0, tailles réelles",
+      "valeur_critique_5pct_calibree": 6.0978,
+      "valeur_critique_5pct_asymptotique": 5.9915,
+      "valeur_critique_kupiec_calibree": 3.8812,
+      "valeur_critique_christoffersen_calibree": 4.0032,
+      "p_kupiec_calibree": 0.1402,
+      "p_christoffersen_calibree": 0.0,
+      "p_conjoint_calibree": 0.0,
+      "n_simulations_calibration": 20000,
+      "graine_calibration": 20260814,
+      "rejetee_asymptotique": true,
+      "rejetee_calibree": true,
+      "verdicts_divergent": false,
+      "matrice_transition": {
+        "n00": 2019,
+        "n01": 107,
+        "n10": 107,
+        "n11": 22
+      },
+      "rejetee": true,
+      "consequence": "RETIRÉE du tableau des limites"
+    },
+    {
+      "fenetre": "252",
+      "niveau": 0.95,
+      "methode": "parametrique",
+      "hors_echantillon": true,
+      "n_tests": 2256,
+      "n_jours_calibrables": 2256,
+      "n_jours_ecartes_sans_var": 0,
+      "taux_echec_modele_pct": 0.0,
+      "depassements_observes": 136,
+      "depassements_attendus": 112.8,
+      "ic95_binomial": [
+        93,
+        134
+      ],
+      "LR_uc": 4.7265,
+      "p_kupiec": 0.0297,
+      "LR_ind": 19.0047,
+      "p_christoffersen": 0.0,
+      "LR_cc": 23.7312,
+      "p_conjoint": 0.0,
+      "regle_de_decision": "calibrée par simulation sous H0, tailles réelles",
+      "valeur_critique_5pct_calibree": 6.0978,
+      "valeur_critique_5pct_asymptotique": 5.9915,
+      "valeur_critique_kupiec_calibree": 3.8812,
+      "valeur_critique_christoffersen_calibree": 4.0032,
+      "p_kupiec_calibree": 0.032,
+      "p_christoffersen_calibree": 0.0001,
+      "p_conjoint_calibree": 0.0,
+      "n_simulations_calibration": 20000,
+      "graine_calibration": 20260814,
+      "rejetee_asymptotique": true,
+      "rejetee_calibree": true,
+      "verdicts_divergent": false,
+      "matrice_transition": {
+        "n00": 2005,
+        "n01": 114,
+        "n10": 114,
+        "n11": 22
+      },
+      "rejetee": true,
+      "consequence": "RETIRÉE du tableau des limites"
+    },
+    {
+      "fenetre": "252",
+      "niveau": 0.95,
+      "methode": "johnson_su",
+      "hors_echantillon": true,
+      "n_tests": 2091,
+      "n_jours_calibrables": 2256,
+      "n_jours_ecartes_sans_var": 165,
+      "taux_echec_modele_pct": 7.314,
+      "depassements_observes": 131,
+      "depassements_attendus": 104.6,
+      "ic95_binomial": [
+        85,
+        124
+      ],
+      "LR_uc": 6.5431,
+      "p_kupiec": 0.0105,
+      "LR_ind": 16.7125,
+      "p_christoffersen": 0.0,
+      "LR_cc": 23.2557,
+      "p_conjoint": 0.0,
+      "regle_de_decision": "calibrée par simulation sous H0, tailles réelles",
+      "valeur_critique_5pct_calibree": 6.156,
+      "valeur_critique_5pct_asymptotique": 5.9915,
+      "valeur_critique_kupiec_calibree": 3.9733,
+      "valeur_critique_christoffersen_calibree": 4.0734,
+      "p_kupiec_calibree": 0.0131,
+      "p_christoffersen_calibree": 0.0,
+      "p_conjoint_calibree": 0.0,
+      "n_simulations_calibration": 20000,
+      "graine_calibration": 20260814,
+      "rejetee_asymptotique": true,
+      "rejetee_calibree": true,
+      "verdicts_divergent": false,
+      "matrice_transition": {
+        "n00": 1849,
+        "n01": 110,
+        "n10": 110,
+        "n11": 21
+      },
+      "rejetee": true,
+      "consequence": "RETIRÉE du tableau des limites"
+    },
+    {
+      "fenetre": "252",
+      "niveau": 0.99,
+      "methode": "historique",
+      "hors_echantillon": true,
+      "n_tests": 2256,
+      "n_jours_calibrables": 2256,
+      "n_jours_ecartes_sans_var": 0,
+      "taux_echec_modele_pct": 0.0,
+      "depassements_observes": 42,
+      "depassements_attendus": 22.6,
+      "ic95_binomial": [
+        14,
+        32
+      ],
+      "LR_uc": 13.495,
+      "p_kupiec": 0.0002,
+      "LR_ind": 15.4055,
+      "p_christoffersen": 0.0001,
+      "LR_cc": 28.9005,
+      "p_conjoint": 0.0,
+      "regle_de_decision": "calibrée par simulation sous H0, tailles réelles",
+      "valeur_critique_5pct_calibree": 5.0706,
+      "valeur_critique_5pct_asymptotique": 5.9915,
+      "valeur_critique_kupiec_calibree": 3.7934,
+      "valeur_critique_christoffersen_calibree": 2.0606,
+      "p_kupiec_calibree": 0.0003,
+      "p_christoffersen_calibree": 0.0,
+      "p_conjoint_calibree": 0.0,
+      "n_simulations_calibration": 20000,
+      "graine_calibration": 20260814,
+      "rejetee_asymptotique": true,
+      "rejetee_calibree": true,
+      "verdicts_divergent": false,
+      "matrice_transition": {
+        "n00": 2177,
+        "n01": 36,
+        "n10": 36,
+        "n11": 6
+      },
+      "rejetee": true,
+      "consequence": "RETIRÉE du tableau des limites"
+    },
+    {
+      "fenetre": "252",
+      "niveau": 0.99,
+      "methode": "parametrique",
+      "hors_echantillon": true,
+      "n_tests": 2256,
+      "n_jours_calibrables": 2256,
+      "n_jours_ecartes_sans_var": 0,
+      "taux_echec_modele_pct": 0.0,
+      "depassements_observes": 69,
+      "depassements_attendus": 22.6,
+      "ic95_binomial": [
+        14,
+        32
+      ],
+      "LR_uc": 62.3665,
+      "p_kupiec": 0.0,
+      "LR_ind": 13.8138,
+      "p_christoffersen": 0.0002,
+      "LR_cc": 76.1802,
+      "p_conjoint": 0.0,
+      "regle_de_decision": "calibrée par simulation sous H0, tailles réelles",
+      "valeur_critique_5pct_calibree": 5.0706,
+      "valeur_critique_5pct_asymptotique": 5.9915,
+      "valeur_critique_kupiec_calibree": 3.7934,
+      "valeur_critique_christoffersen_calibree": 2.0606,
+      "p_kupiec_calibree": 0.0,
+      "p_christoffersen_calibree": 0.0,
+      "p_conjoint_calibree": 0.0,
+      "n_simulations_calibration": 20000,
+      "graine_calibration": 20260814,
+      "rejetee_asymptotique": true,
+      "rejetee_calibree": true,
+      "verdicts_divergent": false,
+      "matrice_transition": {
+        "n00": 2126,
+        "n01": 60,
+        "n10": 60,
+        "n11": 9
+      },
+      "rejetee": true,
+      "consequence": "RETIRÉE du tableau des limites"
+    },
+    {
+      "fenetre": "252",
+      "niveau": 0.99,
+      "methode": "johnson_su",
+      "hors_echantillon": true,
+      "n_tests": 2091,
+      "n_jours_calibrables": 2256,
+      "n_jours_ecartes_sans_var": 165,
+      "taux_echec_modele_pct": 7.314,
+      "depassements_observes": 40,
+      "depassements_attendus": 20.9,
+      "ic95_binomial": [
+        12,
+        30
+      ],
+      "LR_uc": 13.8887,
+      "p_kupiec": 0.0002,
+      "LR_ind": 11.2548,
+      "p_christoffersen": 0.0008,
+      "LR_cc": 25.1435,
+      "p_conjoint": 0.0,
+      "regle_de_decision": "calibrée par simulation sous H0, tailles réelles",
+      "valeur_critique_5pct_calibree": 5.2159,
+      "valeur_critique_5pct_asymptotique": 5.9915,
+      "valeur_critique_kupiec_calibree": 3.5182,
+      "valeur_critique_christoffersen_calibree": 2.1201,
+      "p_kupiec_calibree": 0.0001,
+      "p_christoffersen_calibree": 0.0003,
+      "p_conjoint_calibree": 0.0,
+      "n_simulations_calibration": 20000,
+      "graine_calibration": 20260814,
+      "rejetee_asymptotique": true,
+      "rejetee_calibree": true,
+      "verdicts_divergent": false,
+      "matrice_transition": {
+        "n00": 2015,
+        "n01": 35,
+        "n10": 35,
+        "n11": 5
+      },
+      "rejetee": true,
+      "consequence": "RETIRÉE du tableau des limites"
+    },
+    {
+      "fenetre": "504",
+      "niveau": 0.95,
+      "methode": "historique",
+      "hors_echantillon": true,
+      "n_tests": 2004,
+      "n_jours_calibrables": 2004,
+      "n_jours_ecartes_sans_var": 0,
+      "taux_echec_modele_pct": 0.0,
+      "depassements_observes": 99,
+      "depassements_attendus": 100.2,
+      "ic95_binomial": [
+        82,
+        120
+      ],
+      "LR_uc": 0.0152,
+      "p_kupiec": 0.9019,
+      "LR_ind": 10.6661,
+      "p_christoffersen": 0.0011,
+      "LR_cc": 10.6813,
+      "p_conjoint": 0.0048,
+      "regle_de_decision": "calibrée par simulation sous H0, tailles réelles",
+      "valeur_critique_5pct_calibree": 6.0188,
+      "valeur_critique_5pct_asymptotique": 5.9915,
+      "valeur_critique_kupiec_calibree": 3.6998,
+      "valeur_critique_christoffersen_calibree": 3.9873,
+      "p_kupiec_calibree": 0.9193,
+      "p_christoffersen_calibree": 0.0017,
+      "p_conjoint_calibree": 0.0051,
+      "n_simulations_calibration": 20000,
+      "graine_calibration": 20260814,
+      "rejetee_asymptotique": true,
+      "rejetee_calibree": true,
+      "verdicts_divergent": false,
+      "matrice_transition": {
+        "n00": 1818,
+        "n01": 86,
+        "n10": 86,
+        "n11": 13
+      },
+      "rejetee": true,
+      "consequence": "RETIRÉE du tableau des limites"
+    },
+    {
+      "fenetre": "504",
+      "niveau": 0.95,
+      "methode": "parametrique",
+      "hors_echantillon": true,
+      "n_tests": 2004,
+      "n_jours_calibrables": 2004,
+      "n_jours_ecartes_sans_var": 0,
+      "taux_echec_modele_pct": 0.0,
+      "depassements_observes": 100,
+      "depassements_attendus": 100.2,
+      "ic95_binomial": [
+        82,
+        120
+      ],
+      "LR_uc": 0.0004,
+      "p_kupiec": 0.9836,
+      "LR_ind": 15.2301,
+      "p_christoffersen": 0.0001,
+      "LR_cc": 15.2305,
+      "p_conjoint": 0.0005,
+      "regle_de_decision": "calibrée par simulation sous H0, tailles réelles",
+      "valeur_critique_5pct_calibree": 6.0188,
+      "valeur_critique_5pct_asymptotique": 5.9915,
+      "valeur_critique_kupiec_calibree": 3.6998,
+      "valeur_critique_christoffersen_calibree": 3.9873,
+      "p_kupiec_calibree": 1.0,
+      "p_christoffersen_calibree": 0.0001,
+      "p_conjoint_calibree": 0.0004,
+      "n_simulations_calibration": 20000,
+      "graine_calibration": 20260814,
+      "rejetee_asymptotique": true,
+      "rejetee_calibree": true,
+      "verdicts_divergent": false,
+      "matrice_transition": {
+        "n00": 1818,
+        "n01": 85,
+        "n10": 85,
+        "n11": 15
+      },
+      "rejetee": true,
+      "consequence": "RETIRÉE du tableau des limites"
+    },
+    {
+      "fenetre": "504",
+      "niveau": 0.95,
+      "methode": "johnson_su",
+      "hors_echantillon": true,
+      "n_tests": 2004,
+      "n_jours_calibrables": 2004,
+      "n_jours_ecartes_sans_var": 0,
+      "taux_echec_modele_pct": 0.0,
+      "depassements_observes": 106,
+      "depassements_attendus": 100.2,
+      "ic95_binomial": [
+        82,
+        120
+      ],
+      "LR_uc": 0.3471,
+      "p_kupiec": 0.5557,
+      "LR_ind": 12.5896,
+      "p_christoffersen": 0.0004,
+      "LR_cc": 12.9367,
+      "p_conjoint": 0.0016,
+      "regle_de_decision": "calibrée par simulation sous H0, tailles réelles",
+      "valeur_critique_5pct_calibree": 6.0188,
+      "valeur_critique_5pct_asymptotique": 5.9915,
+      "valeur_critique_kupiec_calibree": 3.6998,
+      "valeur_critique_christoffersen_calibree": 3.9873,
+      "p_kupiec_calibree": 0.5742,
+      "p_christoffersen_calibree": 0.0005,
+      "p_conjoint_calibree": 0.0016,
+      "n_simulations_calibration": 20000,
+      "graine_calibration": 20260814,
+      "rejetee_asymptotique": true,
+      "rejetee_calibree": true,
+      "verdicts_divergent": false,
+      "matrice_transition": {
+        "n00": 1806,
+        "n01": 91,
+        "n10": 91,
+        "n11": 15
+      },
+      "rejetee": true,
+      "consequence": "RETIRÉE du tableau des limites"
+    },
+    {
+      "fenetre": "504",
+      "niveau": 0.99,
+      "methode": "historique",
+      "hors_echantillon": true,
+      "n_tests": 2004,
+      "n_jours_calibrables": 2004,
+      "n_jours_ecartes_sans_var": 0,
+      "taux_echec_modele_pct": 0.0,
+      "depassements_observes": 31,
+      "depassements_attendus": 20.0,
+      "ic95_binomial": [
+        12,
+        29
+      ],
+      "LR_uc": 5.1886,
+      "p_kupiec": 0.0227,
+      "LR_ind": 6.3892,
+      "p_christoffersen": 0.0115,
+      "LR_cc": 11.5778,
+      "p_conjoint": 0.0031,
+      "regle_de_decision": "calibrée par simulation sous H0, tailles réelles",
+      "valeur_critique_5pct_calibree": 5.0462,
+      "valeur_critique_5pct_asymptotique": 5.9915,
+      "valeur_critique_kupiec_calibree": 3.8048,
+      "valeur_critique_christoffersen_calibree": 2.0472,
+      "p_kupiec_calibree": 0.0219,
+      "p_christoffersen_calibree": 0.0031,
+      "p_conjoint_calibree": 0.0011,
+      "n_simulations_calibration": 20000,
+      "graine_calibration": 20260814,
+      "rejetee_asymptotique": true,
+      "rejetee_calibree": true,
+      "verdicts_divergent": false,
+      "matrice_transition": {
+        "n00": 1944,
+        "n01": 28,
+        "n10": 28,
+        "n11": 3
+      },
+      "rejetee": true,
+      "consequence": "RETIRÉE du tableau des limites"
+    },
+    {
+      "fenetre": "504",
+      "niveau": 0.99,
+      "methode": "parametrique",
+      "hors_echantillon": true,
+      "n_tests": 2004,
+      "n_jours_calibrables": 2004,
+      "n_jours_ecartes_sans_var": 0,
+      "taux_echec_modele_pct": 0.0,
+      "depassements_observes": 50,
+      "depassements_attendus": 20.0,
+      "ic95_binomial": [
+        12,
+        29
+      ],
+      "LR_uc": 31.964,
+      "p_kupiec": 0.0,
+      "LR_ind": 10.3075,
+      "p_christoffersen": 0.0013,
+      "LR_cc": 42.2715,
+      "p_conjoint": 0.0,
+      "regle_de_decision": "calibrée par simulation sous H0, tailles réelles",
+      "valeur_critique_5pct_calibree": 5.0462,
+      "valeur_critique_5pct_asymptotique": 5.9915,
+      "valeur_critique_kupiec_calibree": 3.8048,
+      "valeur_critique_christoffersen_calibree": 2.0472,
+      "p_kupiec_calibree": 0.0,
+      "p_christoffersen_calibree": 0.0005,
+      "p_conjoint_calibree": 0.0,
+      "n_simulations_calibration": 20000,
+      "graine_calibration": 20260814,
+      "rejetee_asymptotique": true,
+      "rejetee_calibree": true,
+      "verdicts_divergent": false,
+      "matrice_transition": {
+        "n00": 1909,
+        "n01": 44,
+        "n10": 44,
+        "n11": 6
+      },
+      "rejetee": true,
+      "consequence": "RETIRÉE du tableau des limites"
+    },
+    {
+      "fenetre": "504",
+      "niveau": 0.99,
+      "methode": "johnson_su",
+      "hors_echantillon": true,
+      "n_tests": 2004,
+      "n_jours_calibrables": 2004,
+      "n_jours_ecartes_sans_var": 0,
+      "taux_echec_modele_pct": 0.0,
+      "depassements_observes": 33,
+      "depassements_attendus": 20.0,
+      "ic95_binomial": [
+        12,
+        29
+      ],
+      "LR_uc": 7.0841,
+      "p_kupiec": 0.0078,
+      "LR_ind": 5.72,
+      "p_christoffersen": 0.0168,
+      "LR_cc": 12.8042,
+      "p_conjoint": 0.0017,
+      "regle_de_decision": "calibrée par simulation sous H0, tailles réelles",
+      "valeur_critique_5pct_calibree": 5.0462,
+      "valeur_critique_5pct_asymptotique": 5.9915,
+      "valeur_critique_kupiec_calibree": 3.8048,
+      "valeur_critique_christoffersen_calibree": 2.0472,
+      "p_kupiec_calibree": 0.0099,
+      "p_christoffersen_calibree": 0.0051,
+      "p_conjoint_calibree": 0.0008,
+      "n_simulations_calibration": 20000,
+      "graine_calibration": 20260814,
+      "rejetee_asymptotique": true,
+      "rejetee_calibree": true,
+      "verdicts_divergent": false,
+      "matrice_transition": {
+        "n00": 1940,
+        "n01": 30,
+        "n10": 30,
+        "n11": 3
+      },
+      "rejetee": true,
+      "consequence": "RETIRÉE du tableau des limites"
+    },
+    {
+      "fenetre": "1260",
+      "niveau": 0.95,
+      "methode": "historique",
+      "hors_echantillon": true,
+      "n_tests": 1248,
+      "n_jours_calibrables": 1248,
+      "n_jours_ecartes_sans_var": 0,
+      "taux_echec_modele_pct": 0.0,
+      "depassements_observes": 51,
+      "depassements_attendus": 62.4,
+      "ic95_binomial": [
+        48,
+        78
+      ],
+      "LR_uc": 2.3318,
+      "p_kupiec": 0.1268,
+      "LR_ind": 5.5081,
+      "p_christoffersen": 0.0189,
+      "LR_cc": 7.8399,
+      "p_conjoint": 0.0198,
+      "regle_de_decision": "calibrée par simulation sous H0, tailles réelles",
+      "valeur_critique_5pct_calibree": 6.4634,
+      "valeur_critique_5pct_asymptotique": 5.9915,
+      "valeur_critique_kupiec_calibree": 3.7872,
+      "valeur_critique_christoffersen_calibree": 4.6192,
+      "p_kupiec_calibree": 0.137,
+      "p_christoffersen_calibree": 0.0316,
+      "p_conjoint_calibree": 0.0221,
+      "n_simulations_calibration": 20000,
+      "graine_calibration": 20260814,
+      "rejetee_asymptotique": true,
+      "rejetee_calibree": true,
+      "verdicts_divergent": false,
+      "matrice_transition": {
+        "n00": 1151,
+        "n01": 45,
+        "n10": 45,
+        "n11": 6
+      },
+      "rejetee": true,
+      "consequence": "RETIRÉE du tableau des limites"
+    },
+    {
+      "fenetre": "1260",
+      "niveau": 0.95,
+      "methode": "parametrique",
+      "hors_echantillon": true,
+      "n_tests": 1248,
+      "n_jours_calibrables": 1248,
+      "n_jours_ecartes_sans_var": 0,
+      "taux_echec_modele_pct": 0.0,
+      "depassements_observes": 40,
+      "depassements_attendus": 62.4,
+      "ic95_binomial": [
+        48,
+        78
+      ],
+      "LR_uc": 9.6457,
+      "p_kupiec": 0.0019,
+      "LR_ind": 4.0593,
+      "p_christoffersen": 0.0439,
+      "LR_cc": 13.705,
+      "p_conjoint": 0.0011,
+      "regle_de_decision": "calibrée par simulation sous H0, tailles réelles",
+      "valeur_critique_5pct_calibree": 6.4634,
+      "valeur_critique_5pct_asymptotique": 5.9915,
+      "valeur_critique_kupiec_calibree": 3.7872,
+      "valeur_critique_christoffersen_calibree": 4.6192,
+      "p_kupiec_calibree": 0.0027,
+      "p_christoffersen_calibree": 0.0626,
+      "p_conjoint_calibree": 0.0009,
+      "n_simulations_calibration": 20000,
+      "graine_calibration": 20260814,
+      "rejetee_asymptotique": true,
+      "rejetee_calibree": true,
+      "verdicts_divergent": false,
+      "matrice_transition": {
+        "n00": 1171,
+        "n01": 36,
+        "n10": 36,
+        "n11": 4
+      },
+      "rejetee": true,
+      "consequence": "RETIRÉE du tableau des limites"
+    },
+    {
+      "fenetre": "1260",
+      "niveau": 0.95,
+      "methode": "johnson_su",
+      "hors_echantillon": true,
+      "n_tests": 1248,
+      "n_jours_calibrables": 1248,
+      "n_jours_ecartes_sans_var": 0,
+      "taux_echec_modele_pct": 0.0,
+      "depassements_observes": 50,
+      "depassements_attendus": 62.4,
+      "ic95_binomial": [
+        48,
+        78
+      ],
+      "LR_uc": 2.775,
+      "p_kupiec": 0.0957,
+      "LR_ind": 3.5382,
+      "p_christoffersen": 0.06,
+      "LR_cc": 6.3132,
+      "p_conjoint": 0.0426,
+      "regle_de_decision": "calibrée par simulation sous H0, tailles réelles",
+      "valeur_critique_5pct_calibree": 6.4634,
+      "valeur_critique_5pct_asymptotique": 5.9915,
+      "valeur_critique_kupiec_calibree": 3.7872,
+      "valeur_critique_christoffersen_calibree": 4.6192,
+      "p_kupiec_calibree": 0.1045,
+      "p_christoffersen_calibree": 0.0762,
+      "p_conjoint_calibree": 0.0537,
+      "n_simulations_calibration": 20000,
+      "graine_calibration": 20260814,
+      "rejetee_asymptotique": true,
+      "rejetee_calibree": false,
+      "verdicts_divergent": true,
+      "matrice_transition": {
+        "n00": 1152,
+        "n01": 45,
+        "n10": 45,
+        "n11": 5
+      },
+      "rejetee": false,
+      "consequence": "admissible comme limite"
+    },
+    {
+      "fenetre": "1260",
+      "niveau": 0.99,
+      "methode": "historique",
+      "hors_echantillon": true,
+      "n_tests": 1248,
+      "n_jours_calibrables": 1248,
+      "n_jours_ecartes_sans_var": 0,
+      "taux_echec_modele_pct": 0.0,
+      "depassements_observes": 10,
+      "depassements_attendus": 12.5,
+      "ic95_binomial": [
+        6,
+        20
+      ],
+      "LR_uc": 0.5341,
+      "p_kupiec": 0.4649,
+      "LR_ind": 3.3838,
+      "p_christoffersen": 0.0658,
+      "LR_cc": 3.918,
+      "p_conjoint": 0.141,
+      "regle_de_decision": "calibrée par simulation sous H0, tailles réelles",
+      "valeur_critique_5pct_calibree": 4.5221,
+      "valeur_critique_5pct_asymptotique": 5.9915,
+      "valeur_critique_kupiec_calibree": 4.2055,
+      "valeur_critique_christoffersen_calibree": 2.3877,
+      "p_kupiec_calibree": 0.492,
+      "p_christoffersen_calibree": 0.0212,
+      "p_conjoint_calibree": 0.0895,
+      "n_simulations_calibration": 20000,
+      "graine_calibration": 20260814,
+      "rejetee_asymptotique": false,
+      "rejetee_calibree": false,
+      "verdicts_divergent": false,
+      "matrice_transition": {
+        "n00": 1228,
+        "n01": 9,
+        "n10": 9,
+        "n11": 1
+      },
+      "rejetee": false,
+      "consequence": "admissible comme limite"
+    },
+    {
+      "fenetre": "1260",
+      "niveau": 0.99,
+      "methode": "parametrique",
+      "hors_echantillon": true,
+      "n_tests": 1248,
+      "n_jours_calibrables": 1248,
+      "n_jours_ecartes_sans_var": 0,
+      "taux_echec_modele_pct": 0.0,
+      "depassements_observes": 16,
+      "depassements_attendus": 12.5,
+      "ic95_binomial": [
+        6,
+        20
+      ],
+      "LR_uc": 0.9208,
+      "p_kupiec": 0.3373,
+      "LR_ind": 1.6591,
+      "p_christoffersen": 0.1977,
+      "LR_cc": 2.5799,
+      "p_conjoint": 0.2753,
+      "regle_de_decision": "calibrée par simulation sous H0, tailles réelles",
+      "valeur_critique_5pct_calibree": 4.5221,
+      "valeur_critique_5pct_asymptotique": 5.9915,
+      "valeur_critique_kupiec_calibree": 4.2055,
+      "valeur_critique_christoffersen_calibree": 2.3877,
+      "p_kupiec_calibree": 0.3965,
+      "p_christoffersen_calibree": 0.0863,
+      "p_conjoint_calibree": 0.2091,
+      "n_simulations_calibration": 20000,
+      "graine_calibration": 20260814,
+      "rejetee_asymptotique": false,
+      "rejetee_calibree": false,
+      "verdicts_divergent": false,
+      "matrice_transition": {
+        "n00": 1216,
+        "n01": 15,
+        "n10": 15,
+        "n11": 1
+      },
+      "rejetee": false,
+      "consequence": "admissible comme limite"
+    },
+    {
+      "fenetre": "1260",
+      "niveau": 0.99,
+      "methode": "johnson_su",
+      "hors_echantillon": true,
+      "n_tests": 1248,
+      "n_jours_calibrables": 1248,
+      "n_jours_ecartes_sans_var": 0,
+      "taux_echec_modele_pct": 0.0,
+      "depassements_observes": 7,
+      "depassements_attendus": 12.5,
+      "ic95_binomial": [
+        6,
+        20
+      ],
+      "LR_uc": 2.8892,
+      "p_kupiec": 0.0892,
+      "LR_ind": 4.831,
+      "p_christoffersen": 0.028,
+      "LR_cc": 7.7202,
+      "p_conjoint": 0.0211,
+      "regle_de_decision": "calibrée par simulation sous H0, tailles réelles",
+      "valeur_critique_5pct_calibree": 4.5221,
+      "valeur_critique_5pct_asymptotique": 5.9915,
+      "valeur_critique_kupiec_calibree": 4.2055,
+      "valeur_critique_christoffersen_calibree": 2.3877,
+      "p_kupiec_calibree": 0.122,
+      "p_christoffersen_calibree": 0.0081,
+      "p_conjoint_calibree": 0.0144,
+      "n_simulations_calibration": 20000,
+      "graine_calibration": 20260814,
+      "rejetee_asymptotique": true,
+      "rejetee_calibree": true,
+      "verdicts_divergent": false,
+      "matrice_transition": {
+        "n00": 1234,
+        "n01": 6,
+        "n10": 6,
+        "n11": 1
+      },
+      "rejetee": true,
+      "consequence": "RETIRÉE du tableau des limites"
+    },
+    {
+      "fenetre": "complet",
+      "niveau": 0.95,
+      "methode": "historique",
+      "hors_echantillon": true,
+      "n_tests": 2256,
+      "n_jours_calibrables": 2256,
+      "n_jours_ecartes_sans_var": 0,
+      "taux_echec_modele_pct": 0.0,
+      "depassements_observes": 133,
+      "depassements_attendus": 112.8,
+      "ic95_binomial": [
+        93,
+        134
+      ],
+      "LR_uc": 3.6099,
+      "p_kupiec": 0.0574,
+      "LR_ind": 23.1141,
+      "p_christoffersen": 0.0,
+      "LR_cc": 26.724,
+      "p_conjoint": 0.0,
+      "regle_de_decision": "calibrée par simulation sous H0, tailles réelles",
+      "valeur_critique_5pct_calibree": 6.0978,
+      "valeur_critique_5pct_asymptotique": 5.9915,
+      "valeur_critique_kupiec_calibree": 3.8812,
+      "valeur_critique_christoffersen_calibree": 4.0032,
+      "p_kupiec_calibree": 0.0594,
+      "p_christoffersen_calibree": 0.0,
+      "p_conjoint_calibree": 0.0,
+      "n_simulations_calibration": 20000,
+      "graine_calibration": 20260814,
+      "rejetee_asymptotique": true,
+      "rejetee_calibree": true,
+      "verdicts_divergent": false,
+      "matrice_transition": {
+        "n00": 2012,
+        "n01": 110,
+        "n10": 110,
+        "n11": 23
+      },
+      "rejetee": true,
+      "consequence": "RETIRÉE du tableau des limites"
+    },
+    {
+      "fenetre": "complet",
+      "niveau": 0.95,
+      "methode": "parametrique",
+      "hors_echantillon": true,
+      "n_tests": 2256,
+      "n_jours_calibrables": 2256,
+      "n_jours_ecartes_sans_var": 0,
+      "taux_echec_modele_pct": 0.0,
+      "depassements_observes": 118,
+      "depassements_attendus": 112.8,
+      "ic95_binomial": [
+        93,
+        134
+      ],
+      "LR_uc": 0.2487,
+      "p_kupiec": 0.618,
+      "LR_ind": 23.0232,
+      "p_christoffersen": 0.0,
+      "LR_cc": 23.2719,
+      "p_conjoint": 0.0,
+      "regle_de_decision": "calibrée par simulation sous H0, tailles réelles",
+      "valeur_critique_5pct_calibree": 6.0978,
+      "valeur_critique_5pct_asymptotique": 5.9915,
+      "valeur_critique_kupiec_calibree": 3.8812,
+      "valeur_critique_christoffersen_calibree": 4.0032,
+      "p_kupiec_calibree": 0.6318,
+      "p_christoffersen_calibree": 0.0,
+      "p_conjoint_calibree": 0.0,
+      "n_simulations_calibration": 20000,
+      "graine_calibration": 20260814,
+      "rejetee_asymptotique": true,
+      "rejetee_calibree": true,
+      "verdicts_divergent": false,
+      "matrice_transition": {
+        "n00": 2039,
+        "n01": 98,
+        "n10": 98,
+        "n11": 20
+      },
+      "rejetee": true,
+      "consequence": "RETIRÉE du tableau des limites"
+    },
+    {
+      "fenetre": "complet",
+      "niveau": 0.95,
+      "methode": "johnson_su",
+      "hors_echantillon": true,
+      "n_tests": 2256,
+      "n_jours_calibrables": 2256,
+      "n_jours_ecartes_sans_var": 0,
+      "taux_echec_modele_pct": 0.0,
+      "depassements_observes": 133,
+      "depassements_attendus": 112.8,
+      "ic95_binomial": [
+        93,
+        134
+      ],
+      "LR_uc": 3.6099,
+      "p_kupiec": 0.0574,
+      "LR_ind": 20.494,
+      "p_christoffersen": 0.0,
+      "LR_cc": 24.1039,
+      "p_conjoint": 0.0,
+      "regle_de_decision": "calibrée par simulation sous H0, tailles réelles",
+      "valeur_critique_5pct_calibree": 6.0978,
+      "valeur_critique_5pct_asymptotique": 5.9915,
+      "valeur_critique_kupiec_calibree": 3.8812,
+      "valeur_critique_christoffersen_calibree": 4.0032,
+      "p_kupiec_calibree": 0.0594,
+      "p_christoffersen_calibree": 0.0,
+      "p_conjoint_calibree": 0.0,
+      "n_simulations_calibration": 20000,
+      "graine_calibration": 20260814,
+      "rejetee_asymptotique": true,
+      "rejetee_calibree": true,
+      "verdicts_divergent": false,
+      "matrice_transition": {
+        "n00": 2011,
+        "n01": 111,
+        "n10": 111,
+        "n11": 22
+      },
+      "rejetee": true,
+      "consequence": "RETIRÉE du tableau des limites"
+    },
+    {
+      "fenetre": "complet",
+      "niveau": 0.99,
+      "methode": "historique",
+      "hors_echantillon": true,
+      "n_tests": 2256,
+      "n_jours_calibrables": 2256,
+      "n_jours_ecartes_sans_var": 0,
+      "taux_echec_modele_pct": 0.0,
+      "depassements_observes": 34,
+      "depassements_attendus": 22.6,
+      "ic95_binomial": [
+        14,
+        32
+      ],
+      "LR_uc": 5.0711,
+      "p_kupiec": 0.0243,
+      "LR_ind": 15.071,
+      "p_christoffersen": 0.0001,
+      "LR_cc": 20.142,
+      "p_conjoint": 0.0,
+      "regle_de_decision": "calibrée par simulation sous H0, tailles réelles",
+      "valeur_critique_5pct_calibree": 5.0706,
+      "valeur_critique_5pct_asymptotique": 5.9915,
+      "valeur_critique_kupiec_calibree": 3.7934,
+      "valeur_critique_christoffersen_calibree": 2.0606,
+      "p_kupiec_calibree": 0.0258,
+      "p_christoffersen_calibree": 0.0,
+      "p_conjoint_calibree": 0.0,
+      "n_simulations_calibration": 20000,
+      "graine_calibration": 20260814,
+      "rejetee_asymptotique": true,
+      "rejetee_calibree": true,
+      "verdicts_divergent": false,
+      "matrice_transition": {
+        "n00": 2192,
+        "n01": 29,
+        "n10": 29,
+        "n11": 5
+      },
+      "rejetee": true,
+      "consequence": "RETIRÉE du tableau des limites"
+    },
+    {
+      "fenetre": "complet",
+      "niveau": 0.99,
+      "methode": "parametrique",
+      "hors_echantillon": true,
+      "n_tests": 2256,
+      "n_jours_calibrables": 2256,
+      "n_jours_ecartes_sans_var": 0,
+      "taux_echec_modele_pct": 0.0,
+      "depassements_observes": 70,
+      "depassements_attendus": 22.6,
+      "ic95_binomial": [
+        14,
+        32
+      ],
+      "LR_uc": 64.6592,
+      "p_kupiec": 0.0,
+      "LR_ind": 20.4667,
+      "p_christoffersen": 0.0,
+      "LR_cc": 85.1259,
+      "p_conjoint": 0.0,
+      "regle_de_decision": "calibrée par simulation sous H0, tailles réelles",
+      "valeur_critique_5pct_calibree": 5.0706,
+      "valeur_critique_5pct_asymptotique": 5.9915,
+      "valeur_critique_kupiec_calibree": 3.7934,
+      "valeur_critique_christoffersen_calibree": 2.0606,
+      "p_kupiec_calibree": 0.0,
+      "p_christoffersen_calibree": 0.0,
+      "p_conjoint_calibree": 0.0,
+      "n_simulations_calibration": 20000,
+      "graine_calibration": 20260814,
+      "rejetee_asymptotique": true,
+      "rejetee_calibree": true,
+      "verdicts_divergent": false,
+      "matrice_transition": {
+        "n00": 2126,
+        "n01": 59,
+        "n10": 59,
+        "n11": 11
+      },
+      "rejetee": true,
+      "consequence": "RETIRÉE du tableau des limites"
+    },
+    {
+      "fenetre": "complet",
+      "niveau": 0.99,
+      "methode": "johnson_su",
+      "hors_echantillon": true,
+      "n_tests": 2256,
+      "n_jours_calibrables": 2256,
+      "n_jours_ecartes_sans_var": 0,
+      "taux_echec_modele_pct": 0.0,
+      "depassements_observes": 37,
+      "depassements_attendus": 22.6,
+      "ic95_binomial": [
+        14,
+        32
+      ],
+      "LR_uc": 7.8243,
+      "p_kupiec": 0.0052,
+      "LR_ind": 13.4141,
+      "p_christoffersen": 0.0002,
+      "LR_cc": 21.2384,
+      "p_conjoint": 0.0,
+      "regle_de_decision": "calibrée par simulation sous H0, tailles réelles",
+      "valeur_critique_5pct_calibree": 5.0706,
+      "valeur_critique_5pct_asymptotique": 5.9915,
+      "valeur_critique_kupiec_calibree": 3.7934,
+      "valeur_critique_christoffersen_calibree": 2.0606,
+      "p_kupiec_calibree": 0.0058,
+      "p_christoffersen_calibree": 0.0,
+      "p_conjoint_calibree": 0.0,
+      "n_simulations_calibration": 20000,
+      "graine_calibration": 20260814,
+      "rejetee_asymptotique": true,
+      "rejetee_calibree": true,
+      "verdicts_divergent": false,
+      "matrice_transition": {
+        "n00": 2186,
+        "n01": 32,
+        "n10": 32,
+        "n11": 5
+      },
+      "rejetee": true,
+      "consequence": "RETIRÉE du tableau des limites"
+    }
+  ],
+  "calibration_backtest_sous_h0": [
+    {
+      "T": 2256,
+      "p": 0.050000000000000044,
+      "n_simulations": 20000,
+      "graine": 20260814,
+      "hypothese_nulle": "dépassements i.i.d. Bernoulli(p), tailles réelles",
+      "valeur_critique_5pct": {
+        "kupiec": 3.8812286688356608,
+        "christoffersen": 4.0031604647161885,
+        "conjoint": 6.09779178286567
+      },
+      "valeur_critique_1pct": {
+        "kupiec": 6.433976525348271,
+        "christoffersen": 7.193592760671406,
+        "conjoint": 9.951355599335784
+      },
+      "valeur_critique_asymptotique_5pct": {
+        "kupiec": 3.841458820694124,
+        "christoffersen": 3.841458820694124,
+        "conjoint": 5.991464547107979
+      },
+      "taux_rejet_effectif_asymptotique_5pct": {
+        "kupiec": 0.05355,
+        "christoffersen": 0.05695,
+        "conjoint": 0.0537
+      },
+      "taux_rejet_effectif_asymptotique_1pct": {
+        "kupiec": 0.0096,
+        "christoffersen": 0.0128,
+        "conjoint": 0.0129
+      }
+    },
+    {
+      "T": 2091,
+      "p": 0.050000000000000044,
+      "n_simulations": 20000,
+      "graine": 20260814,
+      "hypothese_nulle": "dépassements i.i.d. Bernoulli(p), tailles réelles",
+      "valeur_critique_5pct": {
+        "kupiec": 3.9733316157397667,
+        "christoffersen": 4.073363753723584,
+        "conjoint": 6.155966294526329
+      },
+      "valeur_critique_1pct": {
+        "kupiec": 7.029115687643525,
+        "christoffersen": 7.383605366484606,
+        "conjoint": 10.1895533404313
+      },
+      "valeur_critique_asymptotique_5pct": {
+        "kupiec": 3.841458820694124,
+        "christoffersen": 3.841458820694124,
+        "conjoint": 5.991464547107979
+      },
+      "taux_rejet_effectif_asymptotique_5pct": {
+        "kupiec": 0.0536,
+        "christoffersen": 0.0553,
+        "conjoint": 0.0546
+      },
+      "taux_rejet_effectif_asymptotique_1pct": {
+        "kupiec": 0.01025,
+        "christoffersen": 0.0139,
+        "conjoint": 0.01655
+      }
+    },
+    {
+      "T": 2256,
+      "p": 0.010000000000000009,
+      "n_simulations": 20000,
+      "graine": 20260814,
+      "hypothese_nulle": "dépassements i.i.d. Bernoulli(p), tailles réelles",
+      "valeur_critique_5pct": {
+        "kupiec": 3.7933749581657707,
+        "christoffersen": 2.060577481383376,
+        "conjoint": 5.070605914334032
+      },
+      "valeur_critique_1pct": {
+        "kupiec": 6.849556423824367,
+        "christoffersen": 4.706768621860988,
+        "conjoint": 8.045198399332207
+      },
+      "valeur_critique_asymptotique_5pct": {
+        "kupiec": 3.841458820694124,
+        "christoffersen": 3.841458820694124,
+        "conjoint": 5.991464547107979
+      },
+      "taux_rejet_effectif_asymptotique_5pct": {
+        "kupiec": 0.04385,
+        "christoffersen": 0.0173,
+        "conjoint": 0.0333
+      },
+      "taux_rejet_effectif_asymptotique_1pct": {
+        "kupiec": 0.01125,
+        "christoffersen": 0.00325,
+        "conjoint": 0.0056
+      }
+    },
+    {
+      "T": 2091,
+      "p": 0.010000000000000009,
+      "n_simulations": 20000,
+      "graine": 20260814,
+      "hypothese_nulle": "dépassements i.i.d. Bernoulli(p), tailles réelles",
+      "valeur_critique_5pct": {
+        "kupiec": 3.5181658670740603,
+        "christoffersen": 2.1200616307475286,
+        "conjoint": 5.215859579025448
+      },
+      "valeur_critique_1pct": {
+        "kupiec": 7.124549841676725,
+        "christoffersen": 4.7374668911652975,
+        "conjoint": 8.168286075268952
+      },
+      "valeur_critique_asymptotique_5pct": {
+        "kupiec": 3.841458820694124,
+        "christoffersen": 3.841458820694124,
+        "conjoint": 5.991464547107979
+      },
+      "taux_rejet_effectif_asymptotique_5pct": {
+        "kupiec": 0.0494,
+        "christoffersen": 0.0163,
+        "conjoint": 0.02985
+      },
+      "taux_rejet_effectif_asymptotique_1pct": {
+        "kupiec": 0.01245,
+        "christoffersen": 0.00265,
+        "conjoint": 0.0051
+      }
+    },
+    {
+      "T": 2004,
+      "p": 0.050000000000000044,
+      "n_simulations": 20000,
+      "graine": 20260814,
+      "hypothese_nulle": "dépassements i.i.d. Bernoulli(p), tailles réelles",
+      "valeur_critique_5pct": {
+        "kupiec": 3.699810677510868,
+        "christoffersen": 3.9872749493752053,
+        "conjoint": 6.018787695948731
+      },
+      "valeur_critique_1pct": {
+        "kupiec": 6.688224202877109,
+        "christoffersen": 7.3561803155844245,
+        "conjoint": 9.752924166806224
+      },
+      "valeur_critique_asymptotique_5pct": {
+        "kupiec": 3.841458820694124,
+        "christoffersen": 3.841458820694124,
+        "conjoint": 5.991464547107979
+      },
+      "taux_rejet_effectif_asymptotique_5pct": {
+        "kupiec": 0.0489,
+        "christoffersen": 0.0545,
+        "conjoint": 0.05055
+      },
+      "taux_rejet_effectif_asymptotique_1pct": {
+        "kupiec": 0.01015,
+        "christoffersen": 0.0138,
+        "conjoint": 0.01485
+      }
+    },
+    {
+      "T": 2004,
+      "p": 0.010000000000000009,
+      "n_simulations": 20000,
+      "graine": 20260814,
+      "hypothese_nulle": "dépassements i.i.d. Bernoulli(p), tailles réelles",
+      "valeur_critique_5pct": {
+        "kupiec": 3.8047711501775723,
+        "christoffersen": 2.04723160313236,
+        "conjoint": 5.046245218102996
+      },
+      "valeur_critique_1pct": {
+        "kupiec": 6.227819127619881,
+        "christoffersen": 4.5891368805359125,
+        "conjoint": 7.813461288310393
+      },
+      "valeur_critique_asymptotique_5pct": {
+        "kupiec": 3.841458820694124,
+        "christoffersen": 3.841458820694124,
+        "conjoint": 5.991464547107979
+      },
+      "taux_rejet_effectif_asymptotique_5pct": {
+        "kupiec": 0.0409,
+        "christoffersen": 0.01525,
+        "conjoint": 0.0303
+      },
+      "taux_rejet_effectif_asymptotique_1pct": {
+        "kupiec": 0.0099,
+        "christoffersen": 0.0031,
+        "conjoint": 0.0062
+      }
+    },
+    {
+      "T": 1248,
+      "p": 0.050000000000000044,
+      "n_simulations": 20000,
+      "graine": 20260814,
+      "hypothese_nulle": "dépassements i.i.d. Bernoulli(p), tailles réelles",
+      "valeur_critique_5pct": {
+        "kupiec": 3.7872255733670954,
+        "christoffersen": 4.619242075808188,
+        "conjoint": 6.463352641739107
+      },
+      "valeur_critique_1pct": {
+        "kupiec": 6.515724879011714,
+        "christoffersen": 7.048948832798828,
+        "conjoint": 9.104387499813633
+      },
+      "valeur_critique_asymptotique_5pct": {
+        "kupiec": 3.841458820694124,
+        "christoffersen": 3.841458820694124,
+        "conjoint": 5.991464547107979
+      },
+      "taux_rejet_effectif_asymptotique_5pct": {
+        "kupiec": 0.04255,
+        "christoffersen": 0.06865,
+        "conjoint": 0.07445
+      },
+      "taux_rejet_effectif_asymptotique_1pct": {
+        "kupiec": 0.0096,
+        "christoffersen": 0.0146,
+        "conjoint": 0.00985
+      }
+    },
+    {
+      "T": 1248,
+      "p": 0.010000000000000009,
+      "n_simulations": 20000,
+      "graine": 20260814,
+      "hypothese_nulle": "dépassements i.i.d. Bernoulli(p), tailles réelles",
+      "valeur_critique_5pct": {
+        "kupiec": 4.205512028641863,
+        "christoffersen": 2.3877333908361322,
+        "conjoint": 4.522085709074162
+      },
+      "valeur_critique_1pct": {
+        "kupiec": 7.1727044996836185,
+        "christoffersen": 4.278641058073063,
+        "conjoint": 7.94115003265302
+      },
+      "valeur_critique_asymptotique_5pct": {
+        "kupiec": 3.841458820694124,
+        "christoffersen": 3.841458820694124,
+        "conjoint": 5.991464547107979
+      },
+      "taux_rejet_effectif_asymptotique_5pct": {
+        "kupiec": 0.065,
+        "christoffersen": 0.0111,
+        "conjoint": 0.02575
+      },
+      "taux_rejet_effectif_asymptotique_1pct": {
+        "kupiec": 0.01015,
+        "christoffersen": 0.0034,
+        "conjoint": 0.00555
+      }
+    }
+  ],
+  "decompte_cellules": {
+    "methode_retenue": "historique",
+    "n_cellules_methode_retenue": 8,
+    "n_admissibles_methode_retenue": 1,
+    "n_cellules_toutes_methodes": 24,
+    "n_admissibles_toutes_methodes": 3,
+    "note": "G-4 — deux populations distinctes. Seules les cellules de la méthode retenue ex ante sont opposables ; les cellules paramétriques et Johnson SU sont des annexes."
+  },
+  "echecs_johnson_su_backtest": {
+    "252": {
+      "n_jours_calibrables": 2256,
+      "n_jours_ecartes_sans_var": 165,
+      "taux_echec_pct": 7.314,
+      "n_tests_retenus": 2091
+    },
+    "504": {
+      "n_jours_calibrables": 2004,
+      "n_jours_ecartes_sans_var": 0,
+      "taux_echec_pct": 0.0,
+      "n_tests_retenus": 2004
+    },
+    "1260": {
+      "n_jours_calibrables": 1248,
+      "n_jours_ecartes_sans_var": 0,
+      "taux_echec_pct": 0.0,
+      "n_tests_retenus": 1248
+    },
+    "complet": {
+      "n_jours_calibrables": 2256,
+      "n_jours_ecartes_sans_var": 0,
+      "taux_echec_pct": 0.0,
+      "n_tests_retenus": 2256
+    }
+  },
+  "tableau_limites_admissibles": [
+    {
+      "methode": "johnson_su",
+      "fenetre": "1260",
+      "niveau": 0.95,
+      "p_conjoint_calibree": 0.0537,
+      "p_conjoint_asymptotique": 0.0426,
+      "opposable": false
+    },
+    {
+      "methode": "historique",
+      "fenetre": "1260",
+      "niveau": 0.99,
+      "p_conjoint_calibree": 0.0895,
+      "p_conjoint_asymptotique": 0.141,
+      "opposable": true
+    },
+    {
+      "methode": "parametrique",
+      "fenetre": "1260",
+      "niveau": 0.99,
+      "p_conjoint_calibree": 0.2091,
+      "p_conjoint_asymptotique": 0.2753,
+      "opposable": false
+    }
+  ],
+  "cornish_fisher_statut": "REFUSÉE — hors domaine de validité",
+  "cornish_fisher_diagnostic": {
+    "504": {
+      "skew": 0.37496779215084575,
+      "kurtosis_exces": 13.770076486504887,
+      "monotone_en_niveau": false,
+      "max_var_cf_pct": 0.3267788101489046,
+      "niveau_du_max": 0.7520000000000002,
+      "var_cf_positive": true,
+      "lecture": "maximum de la « VaR » CF = +0.327 % atteint au niveau 75.2 %"
+    },
+    "complet": {
+      "skew": -0.6631889384597597,
+      "kurtosis_exces": 16.10183575631994,
+      "monotone_en_niveau": false,
+      "max_var_cf_pct": 0.6305852549218045,
+      "niveau_du_max": 0.7410000000000002,
+      "var_cf_positive": true,
+      "lecture": "maximum de la « VaR » CF = +0.631 % atteint au niveau 74.1 %"
+    }
+  },
+  "performance": {
+    "rendement_annualise_pct": 12.668658620436979,
+    "volatilite_annualisee_pct": 18.338482725417744,
+    "sharpe_brut": 0.6908237071804091,
+    "note": "sharpe_brut n'est PAS un Sharpe : il omet le taux sans risque",
+    "taux_sans_risque_moyen_pct": 2.4809048376824405,
+    "rendement_excedentaire_pct": 10.187753782754537,
+    "sharpe_excedentaire": 0.5555396231681683,
+    "sharpe_excedentaire_vol_exces": 0.5421013684352293
+  },
+  "sortino": 0.9523090597182765,
+  "coherence_sortino_sharpe": {
+    "skew": -0.6631889384597597,
+    "ecart_sortino_sharpe": 0.2614853525378674,
+    "suspect": false,
+    "motif": "écart cohérent avec l'asymétrie mesurée"
+  },
+  "calmar": 0.37343180315641006,
+  "drawdown": {
+    "max": -0.3392495902426065,
+    "date_creux": "2020-03-23",
+    "courant": -0.0528141318569163,
+    "seances_sous_eau": 2076,
+    "pct_temps_sous_eau": 82.77511961722487,
+    "plus_longue_serie_sous_eau": 511,
+    "valeur_finale": 3.27766393896076
+  },
+  "paliers_drawdown": "ACTIFS",
+  "paliers_drawdown_actifs": true,
+  "statut_paliers_drawdown": {
+    "paliers_drawdown_actifs": true,
+    "drawdown_courant_pct": -5.28141318569163,
+    "drawdown_courant_non_nul": true,
+    "positions_detenues": 0,
+    "motif_mesure": "aucune position détenue, mais drawdown NON NUL mesuré sur le portefeuille de référence : -5.28 %",
+    "condition": "positions_detenues > 0 OU |drawdown_courant| > 0",
+    "seuils_pct": [
+      -5.0,
+      -10.0,
+      -15.0,
+      -20.0
+    ]
+  },
+  "kelly": {
+    "disponible": true,
+    "kelly_plein": 4.0,
+    "kelly_plein_brut": 4.046866456719748,
+    "kelly_erreur_type": 1.8105915296959612,
+    "kelly_ic90": [
+      1.0,
+      7.0
+    ],
+    "kelly_ic90_brut": [
+      1.1959922749953982,
+      7.123056356384022
+    ],
+    "kelly_mediane_bootstrap": 4.0,
+    "kelly_sans_terme_sigma2_sur_2": 3.5468664567197474,
+    "ecart_du_au_terme_sigma2_sur_2": 0.5000000000000004,
+    "n_bootstrap": 20000,
+    "fraction_appliquee": 0.25,
+    "taille_recommandee_x": 1.0,
+    "plafond_doctrinal_x": 2.0,
+    "publication_interdite": "quatre chiffres significatifs — l'intervalle à 90 % couvre Kelly ¼, ½ et plein",
+    "avertissement": "Kelly plein ruine. Plafond ½, défaut ¼.",
+    "lecture": "Kelly plein ∈ [1.0 ; 7.0] à 90 %"
+  },
+  "simulation_levier_quotidien": [
+    {
+      "fraction_kelly": 1.0,
+      "levier": 4.046866456719748,
+      "reequilibrage_seances": 1,
+      "valeur_finale_x": 14.42,
+      "drawdown_max_pct": -88.3,
+      "capital_restant_au_creux_pct": 11.7,
+      "ruine": false
+    },
+    {
+      "fraction_kelly": 0.5,
+      "levier": 2.023433228359874,
+      "reequilibrage_seances": 1,
+      "valeur_finale_x": 7.78,
+      "drawdown_max_pct": -59.7,
+      "capital_restant_au_creux_pct": 40.3,
+      "ruine": false
+    },
+    {
+      "fraction_kelly": 0.25,
+      "levier": 1.011716614179937,
+      "reequilibrage_seances": 1,
+      "valeur_finale_x": 3.32,
+      "drawdown_max_pct": -34.3,
+      "capital_restant_au_creux_pct": 65.7,
+      "ruine": false
+    }
+  ],
+  "simulation_levier_mensuel": [
+    {
+      "fraction_kelly": 1.0,
+      "levier": 4.046866456719748,
+      "reequilibrage_seances": 21,
+      "valeur_finale_x": 0.0,
+      "drawdown_max_pct": -100.0,
+      "capital_restant_au_creux_pct": 0.0,
+      "ruine": true
+    },
+    {
+      "fraction_kelly": 0.5,
+      "levier": 2.023433228359874,
+      "reequilibrage_seances": 21,
+      "valeur_finale_x": 6.63,
+      "drawdown_max_pct": -69.1,
+      "capital_restant_au_creux_pct": 30.9,
+      "ruine": false
+    },
+    {
+      "fraction_kelly": 0.25,
+      "levier": 1.011716614179937,
+      "reequilibrage_seances": 21,
+      "valeur_finale_x": 3.28,
+      "drawdown_max_pct": -36.6,
+      "capital_restant_au_creux_pct": 63.4,
+      "ruine": false
+    }
+  ],
+  "regime": {
+    "volatilite": "MOYENNE",
+    "vix": 21.67,
+    "courbe": "PLATE",
+    "pente_2s10s": 0.22,
+    "tendance": "HAUSSIERE",
+    "ecart_ma200_pct": 0.5552617895965728,
+    "credit": "ELARGISSEMENT",
+    "hy_oas": 3.55,
+    "hy_vs_ma60_pb": 30.68333333333335,
+    "regime": "MOYENNE / PLATE / HAUSSIERE / ELARGISSEMENT"
+  },
+  "percentiles": {
+    "VIXCLS": {
+      "disponible": true,
+      "valeur": 21.67,
+      "date": "2026-12-04",
+      "n_obs_total": 2544,
+      "pct_252": 84.12698412698413,
+      "n_obs_252": 252,
+      "profondeur_252": {
+        "n_obs": 2544,
+        "cible": 252,
+        "ecart_pct": 909.52,
+        "etat": "suffisante"
+      },
+      "pct_2520": 75.1984126984127,
+      "n_obs_2520": 2520,
+      "profondeur_2520": {
+        "n_obs": 2544,
+        "cible": 2520,
+        "ecart_pct": 0.95,
+        "etat": "suffisante"
+      }
+    },
+    "T10Y2Y": {
+      "disponible": true,
+      "valeur": 0.22,
+      "date": "2026-12-04",
+      "n_obs_total": 2496,
+      "pct_252": 1.1904761904761905,
+      "n_obs_252": 252,
+      "profondeur_252": {
+        "n_obs": 2496,
+        "cible": 252,
+        "ecart_pct": 890.48,
+        "etat": "suffisante"
+      },
+      "pct_2520": 36.217948717948715,
+      "n_obs_2520": 2496,
+      "profondeur_2520": {
+        "n_obs": 2496,
+        "cible": 2520,
+        "ecart_pct": -0.95,
+        "etat": "marginale"
+      }
+    },
+    "BAMLH0A0HYM2": {
+      "disponible": true,
+      "valeur": 3.55,
+      "date": "2026-12-04",
+      "n_obs_total": 784,
+      "pct_252": 96.82539682539682,
+      "n_obs_252": 252,
+      "profondeur_252": {
+        "n_obs": 784,
+        "cible": 252,
+        "ecart_pct": 211.11,
+        "etat": "suffisante"
+      },
+      "pct_2520": 93.23979591836735,
+      "n_obs_2520": 784,
+      "profondeur_2520": {
+        "n_obs": 784,
+        "cible": 2520,
+        "ecart_pct": -68.89,
+        "etat": "insuffisante"
+      }
+    },
+    "DGS10": {
+      "disponible": true,
+      "valeur": 5.08,
+      "date": "2026-12-03",
+      "n_obs_total": 2495,
+      "pct_252": 90.07936507936508,
+      "n_obs_252": 252,
+      "profondeur_252": {
+        "n_obs": 2495,
+        "cible": 252,
+        "ecart_pct": 890.08,
+        "etat": "suffisante"
+      },
+      "pct_2520": 98.99799599198397,
+      "n_obs_2520": 2495,
+      "profondeur_2520": {
+        "n_obs": 2495,
+        "cible": 2520,
+        "ecart_pct": -0.99,
+        "etat": "marginale"
+      }
+    },
+    "DFII10": {
+      "disponible": true,
+      "valeur": 2.95,
+      "date": "2026-12-03",
+      "n_obs_total": 2495,
+      "pct_252": 99.20634920634922,
+      "n_obs_252": 252,
+      "profondeur_252": {
+        "n_obs": 2495,
+        "cible": 252,
+        "ecart_pct": 890.08,
+        "etat": "suffisante"
+      },
+      "pct_2520": 99.91983967935872,
+      "n_obs_2520": 2495,
+      "profondeur_2520": {
+        "n_obs": 2495,
+        "cible": 2520,
+        "ecart_pct": -0.99,
+        "etat": "marginale"
+      }
+    }
+  },
+  "correlations": {
+    "n_actifs": 6,
+    "actifs": [
+      "SP500",
+      "NASDAQ100",
+      "OBLIG10A",
+      "DCOILBRENTEU",
+      "DEXUSEU",
+      "VIXCLS"
+    ],
+    "correlation_moyenne_signee": -0.013705230706535702,
+    "correlation_signee_max": {
+      "paire": "SP500 / NASDAQ100",
+      "valeur": 0.9346291011514856
+    },
+    "correlation_signee_min": {
+      "paire": "SP500 / VIXCLS",
+      "valeur": -0.7321480449755831
+    },
+    "correlation_absolue_moyenne_POUR_MEMOIRE": 0.2469430741432261,
+    "n_effectif_paris_correlation": 3.53435261809412,
+    "n_effectif_paris_covariance": 1.377964618868349,
+    "n_effectif_paris_opposable": 1.377964618868349,
+    "base_n_eff_opposable": "covariance",
+    "motif_base_opposable": "la volatilité de panier est calculée à poids ÉGAUX sur les rendements bruts ; la matrice correspondant à cette pondération est la covariance. N_eff sur la corrélation décrirait un portefeuille pondéré en risque, qui n'est pas celui-ci.",
+    "n_effectif_paris": 1.377964618868349,
+    "contributions_variance_pct": {
+      "SP500": -6.457220286639311,
+      "NASDAQ100": -8.122697566467595,
+      "OBLIG10A": 0.6303648539305855,
+      "DCOILBRENTEU": 18.7076964242333,
+      "DEXUSEU": 0.28349053920367984,
+      "VIXCLS": 94.95836603573936
+    },
+    "actif_dominant_variance": {
+      "actif": "VIXCLS",
+      "part_variance_pct": 94.95836603573936
+    },
+    "lambda_max_sur_n": 0.4421877482605683,
+    "ratio_diversification": 2.091466698305215,
+    "volatilite_panier_equipondere": 0.011892022039084633,
+    "note": "seule la corrélation SIGNÉE entre dans une limite ; |ρ| est publiée pour mémoire et n'est opposable à rien",
+    "matrice": {
+      "SP500": {
+        "SP500": 1.0,
+        "NASDAQ100": 0.9346291011514856,
+        "OBLIG10A": -0.11300985273394748,
+        "DCOILBRENTEU": 0.17278456431153305,
+        "DEXUSEU": 0.11463552553885877,
+        "VIXCLS": -0.7321480449755831
+      },
+      "NASDAQ100": {
+        "SP500": 0.9346291011514856,
+        "NASDAQ100": 1.0,
+        "OBLIG10A": -0.06620989048826248,
+        "DCOILBRENTEU": 0.11964118939178178,
+        "DEXUSEU": 0.09693880019539161,
+        "VIXCLS": -0.7129978462152278
+      },
+      "OBLIG10A": {
+        "SP500": -0.11300985273394748,
+        "NASDAQ100": -0.06620989048826248,
+        "OBLIG10A": 1.0,
+        "DCOILBRENTEU": -0.17233270946713,
+        "DEXUSEU": 0.19287892490007177,
+        "VIXCLS": 0.11777572028605575
+      },
+      "DCOILBRENTEU": {
+        "SP500": 0.17278456431153305,
+        "NASDAQ100": 0.11964118939178178,
+        "OBLIG10A": -0.17233270946713,
+        "DCOILBRENTEU": 1.0,
+        "DEXUSEU": -0.022200415823456117,
+        "VIXCLS": -0.08475093063583443
+      },
+      "DEXUSEU": {
+        "SP500": 0.11463552553885877,
+        "NASDAQ100": 0.09693880019539161,
+        "OBLIG10A": 0.19287892490007177,
+        "DCOILBRENTEU": -0.022200415823456117,
+        "DEXUSEU": 1.0,
+        "VIXCLS": -0.051212596033772415
+      },
+      "VIXCLS": {
+        "SP500": -0.7321480449755831,
+        "NASDAQ100": -0.7129978462152278,
+        "OBLIG10A": 0.11777572028605575,
+        "DCOILBRENTEU": -0.08475093063583443,
+        "DEXUSEU": -0.051212596033772415,
+        "VIXCLS": 1.0
+      }
+    }
+  },
+  "correlation_stress": {
+    "disponible": true,
+    "conditionnement": "EXOGÈNE — VIXCLS > percentile 80 (22.91)",
+    "n_seances_conditionnelles": 488,
+    "correlation_moyenne_signee_complet": -0.013705230706535702,
+    "correlation_moyenne_signee_stress": -0.012152962779083287,
+    "delta_observe": 0.0015522679274524148,
+    "null_correlation_constante": {
+      "n_simulations": 2000,
+      "delta_moyen": 0.00012793925369884178,
+      "ic90": [
+        -0.014460995480518933,
+        0.014852759512999239
+      ]
+    },
+    "ecart_au_null": 0.001424328673753573,
+    "significatif_a_90pct": false,
+    "methode_biaisee_pour_memoire": {
+      "conditionnement": "queue gauche 1 % du S&P 500, corrélations INCLUANT le S&P 500",
+      "correlation_moyenne_signee": 0.10469005481876881,
+      "artefact_estime": 0.11839528552530451,
+      "note": "biais de sélection Boyer-Gibson-Loretan — NON OPPOSABLE"
+    },
+    "reproduction_chiffre_doctrine": {
+      "disponible": true,
+      "construction": "moyenne des |ρ| sur le décile des pires séances du S&P 500, corrélations incluant le S&P 500. Appliquée ici au panier CORRIGÉ (10 ans converti en rendement obligataire) ; la même construction est appliquée au panier D'ORIGINE dans la clé `chiffre_doctrine_produit`, dont la valeur est CALCULÉE et non affirmée.",
+      "valeur_reproduite": 0.22898570725202277,
+      "valeur_complet": 0.2469430741432261,
+      "delta_observe": -0.017957366891203336,
+      "null_delta_moyen": -0.0796280114975764,
+      "null_ic90": [
+        -0.10225024542418466,
+        -0.05433001349434251
+      ],
+      "ecart_au_null": 0.06167064460637306,
+      "chiffre_doctrine_produit": {
+        "disponible": true,
+        "construction": "moyenne des |ρ| du panier D'ORIGINE (DGS10 en log(taux), non corrigé) sur le décile inférieur du S&P 500, corrélations incluant le S&P 500",
+        "actifs": [
+          "SP500",
+          "NASDAQ100",
+          "DGS10",
+          "DCOILBRENTEU",
+          "DEXUSEU",
+          "VIXCLS"
+        ],
+        "n_obs": 2437,
+        "n_obs_decile": 244,
+        "seuil_decile_sp500": -0.011228255917233554,
+        "valeur_produite": 0.2480427221340335,
+        "valeur_produite_arrondie": 0.248,
+        "valeur_complet": 0.2660169815391394,
+        "chiffre_de_doctrine": 0.25,
+        "ecart_au_chiffre_de_doctrine": -0.0019572778659665002,
+        "reproduit": false
+      },
+      "ecart_panier_origine_vs_corrige": 0.019057014882010725,
+      "lecture": "la baisse brute est un ARTEFACT de sélection : sous corrélation CONSTANTE, la même construction fait baisser la mesure davantage encore. L'écart au null est de SIGNE OPPOSÉ à la lecture brute — la corrélation conditionnelle est au-dessus du null, pas en dessous."
+    }
+  },
+  "chiffre_doctrine_produit": {
+    "disponible": true,
+    "construction": "moyenne des |ρ| du panier D'ORIGINE (DGS10 en log(taux), non corrigé) sur le décile inférieur du S&P 500, corrélations incluant le S&P 500",
+    "actifs": [
+      "SP500",
+      "NASDAQ100",
+      "DGS10",
+      "DCOILBRENTEU",
+      "DEXUSEU",
+      "VIXCLS"
+    ],
+    "n_obs": 2437,
+    "n_obs_decile": 244,
+    "seuil_decile_sp500": -0.011228255917233554,
+    "valeur_produite": 0.2480427221340335,
+    "valeur_produite_arrondie": 0.248,
+    "valeur_complet": 0.2660169815391394,
+    "chiffre_de_doctrine": 0.25,
+    "ecart_au_chiffre_de_doctrine": -0.0019572778659665002,
+    "reproduit": false
+  },
+  "episodes_stress": [
+    {
+      "fin_fenetre": "2020-03-20",
+      "perte_20_seances_pct": -30.943899333383275
+    },
+    {
+      "fin_fenetre": "2019-01-03",
+      "perte_20_seances_pct": -12.273641130029366
+    },
+    {
+      "fin_fenetre": "2022-10-10",
+      "perte_20_seances_pct": -12.11606628049272
+    },
+    {
+      "fin_fenetre": "2025-04-04",
+      "perte_20_seances_pct": -12.064053239055916
+    },
+    {
+      "fin_fenetre": "2022-05-18",
+      "perte_20_seances_pct": -12.014261848434272
+    }
+  ],
+  "veto": "AUCUNE IDEE SOUMISE",
+  "verdicts_veto": [],
+  "source_veto": {
+    "statut": "OK",
+    "examinable": true,
+    "motif": "source lue",
+    "chemin": "trading_resultats.json"
+  },
+  "alertes": [
+    {
+      "type": "DRAWDOWN",
+      "niveau": "ALERTE",
+      "mesure": "-5.28 %",
+      "seuil": "-5 %",
+      "motif_activation": "aucune position détenue, mais drawdown NON NUL mesuré sur le portefeuille de référence : -5.28 %",
+      "action_exigee": "Revue complète des positions. Aucune position exploratoire."
+    },
+    {
+      "type": "VAR",
+      "niveau": "ALERTE",
+      "mesure": "-3.10 %",
+      "seuil": "-3.00 %",
+      "action_exigee": "VaR quotidienne du portefeuille de référence au-delà de la limite : réduction de l'exposition brute exigée."
+    },
+    {
+      "type": "CORRELATION_MAX",
+      "niveau": "ALERTE",
+      "mesure": "0.935 (SP500 / NASDAQ100)",
+      "seuil": "maximum > 0.9",
+      "action_exigee": "Paire de corrélation signée extrême : doublon, à traiter comme position unique (charte §4.2 / §4.5)."
+    },
+    {
+      "type": "CONCENTRATION",
+      "niveau": "ALERTE",
+      "mesure": "N_eff covariance 1.378 (N_eff corrélation 3.534, non opposable)",
+      "seuil": "3.0",
+      "action_exigee": "Nombre effectif de paris insuffisant sur la matrice OPPOSABLE : diversification apparente, pas réelle. VIXCLS porte 95.0 % de la variance du panier."
+    }
+  ],
+  "n_alertes_cycle": 4,
+  "n_alertes_non_traitees": 4,
+  "journal": {
+    "lignes_alertes_brutes": 4,
+    "alertes_uniques": 4,
+    "cle_de_dedoublonnage": "(type, niveau) — la date en est SORTIE (G-10)",
+    "clotures": 0,
+    "n_non_traitees": 4,
+    "non_traitees": [
+      {
+        "id": "AL-a63ad5af",
+        "type": "DRAWDOWN",
+        "niveau": "ALERTE",
+        "premiere_date_donnees": "2026-12-04",
+        "derniere_date_donnees": "2026-12-04",
+        "derniere_mesure": "-5.28 %",
+        "occurrences": 1
+      },
+      {
+        "id": "AL-27dd5411",
+        "type": "VAR",
+        "niveau": "ALERTE",
+        "premiere_date_donnees": "2026-12-04",
+        "derniere_date_donnees": "2026-12-04",
+        "derniere_mesure": "-3.10 %",
+        "occurrences": 1
+      },
+      {
+        "id": "AL-86a345c7",
+        "type": "CORRELATION_MAX",
+        "niveau": "ALERTE",
+        "premiere_date_donnees": "2026-12-04",
+        "derniere_date_donnees": "2026-12-04",
+        "derniere_mesure": "0.935 (SP500 / NASDAQ100)",
+        "occurrences": 1
+      },
+      {
+        "id": "AL-cb6f1aab",
+        "type": "CONCENTRATION",
+        "niveau": "ALERTE",
+        "premiere_date_donnees": "2026-12-04",
+        "derniere_date_donnees": "2026-12-04",
+        "derniere_mesure": "N_eff covariance 1.378 (N_eff corrélation 3.534, non opposable)",
+        "occurrences": 1
+      }
+    ]
+  },
+  "constantes": {
+    "n_constantes_materielles": 37,
+    "n_tracables_charte": 6,
+    "n_proprietes": 14,
+    "n_constantes_libres": 17,
+    "tracables_charte": {
+      "LIMITE_CORRELATION": "charte §4.2",
+      "LIMITE_DRAWDOWN_ALERTE": "charte §4.3",
+      "LIMITE_DRAWDOWN_COUPE_CIRCUIT": "charte §4.3",
+      "LIMITE_DRAWDOWN_REDUCTION": "charte §4.3",
+      "LIMITE_DRAWDOWN_SUSPENSION": "charte §4.3",
+      "LIMITE_TAILLE_PCT": "charte §4.1"
+    },
+    "proprietes": [
+      "CORRELATION_BORNE",
+      "DUREE_OBLIGATAIRE_10A",
+      "GRAINE",
+      "MIN_OBS_QUEUE",
+      "NIVEAUX_VAR",
+      "N_BOOTSTRAP_ERREUR",
+      "N_BOOTSTRAP_KELLY",
+      "N_SIM_CALIBRATION_BACKTEST",
+      "N_SIM_NULL_CORR",
+      "PERTE_STOP_MAX_PLAUSIBLE_PCT",
+      "SEUIL_BACKTEST",
+      "SEUIL_KURT_CF",
+      "TAILLE_MAX_PLAUSIBLE_PCT",
+      "TAILLE_MIN_PLAUSIBLE_PCT"
+    ],
+    "constantes_libres": [
+      "BACKTEST_BURN_IN",
+      "FENETRES_VAR",
+      "KELLY_DEFAUT",
+      "KELLY_PLAFOND",
+      "LIMITE_CORRELATION_MAX",
+      "LIMITE_CORRELATION_MOYENNE",
+      "LIMITE_N_EFF_MIN",
+      "LIMITE_PERTE_STRESS_PCT",
+      "LIMITE_VAR_PORTEFEUILLE_PCT",
+      "LIMITE_VAR_POSITION_PCT",
+      "METHODE_VAR_RETENUE",
+      "MIN_SEANCES_PAIRE",
+      "PANIER_NOMS",
+      "PERCENTILE_VIX_STRESS",
+      "REGLE_FENETRE_LIMITE",
+      "REGLE_VALEUR_CRITIQUE_BACKTEST",
+      "SEUILS_REGIME"
+    ],
+    "non_enregistrees": [],
+    "enregistrees_inexistantes": [],
+    "registre_complet": true,
+    "limite_var_portefeuille_origine": "posée à la main, non dérivée — aucune limite de VaR ne figure dans la charte fondatrice, ni en partie IV ni ailleurs"
+  }
+}
