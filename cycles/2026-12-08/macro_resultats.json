@@ -1,9 +1,9 @@
 {
   "fraicheur": {
-    "genere_le_utc": "2026-12-08T06:33:32+00:00",
+    "genere_le_utc": "2026-12-08T16:43:00+00:00",
     "date_donnees": "2026-12-04",
     "validite_heures": 24.0,
-    "perime_apres_utc": "2026-12-09T06:33:32+00:00",
+    "perime_apres_utc": "2026-12-09T16:43:00+00:00",
     "execution_complete": true,
     "controle_attendu_de_l_aval": "REFUSER ce fichier si l'heure UTC courante dépasse `perime_apres_utc`, si `date_donnees` ne correspond pas à la date d'arrêté examinée, ou si `execution_complete` est absent ou faux."
   },
@@ -13067,8 +13067,8 @@
           "esperance_hors_declenchement_pct_nav": 0.1980732354093484,
           "esperance_inconditionnelle_pct_nav": 0.2919782228897819,
           "ecart_pct_nav": 0.3031188660435602,
-          "erreur_type_ecart": 0.2380068868529348,
-          "t_ecart": 1.2735718283263722,
+          "erreur_type_ecart": 0.23800688685293478,
+          "t_ecart": 1.2735718283263724,
           "n_declenchements": 759,
           "n_blocs_independants_declenchement": 12,
           "n_hors": 1691,
@@ -13081,8 +13081,8 @@
             "n_series_testees": 7,
             "classes_medianes": 1.0
           },
-          "ecart_minimal_detectable_pct_nav": 0.4760137737058696,
-          "ecart_minimal_detectable_annualise_pct": 1.9992578495646525,
+          "ecart_minimal_detectable_pct_nav": 0.47601377370586956,
+          "ecart_minimal_detectable_annualise_pct": 1.9992578495646522,
           "note_puissance": "écart minimal détectable au seuil déclaré. Un écart réel INFÉRIEUR à ce nombre est invisible pour ce portier, quelle que soit sa réalité : le refus ne porte alors aucune information sur le marché."
         },
         "14_esperance_stable_dans_le_temps": {
@@ -13471,8 +13471,8 @@
           "esperance_hors_declenchement_pct_nav": -0.1980732354093484,
           "esperance_inconditionnelle_pct_nav": -0.2919782228897819,
           "ecart_pct_nav": -0.3031188660435602,
-          "erreur_type_ecart": 0.2380068868529348,
-          "t_ecart": -1.2735718283263722,
+          "erreur_type_ecart": 0.23800688685293478,
+          "t_ecart": -1.2735718283263724,
           "n_declenchements": 759,
           "n_blocs_independants_declenchement": 12,
           "n_hors": 1691,
@@ -13485,8 +13485,8 @@
             "n_series_testees": 7,
             "classes_medianes": 1.0
           },
-          "ecart_minimal_detectable_pct_nav": 0.4760137737058696,
-          "ecart_minimal_detectable_annualise_pct": 1.9992578495646525,
+          "ecart_minimal_detectable_pct_nav": 0.47601377370586956,
+          "ecart_minimal_detectable_annualise_pct": 1.9992578495646522,
           "note_puissance": "écart minimal détectable au seuil déclaré. Un écart réel INFÉRIEUR à ce nombre est invisible pour ce portier, quelle que soit sa réalité : le refus ne porte alors aucune information sur le marché."
         },
         "14_esperance_stable_dans_le_temps": {

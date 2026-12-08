@@ -1,6 +1,6 @@
 # BRIEF MACRO n° 005 — arrêté au 2026-12-04
 
-*Produit par `apollon_macro.py` le 2026-12-08T06:33:32+00:00. Aucune valeur de ce document n'est saisie à la main : chacune porte sa série, sa date et sa profondeur. Bloc à copier tel quel.*
+*Produit par `apollon_macro.py` le 2026-12-08T16:43:00+00:00. Aucune valeur de ce document n'est saisie à la main : chacune porte sa série, sa date et sa profondeur. Bloc à copier tel quel.*
 
 **Grille de scénarios (R-029, §11), déclarée avant toute lecture de données et empreintée :** `[-2.0, -1.0, -0.5, 0.0, 0.5, 1.0, 2.0]` · empreinte SHA-256 `6aaeb3863c875923…` · symétrique : True · horizon 60 séances (3 mois pour les séries mensuelles).
 
@@ -210,7 +210,7 @@ Toutes les valeurs sont des FAITS lus dans le dépôt. Le retard est compté en 
 | +1.0 | +0.0520 | +0.1041 | 712 | 12 | 0.2907 | 0.1598 | 1.82 | oui |
 | +2.0 | +0.1041 | +∞ | 206 | 3 | 0.0841 | 0.0668 | 1.26 | oui |
 
-**VIXCLS** (log) — σ à 60 pas = **0.34761** · estimateurs croisés : racine-h 0.62331, blocs disjoints 0.30328 (écart relatif 105.5 %) · dérive d'échantillon +0.01131 (+0.03 σ) · 2483 variations chevauchantes, 41 blocs indépendants · 2016-12-12 → 2026-12-04
+**VIXCLS** (log) — σ à 60 pas = **0.34761** · estimateurs croisés : racine-h 0.62336, blocs disjoints 0.30328 (écart relatif 105.5 %) · dérive d'échantillon +0.01130 (+0.03 σ) · 2483 variations chevauchantes, 41 blocs indépendants · 2016-12-12 → 2026-12-04
 
 | kσ | borne basse | borne haute | n | n indép. | p empirique | p gaussienne | emp./gauss. | estimable |
 |---:|---:|---:|---:|---:|---:|---:|---:|:---:|
