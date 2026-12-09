@@ -1,9 +1,9 @@
 {
   "fraicheur": {
-    "genere_le_utc": "2026-12-09T04:19:39+00:00",
+    "genere_le_utc": "2026-12-09T18:57:48+00:00",
     "date_donnees": "2026-12-07",
     "validite_heures": 24.0,
-    "perime_apres_utc": "2026-12-10T04:19:39+00:00",
+    "perime_apres_utc": "2026-12-10T18:57:48+00:00",
     "execution_complete": true,
     "controle_attendu_de_l_aval": "REFUSER ce fichier si l'heure UTC courante dépasse `perime_apres_utc`, si `date_donnees` ne correspond pas à la date d'arrêté examinée, ou si `execution_complete` est absent ou faux."
   },
@@ -448,7 +448,7 @@
   "theses": [
     {
       "identifiant": "M005-DCOILBRENTEU-HAUSSE-ALIGNE",
-      "enonce": "À 60 séances, position dont le P&L est croissant avec la hausse de DCOILBRENTEU (prix_energie), niveau 98.28 au 2026-12-01, percentile 81.66666666666667 sur 5 ans (profondeur réelle 9.97 ans, 2529 obs). Dossier de confirmation « aligne » : 3 séries retenues, 2 classes indépendantes. σ à l'horizon mesuré 0.2491 (log). Espérance +0.271 % de NAV, ratio 1.58:1 (information).",
+      "enonce": "À 60 séances, position dont le P&L est croissant avec la hausse de DCOILBRENTEU (prix_energie), niveau 95.19 au 2026-12-07, percentile 77.77777777777779 sur 5 ans (profondeur réelle 9.98 ans, 2533 obs). Dossier de confirmation « aligne » : 3 séries retenues, 2 classes indépendantes. σ à l'horizon mesuré 0.2490 (log). Espérance +0.267 % de NAV, ratio 1.58:1 (information).",
       "instrument": "DCOILBRENTEU",
       "direction": 1,
       "regle_confirmation": "aligne",
@@ -473,42 +473,42 @@
       "invalidation_serie": "INDPRO",
       "invalidation_date": "2027-01-02",
       "horizon_jours": 60,
-      "esperance_pct_nav": 0.2705631819934935,
+      "esperance_pct_nav": 0.2673508819650867,
       "scenarios": [
         {
           "k_sigma": -2.0,
-          "variation_serie": -0.4981474171098883,
-          "probabilite_empirique": 0.033616848926690965,
+          "variation_serie": -0.49801498358581336,
+          "probabilite_empirique": 0.03356247472705216,
           "probabilite_gaussienne": 0.06680720126885809,
           "ecart_facteur_2_declare": false,
           "n_observations": 83,
-          "pnl_position_pct": -40.160655525789466,
-          "pnl_nav_pct": -3.2128524420631575
+          "pnl_position_pct": -40.15260759895779,
+          "pnl_nav_pct": -3.2122086079166237
         },
         {
           "k_sigma": -1.0,
-          "variation_serie": -0.24907370855494415,
-          "probabilite_empirique": 0.06277845281490482,
+          "variation_serie": -0.24900749179290668,
+          "probabilite_empirique": 0.06389001213101496,
           "probabilite_gaussienne": 0.15982015110801012,
           "ecart_facteur_2_declare": true,
-          "n_observations": 155,
-          "pnl_position_pct": -22.973939097284806,
-          "pnl_nav_pct": -1.8379151277827845
+          "n_observations": 158,
+          "pnl_position_pct": -22.96877718070415,
+          "pnl_nav_pct": -1.8375021744563322
         },
         {
           "k_sigma": -0.5,
-          "variation_serie": -0.12453685427747208,
-          "probabilite_empirique": 0.202106115836371,
+          "variation_serie": -0.12450374589645334,
+          "probabilite_empirique": 0.2021835826930853,
           "probabilite_gaussienne": 0.1746663219402081,
           "ecart_facteur_2_declare": false,
-          "n_observations": 499,
-          "pnl_position_pct": -12.635618284757905,
-          "pnl_nav_pct": -1.0108494627806324
+          "n_observations": 500,
+          "pnl_position_pct": -12.63269507846238,
+          "pnl_nav_pct": -1.0106156062769904
         },
         {
           "k_sigma": 0.0,
           "variation_serie": 0.0,
-          "probabilite_empirique": 0.3175374645605508,
+          "probabilite_empirique": 0.31702385766275776,
           "probabilite_gaussienne": 0.1974126513658474,
           "ecart_facteur_2_declare": false,
           "n_observations": 784,
@@ -517,33 +517,33 @@
         },
         {
           "k_sigma": 0.5,
-          "variation_serie": 0.12453685427747208,
-          "probabilite_empirique": 0.23855812069663831,
+          "variation_serie": 0.12450374589645334,
+          "probabilite_empirique": 0.2381722604124545,
           "probabilite_gaussienne": 0.17466632194020804,
           "ecart_facteur_2_declare": false,
           "n_observations": 589,
-          "pnl_position_pct": 12.336185695954976,
-          "pnl_nav_pct": 0.9868948556763981
+          "pnl_position_pct": 12.332435824126014,
+          "pnl_nav_pct": 0.9865948659300812
         },
         {
           "k_sigma": 1.0,
-          "variation_serie": 0.24907370855494415,
-          "probabilite_empirique": 0.08748481166464156,
+          "variation_serie": 0.24900749179290668,
+          "probabilite_empirique": 0.08734330772341285,
           "probabilite_gaussienne": 0.15982015110801018,
           "ecart_facteur_2_declare": false,
           "n_observations": 216,
-          "pnl_position_pct": 27.35746808541532,
-          "pnl_nav_pct": 2.1885974468332257
+          "pnl_position_pct": 27.348973838156926,
+          "pnl_nav_pct": 2.187917907052554
         },
         {
           "k_sigma": 2.0,
-          "variation_serie": 0.4981474171098883,
-          "probabilite_empirique": 0.05791818550020251,
+          "variation_serie": 0.49801498358581336,
+          "probabilite_empirique": 0.0578245046502224,
           "probabilite_gaussienne": 0.06680720126885809,
           "ecart_facteur_2_declare": false,
           "n_observations": 143,
-          "pnl_position_pct": 63.64078006331609,
-          "pnl_nav_pct": 5.0912624050652875
+          "pnl_position_pct": 63.61898732253778,
+          "pnl_nav_pct": 5.089518985803022
         }
       ],
       "criteres": {
@@ -564,11 +564,11 @@
         "4_profondeur_suffisante": {
           "detail": {
             "DCOILBRENTEU": {
-              "percentile": 81.66666666666667,
+              "percentile": 77.77777777777779,
               "fenetre_utilisee": "5 ans",
               "drapeau": "suffisante",
-              "n_obs": 2529,
-              "profondeur_annees": 9.97,
+              "n_obs": 2533,
+              "profondeur_annees": 9.98,
               "fenetre_reduite": false
             },
             "DTWEXBGS": {
@@ -627,12 +627,12 @@
             },
             {
               "k": -1.0,
-              "n": 155,
+              "n": 158,
               "n_effectif": 3
             },
             {
               "k": -0.5,
-              "n": 499,
+              "n": 500,
               "n_effectif": 8
             },
             {
@@ -751,49 +751,49 @@
         },
         "12_esperance_positive": {
           "ok": true,
-          "esperance_pct_nav": 0.2705631819934935,
-          "gain_maximal_pct_nav": 5.0912624050652875,
-          "perte_maximale_pct_nav": -3.2128524420631575,
-          "ratio_gain_max_sur_perte_max": 1.5846549123793232,
+          "esperance_pct_nav": 0.2673508819650867,
+          "gain_maximal_pct_nav": 5.089518985803022,
+          "perte_maximale_pct_nav": -3.2122086079166237,
+          "ratio_gain_max_sur_perte_max": 1.584429782443048,
           "note": "le ratio est publié pour information et ne peut jamais fonder une admission seul (T-001, faute E-018). L'espérance décide."
         },
         "13_esperance_non_portee_par_derive": {
           "ok": true,
-          "esperance_avec_derive": 0.2705631819934935,
-          "esperance_sans_derive": 0.12979119425885596,
-          "derive_en_sigma": 0.06978868622053093,
+          "esperance_avec_derive": 0.2673508819650867,
+          "esperance_sans_derive": 0.1311110785657321,
+          "derive_en_sigma": 0.06854497408497191,
           "note": "bandes recentrées sur la moyenne d'échantillon : si le signe de l'espérance change, elle était portée par la dérive en échantillon, pas par la forme de la distribution"
         },
         "16_arete_conditionnelle_mesuree": {
           "ok": false,
           "t_minimum_exige": 2.0,
           "mesurable": true,
-          "esperance_conditionnelle_pct_nav": 0.05061494464412091,
-          "esperance_hors_declenchement_pct_nav": 0.47449848401792033,
-          "esperance_inconditionnelle_pct_nav": 0.27809396030644745,
-          "ecart_pct_nav": -0.4238835393737994,
-          "erreur_type_ecart": 0.5042258653238417,
-          "t_ecart": -0.8406620297067823,
+          "esperance_conditionnelle_pct_nav": 0.050555721577049906,
+          "esperance_hors_declenchement_pct_nav": 0.468982612125236,
+          "esperance_inconditionnelle_pct_nav": 0.27541999069898254,
+          "ecart_pct_nav": -0.4184268905481861,
+          "erreur_type_ecart": 0.5042131800072427,
+          "t_ecart": -0.8298610729338247,
           "n_declenchements": 1144,
           "n_blocs_independants_declenchement": 19,
-          "n_hors": 1325,
+          "n_hors": 1329,
           "note": "un portier qui n'a jamais mesuré sa capacite a dire OUI ne mesure rien quand il dit NON (R-051). Ce critere est le seul qui teste une capacite PREDICTIVE ; les criteres 12 a 14 testent la forme de la distribution inconditionnelle.",
           "declenchements": {
             "disponible": true,
             "masque": "[False False False ... False False False]",
-            "n_dates": 2469,
+            "n_dates": 2473,
             "n_declenchements": 1144,
             "n_series_testees": 5,
             "classes_medianes": 1.0
           },
-          "ecart_minimal_detectable_pct_nav": 1.0084517306476835,
-          "ecart_minimal_detectable_annualise_pct": 4.2354972687202705,
+          "ecart_minimal_detectable_pct_nav": 1.0084263600144854,
+          "ecart_minimal_detectable_annualise_pct": 4.2353907120608385,
           "note_puissance": "écart minimal détectable au seuil déclaré. Un écart réel INFÉRIEUR à ce nombre est invisible pour ce portier, quelle que soit sa réalité : le refus ne porte alors aucune information sur le marché."
         },
         "14_esperance_stable_dans_le_temps": {
           "ok": true,
-          "esperance_premiere_moitie": 0.25177136028144337,
-          "esperance_seconde_moitie": 0.2075294758846576,
+          "esperance_premiere_moitie": 0.25110709620051824,
+          "esperance_seconde_moitie": 0.192529266896726,
           "note": "espérance exigée positive sur les deux moitiés disjointes de l'échantillon"
         },
         "15_enonce_sans_affirmation_politique_non_etayee": {
@@ -811,7 +811,7 @@
     },
     {
       "identifiant": "M005-DCOILBRENTEU-HAUSSE-CONTRARIEN",
-      "enonce": "À 60 séances, position dont le P&L est croissant avec la hausse de DCOILBRENTEU (prix_energie), niveau 98.28 au 2026-12-01, percentile 81.66666666666667 sur 5 ans (profondeur réelle 9.97 ans, 2529 obs). Dossier de confirmation « contrarien » : 2 séries retenues, 2 classes indépendantes. σ à l'horizon mesuré 0.2491 (log). Espérance +0.271 % de NAV, ratio 1.58:1 (information).",
+      "enonce": "À 60 séances, position dont le P&L est croissant avec la hausse de DCOILBRENTEU (prix_energie), niveau 95.19 au 2026-12-07, percentile 77.77777777777779 sur 5 ans (profondeur réelle 9.98 ans, 2533 obs). Dossier de confirmation « contrarien » : 2 séries retenues, 2 classes indépendantes. σ à l'horizon mesuré 0.2490 (log). Espérance +0.267 % de NAV, ratio 1.58:1 (information).",
       "instrument": "DCOILBRENTEU",
       "direction": 1,
       "regle_confirmation": "contrarien",
@@ -836,42 +836,42 @@
       "invalidation_serie": "INDPRO",
       "invalidation_date": "2027-01-02",
       "horizon_jours": 60,
-      "esperance_pct_nav": 0.2705631819934935,
+      "esperance_pct_nav": 0.2673508819650867,
       "scenarios": [
         {
           "k_sigma": -2.0,
-          "variation_serie": -0.4981474171098883,
-          "probabilite_empirique": 0.033616848926690965,
+          "variation_serie": -0.49801498358581336,
+          "probabilite_empirique": 0.03356247472705216,
           "probabilite_gaussienne": 0.06680720126885809,
           "ecart_facteur_2_declare": false,
           "n_observations": 83,
-          "pnl_position_pct": -40.160655525789466,
-          "pnl_nav_pct": -3.2128524420631575
+          "pnl_position_pct": -40.15260759895779,
+          "pnl_nav_pct": -3.2122086079166237
         },
         {
           "k_sigma": -1.0,
-          "variation_serie": -0.24907370855494415,
-          "probabilite_empirique": 0.06277845281490482,
+          "variation_serie": -0.24900749179290668,
+          "probabilite_empirique": 0.06389001213101496,
           "probabilite_gaussienne": 0.15982015110801012,
           "ecart_facteur_2_declare": true,
-          "n_observations": 155,
-          "pnl_position_pct": -22.973939097284806,
-          "pnl_nav_pct": -1.8379151277827845
+          "n_observations": 158,
+          "pnl_position_pct": -22.96877718070415,
+          "pnl_nav_pct": -1.8375021744563322
         },
         {
           "k_sigma": -0.5,
-          "variation_serie": -0.12453685427747208,
-          "probabilite_empirique": 0.202106115836371,
+          "variation_serie": -0.12450374589645334,
+          "probabilite_empirique": 0.2021835826930853,
           "probabilite_gaussienne": 0.1746663219402081,
           "ecart_facteur_2_declare": false,
-          "n_observations": 499,
-          "pnl_position_pct": -12.635618284757905,
-          "pnl_nav_pct": -1.0108494627806324
+          "n_observations": 500,
+          "pnl_position_pct": -12.63269507846238,
+          "pnl_nav_pct": -1.0106156062769904
         },
         {
           "k_sigma": 0.0,
           "variation_serie": 0.0,
-          "probabilite_empirique": 0.3175374645605508,
+          "probabilite_empirique": 0.31702385766275776,
           "probabilite_gaussienne": 0.1974126513658474,
           "ecart_facteur_2_declare": false,
           "n_observations": 784,
@@ -880,33 +880,33 @@
         },
         {
           "k_sigma": 0.5,
-          "variation_serie": 0.12453685427747208,
-          "probabilite_empirique": 0.23855812069663831,
+          "variation_serie": 0.12450374589645334,
+          "probabilite_empirique": 0.2381722604124545,
           "probabilite_gaussienne": 0.17466632194020804,
           "ecart_facteur_2_declare": false,
           "n_observations": 589,
-          "pnl_position_pct": 12.336185695954976,
-          "pnl_nav_pct": 0.9868948556763981
+          "pnl_position_pct": 12.332435824126014,
+          "pnl_nav_pct": 0.9865948659300812
         },
         {
           "k_sigma": 1.0,
-          "variation_serie": 0.24907370855494415,
-          "probabilite_empirique": 0.08748481166464156,
+          "variation_serie": 0.24900749179290668,
+          "probabilite_empirique": 0.08734330772341285,
           "probabilite_gaussienne": 0.15982015110801018,
           "ecart_facteur_2_declare": false,
           "n_observations": 216,
-          "pnl_position_pct": 27.35746808541532,
-          "pnl_nav_pct": 2.1885974468332257
+          "pnl_position_pct": 27.348973838156926,
+          "pnl_nav_pct": 2.187917907052554
         },
         {
           "k_sigma": 2.0,
-          "variation_serie": 0.4981474171098883,
-          "probabilite_empirique": 0.05791818550020251,
+          "variation_serie": 0.49801498358581336,
+          "probabilite_empirique": 0.0578245046502224,
           "probabilite_gaussienne": 0.06680720126885809,
           "ecart_facteur_2_declare": false,
           "n_observations": 143,
-          "pnl_position_pct": 63.64078006331609,
-          "pnl_nav_pct": 5.0912624050652875
+          "pnl_position_pct": 63.61898732253778,
+          "pnl_nav_pct": 5.089518985803022
         }
       ],
       "criteres": {
@@ -927,11 +927,11 @@
         "4_profondeur_suffisante": {
           "detail": {
             "DCOILBRENTEU": {
-              "percentile": 81.66666666666667,
+              "percentile": 77.77777777777779,
               "fenetre_utilisee": "5 ans",
               "drapeau": "suffisante",
-              "n_obs": 2529,
-              "profondeur_annees": 9.97,
+              "n_obs": 2533,
+              "profondeur_annees": 9.98,
               "fenetre_reduite": false
             },
             "DTWEXBGS": {
@@ -990,12 +990,12 @@
             },
             {
               "k": -1.0,
-              "n": 155,
+              "n": 158,
               "n_effectif": 3
             },
             {
               "k": -0.5,
-              "n": 499,
+              "n": 500,
               "n_effectif": 8
             },
             {
@@ -1113,49 +1113,49 @@
         },
         "12_esperance_positive": {
           "ok": true,
-          "esperance_pct_nav": 0.2705631819934935,
-          "gain_maximal_pct_nav": 5.0912624050652875,
-          "perte_maximale_pct_nav": -3.2128524420631575,
-          "ratio_gain_max_sur_perte_max": 1.5846549123793232,
+          "esperance_pct_nav": 0.2673508819650867,
+          "gain_maximal_pct_nav": 5.089518985803022,
+          "perte_maximale_pct_nav": -3.2122086079166237,
+          "ratio_gain_max_sur_perte_max": 1.584429782443048,
           "note": "le ratio est publié pour information et ne peut jamais fonder une admission seul (T-001, faute E-018). L'espérance décide."
         },
         "13_esperance_non_portee_par_derive": {
           "ok": true,
-          "esperance_avec_derive": 0.2705631819934935,
-          "esperance_sans_derive": 0.12979119425885596,
-          "derive_en_sigma": 0.06978868622053093,
+          "esperance_avec_derive": 0.2673508819650867,
+          "esperance_sans_derive": 0.1311110785657321,
+          "derive_en_sigma": 0.06854497408497191,
           "note": "bandes recentrées sur la moyenne d'échantillon : si le signe de l'espérance change, elle était portée par la dérive en échantillon, pas par la forme de la distribution"
         },
         "16_arete_conditionnelle_mesuree": {
           "ok": false,
           "t_minimum_exige": 2.0,
           "mesurable": true,
-          "esperance_conditionnelle_pct_nav": 1.5014034948143218,
-          "esperance_hors_declenchement_pct_nav": 0.08539259903375843,
-          "esperance_inconditionnelle_pct_nav": 0.27809396030644745,
-          "ecart_pct_nav": 1.4160108957805633,
-          "erreur_type_ecart": 0.9366390168521757,
-          "t_ecart": 1.511800032139857,
-          "n_declenchements": 336,
+          "esperance_conditionnelle_pct_nav": 1.4677278901769457,
+          "esperance_hors_declenchement_pct_nav": 0.08536622331852903,
+          "esperance_inconditionnelle_pct_nav": 0.27541999069898254,
+          "ecart_pct_nav": 1.3823616668584167,
+          "erreur_type_ecart": 0.9417078167692647,
+          "t_ecart": 1.4679305430435012,
+          "n_declenchements": 340,
           "n_blocs_independants_declenchement": 5,
           "n_hors": 2133,
           "note": "un portier qui n'a jamais mesuré sa capacite a dire OUI ne mesure rien quand il dit NON (R-051). Ce critere est le seul qui teste une capacite PREDICTIVE ; les criteres 12 a 14 testent la forme de la distribution inconditionnelle.",
           "declenchements": {
             "disponible": true,
             "masque": "[False False False ...  True  True  True]",
-            "n_dates": 2469,
-            "n_declenchements": 336,
+            "n_dates": 2473,
+            "n_declenchements": 340,
             "n_series_testees": 5,
             "classes_medianes": 1.0
           },
-          "ecart_minimal_detectable_pct_nav": 1.8732780337043513,
-          "ecart_minimal_detectable_annualise_pct": 7.867767741558276,
+          "ecart_minimal_detectable_pct_nav": 1.8834156335385295,
+          "ecart_minimal_detectable_annualise_pct": 7.910345660861824,
           "note_puissance": "écart minimal détectable au seuil déclaré. Un écart réel INFÉRIEUR à ce nombre est invisible pour ce portier, quelle que soit sa réalité : le refus ne porte alors aucune information sur le marché."
         },
         "14_esperance_stable_dans_le_temps": {
           "ok": true,
-          "esperance_premiere_moitie": 0.25177136028144337,
-          "esperance_seconde_moitie": 0.2075294758846576,
+          "esperance_premiere_moitie": 0.25110709620051824,
+          "esperance_seconde_moitie": 0.192529266896726,
           "note": "espérance exigée positive sur les deux moitiés disjointes de l'échantillon"
         },
         "15_enonce_sans_affirmation_politique_non_etayee": {
@@ -1173,7 +1173,7 @@
     },
     {
       "identifiant": "M005-DCOILBRENTEU-BAISSE-ALIGNE",
-      "enonce": "À 60 séances, position dont le P&L est croissant avec la baisse de DCOILBRENTEU (prix_energie), niveau 98.28 au 2026-12-01, percentile 81.66666666666667 sur 5 ans (profondeur réelle 9.97 ans, 2529 obs). Dossier de confirmation « aligne » : 2 séries retenues, 2 classes indépendantes. σ à l'horizon mesuré 0.2491 (log). Espérance -0.271 % de NAV, ratio 0.63:1 (information).",
+      "enonce": "À 60 séances, position dont le P&L est croissant avec la baisse de DCOILBRENTEU (prix_energie), niveau 95.19 au 2026-12-07, percentile 77.77777777777779 sur 5 ans (profondeur réelle 9.98 ans, 2533 obs). Dossier de confirmation « aligne » : 2 séries retenues, 2 classes indépendantes. σ à l'horizon mesuré 0.2490 (log). Espérance -0.267 % de NAV, ratio 0.63:1 (information).",
       "instrument": "DCOILBRENTEU",
       "direction": -1,
       "regle_confirmation": "aligne",
@@ -1198,42 +1198,42 @@
       "invalidation_serie": "INDPRO",
       "invalidation_date": "2027-01-02",
       "horizon_jours": 60,
-      "esperance_pct_nav": -0.2705631819934935,
+      "esperance_pct_nav": -0.2673508819650867,
       "scenarios": [
         {
           "k_sigma": -2.0,
-          "variation_serie": -0.4981474171098883,
-          "probabilite_empirique": 0.033616848926690965,
+          "variation_serie": -0.49801498358581336,
+          "probabilite_empirique": 0.03356247472705216,
           "probabilite_gaussienne": 0.06680720126885809,
           "ecart_facteur_2_declare": false,
           "n_observations": 83,
-          "pnl_position_pct": 40.160655525789466,
-          "pnl_nav_pct": 3.2128524420631575
+          "pnl_position_pct": 40.15260759895779,
+          "pnl_nav_pct": 3.2122086079166237
         },
         {
           "k_sigma": -1.0,
-          "variation_serie": -0.24907370855494415,
-          "probabilite_empirique": 0.06277845281490482,
+          "variation_serie": -0.24900749179290668,
+          "probabilite_empirique": 0.06389001213101496,
           "probabilite_gaussienne": 0.15982015110801012,
           "ecart_facteur_2_declare": true,
-          "n_observations": 155,
-          "pnl_position_pct": 22.973939097284806,
-          "pnl_nav_pct": 1.8379151277827845
+          "n_observations": 158,
+          "pnl_position_pct": 22.96877718070415,
+          "pnl_nav_pct": 1.8375021744563322
         },
         {
           "k_sigma": -0.5,
-          "variation_serie": -0.12453685427747208,
-          "probabilite_empirique": 0.202106115836371,
+          "variation_serie": -0.12450374589645334,
+          "probabilite_empirique": 0.2021835826930853,
           "probabilite_gaussienne": 0.1746663219402081,
           "ecart_facteur_2_declare": false,
-          "n_observations": 499,
-          "pnl_position_pct": 12.635618284757905,
-          "pnl_nav_pct": 1.0108494627806324
+          "n_observations": 500,
+          "pnl_position_pct": 12.63269507846238,
+          "pnl_nav_pct": 1.0106156062769904
         },
         {
           "k_sigma": 0.0,
           "variation_serie": 0.0,
-          "probabilite_empirique": 0.3175374645605508,
+          "probabilite_empirique": 0.31702385766275776,
           "probabilite_gaussienne": 0.1974126513658474,
           "ecart_facteur_2_declare": false,
           "n_observations": 784,
@@ -1242,33 +1242,33 @@
         },
         {
           "k_sigma": 0.5,
-          "variation_serie": 0.12453685427747208,
-          "probabilite_empirique": 0.23855812069663831,
+          "variation_serie": 0.12450374589645334,
+          "probabilite_empirique": 0.2381722604124545,
           "probabilite_gaussienne": 0.17466632194020804,
           "ecart_facteur_2_declare": false,
           "n_observations": 589,
-          "pnl_position_pct": -12.336185695954976,
-          "pnl_nav_pct": -0.9868948556763981
+          "pnl_position_pct": -12.332435824126014,
+          "pnl_nav_pct": -0.9865948659300812
         },
         {
           "k_sigma": 1.0,
-          "variation_serie": 0.24907370855494415,
-          "probabilite_empirique": 0.08748481166464156,
+          "variation_serie": 0.24900749179290668,
+          "probabilite_empirique": 0.08734330772341285,
           "probabilite_gaussienne": 0.15982015110801018,
           "ecart_facteur_2_declare": false,
           "n_observations": 216,
-          "pnl_position_pct": -27.35746808541532,
-          "pnl_nav_pct": -2.1885974468332257
+          "pnl_position_pct": -27.348973838156926,
+          "pnl_nav_pct": -2.187917907052554
         },
         {
           "k_sigma": 2.0,
-          "variation_serie": 0.4981474171098883,
-          "probabilite_empirique": 0.05791818550020251,
+          "variation_serie": 0.49801498358581336,
+          "probabilite_empirique": 0.0578245046502224,
           "probabilite_gaussienne": 0.06680720126885809,
           "ecart_facteur_2_declare": false,
           "n_observations": 143,
-          "pnl_position_pct": -63.64078006331609,
-          "pnl_nav_pct": -5.0912624050652875
+          "pnl_position_pct": -63.61898732253778,
+          "pnl_nav_pct": -5.089518985803022
         }
       ],
       "criteres": {
@@ -1289,11 +1289,11 @@
         "4_profondeur_suffisante": {
           "detail": {
             "DCOILBRENTEU": {
-              "percentile": 81.66666666666667,
+              "percentile": 77.77777777777779,
               "fenetre_utilisee": "5 ans",
               "drapeau": "suffisante",
-              "n_obs": 2529,
-              "profondeur_annees": 9.97,
+              "n_obs": 2533,
+              "profondeur_annees": 9.98,
               "fenetre_reduite": false
             },
             "DTWEXBGS": {
@@ -1352,12 +1352,12 @@
             },
             {
               "k": -1.0,
-              "n": 155,
+              "n": 158,
               "n_effectif": 3
             },
             {
               "k": -0.5,
-              "n": 499,
+              "n": 500,
               "n_effectif": 8
             },
             {
@@ -1475,49 +1475,49 @@
         },
         "12_esperance_positive": {
           "ok": false,
-          "esperance_pct_nav": -0.2705631819934935,
-          "gain_maximal_pct_nav": 3.2128524420631575,
-          "perte_maximale_pct_nav": -5.0912624050652875,
-          "ratio_gain_max_sur_perte_max": 0.6310522197533359,
+          "esperance_pct_nav": -0.2673508819650867,
+          "gain_maximal_pct_nav": 3.2122086079166237,
+          "perte_maximale_pct_nav": -5.089518985803022,
+          "ratio_gain_max_sur_perte_max": 0.6311418852895393,
           "note": "le ratio est publié pour information et ne peut jamais fonder une admission seul (T-001, faute E-018). L'espérance décide."
         },
         "13_esperance_non_portee_par_derive": {
           "ok": true,
-          "esperance_avec_derive": -0.2705631819934935,
-          "esperance_sans_derive": -0.12979119425885596,
-          "derive_en_sigma": 0.06978868622053093,
+          "esperance_avec_derive": -0.2673508819650867,
+          "esperance_sans_derive": -0.1311110785657321,
+          "derive_en_sigma": 0.06854497408497191,
           "note": "bandes recentrées sur la moyenne d'échantillon : si le signe de l'espérance change, elle était portée par la dérive en échantillon, pas par la forme de la distribution"
         },
         "16_arete_conditionnelle_mesuree": {
           "ok": false,
           "t_minimum_exige": 2.0,
           "mesurable": true,
-          "esperance_conditionnelle_pct_nav": -1.5014034948143218,
-          "esperance_hors_declenchement_pct_nav": -0.08539259903375843,
-          "esperance_inconditionnelle_pct_nav": -0.27809396030644745,
-          "ecart_pct_nav": -1.4160108957805633,
-          "erreur_type_ecart": 0.9366390168521757,
-          "t_ecart": -1.511800032139857,
-          "n_declenchements": 336,
+          "esperance_conditionnelle_pct_nav": -1.4677278901769457,
+          "esperance_hors_declenchement_pct_nav": -0.08536622331852903,
+          "esperance_inconditionnelle_pct_nav": -0.27541999069898254,
+          "ecart_pct_nav": -1.3823616668584167,
+          "erreur_type_ecart": 0.9417078167692647,
+          "t_ecart": -1.4679305430435012,
+          "n_declenchements": 340,
           "n_blocs_independants_declenchement": 5,
           "n_hors": 2133,
           "note": "un portier qui n'a jamais mesuré sa capacite a dire OUI ne mesure rien quand il dit NON (R-051). Ce critere est le seul qui teste une capacite PREDICTIVE ; les criteres 12 a 14 testent la forme de la distribution inconditionnelle.",
           "declenchements": {
             "disponible": true,
             "masque": "[False False False ...  True  True  True]",
-            "n_dates": 2469,
-            "n_declenchements": 336,
+            "n_dates": 2473,
+            "n_declenchements": 340,
             "n_series_testees": 5,
             "classes_medianes": 1.0
           },
-          "ecart_minimal_detectable_pct_nav": 1.8732780337043513,
-          "ecart_minimal_detectable_annualise_pct": 7.867767741558276,
+          "ecart_minimal_detectable_pct_nav": 1.8834156335385295,
+          "ecart_minimal_detectable_annualise_pct": 7.910345660861824,
           "note_puissance": "écart minimal détectable au seuil déclaré. Un écart réel INFÉRIEUR à ce nombre est invisible pour ce portier, quelle que soit sa réalité : le refus ne porte alors aucune information sur le marché."
         },
         "14_esperance_stable_dans_le_temps": {
           "ok": false,
-          "esperance_premiere_moitie": -0.25177136028144337,
-          "esperance_seconde_moitie": -0.2075294758846576,
+          "esperance_premiere_moitie": -0.25110709620051824,
+          "esperance_seconde_moitie": -0.192529266896726,
           "note": "espérance exigée positive sur les deux moitiés disjointes de l'échantillon"
         },
         "15_enonce_sans_affirmation_politique_non_etayee": {
@@ -1538,7 +1538,7 @@
     },
     {
       "identifiant": "M005-DCOILBRENTEU-BAISSE-CONTRARIEN",
-      "enonce": "À 60 séances, position dont le P&L est croissant avec la baisse de DCOILBRENTEU (prix_energie), niveau 98.28 au 2026-12-01, percentile 81.66666666666667 sur 5 ans (profondeur réelle 9.97 ans, 2529 obs). Dossier de confirmation « contrarien » : 3 séries retenues, 2 classes indépendantes. σ à l'horizon mesuré 0.2491 (log). Espérance -0.271 % de NAV, ratio 0.63:1 (information).",
+      "enonce": "À 60 séances, position dont le P&L est croissant avec la baisse de DCOILBRENTEU (prix_energie), niveau 95.19 au 2026-12-07, percentile 77.77777777777779 sur 5 ans (profondeur réelle 9.98 ans, 2533 obs). Dossier de confirmation « contrarien » : 3 séries retenues, 2 classes indépendantes. σ à l'horizon mesuré 0.2490 (log). Espérance -0.267 % de NAV, ratio 0.63:1 (information).",
       "instrument": "DCOILBRENTEU",
       "direction": -1,
       "regle_confirmation": "contrarien",
@@ -1563,42 +1563,42 @@
       "invalidation_serie": "INDPRO",
       "invalidation_date": "2027-01-02",
       "horizon_jours": 60,
-      "esperance_pct_nav": -0.2705631819934935,
+      "esperance_pct_nav": -0.2673508819650867,
       "scenarios": [
         {
           "k_sigma": -2.0,
-          "variation_serie": -0.4981474171098883,
-          "probabilite_empirique": 0.033616848926690965,
+          "variation_serie": -0.49801498358581336,
+          "probabilite_empirique": 0.03356247472705216,
           "probabilite_gaussienne": 0.06680720126885809,
           "ecart_facteur_2_declare": false,
           "n_observations": 83,
-          "pnl_position_pct": 40.160655525789466,
-          "pnl_nav_pct": 3.2128524420631575
+          "pnl_position_pct": 40.15260759895779,
+          "pnl_nav_pct": 3.2122086079166237
         },
         {
           "k_sigma": -1.0,
-          "variation_serie": -0.24907370855494415,
-          "probabilite_empirique": 0.06277845281490482,
+          "variation_serie": -0.24900749179290668,
+          "probabilite_empirique": 0.06389001213101496,
           "probabilite_gaussienne": 0.15982015110801012,
           "ecart_facteur_2_declare": true,
-          "n_observations": 155,
-          "pnl_position_pct": 22.973939097284806,
-          "pnl_nav_pct": 1.8379151277827845
+          "n_observations": 158,
+          "pnl_position_pct": 22.96877718070415,
+          "pnl_nav_pct": 1.8375021744563322
         },
         {
           "k_sigma": -0.5,
-          "variation_serie": -0.12453685427747208,
-          "probabilite_empirique": 0.202106115836371,
+          "variation_serie": -0.12450374589645334,
+          "probabilite_empirique": 0.2021835826930853,
           "probabilite_gaussienne": 0.1746663219402081,
           "ecart_facteur_2_declare": false,
-          "n_observations": 499,
-          "pnl_position_pct": 12.635618284757905,
-          "pnl_nav_pct": 1.0108494627806324
+          "n_observations": 500,
+          "pnl_position_pct": 12.63269507846238,
+          "pnl_nav_pct": 1.0106156062769904
         },
         {
           "k_sigma": 0.0,
           "variation_serie": 0.0,
-          "probabilite_empirique": 0.3175374645605508,
+          "probabilite_empirique": 0.31702385766275776,
           "probabilite_gaussienne": 0.1974126513658474,
           "ecart_facteur_2_declare": false,
           "n_observations": 784,
@@ -1607,33 +1607,33 @@
         },
         {
           "k_sigma": 0.5,
-          "variation_serie": 0.12453685427747208,
-          "probabilite_empirique": 0.23855812069663831,
+          "variation_serie": 0.12450374589645334,
+          "probabilite_empirique": 0.2381722604124545,
           "probabilite_gaussienne": 0.17466632194020804,
           "ecart_facteur_2_declare": false,
           "n_observations": 589,
-          "pnl_position_pct": -12.336185695954976,
-          "pnl_nav_pct": -0.9868948556763981
+          "pnl_position_pct": -12.332435824126014,
+          "pnl_nav_pct": -0.9865948659300812
         },
         {
           "k_sigma": 1.0,
-          "variation_serie": 0.24907370855494415,
-          "probabilite_empirique": 0.08748481166464156,
+          "variation_serie": 0.24900749179290668,
+          "probabilite_empirique": 0.08734330772341285,
           "probabilite_gaussienne": 0.15982015110801018,
           "ecart_facteur_2_declare": false,
           "n_observations": 216,
-          "pnl_position_pct": -27.35746808541532,
-          "pnl_nav_pct": -2.1885974468332257
+          "pnl_position_pct": -27.348973838156926,
+          "pnl_nav_pct": -2.187917907052554
         },
         {
           "k_sigma": 2.0,
-          "variation_serie": 0.4981474171098883,
-          "probabilite_empirique": 0.05791818550020251,
+          "variation_serie": 0.49801498358581336,
+          "probabilite_empirique": 0.0578245046502224,
           "probabilite_gaussienne": 0.06680720126885809,
           "ecart_facteur_2_declare": false,
           "n_observations": 143,
-          "pnl_position_pct": -63.64078006331609,
-          "pnl_nav_pct": -5.0912624050652875
+          "pnl_position_pct": -63.61898732253778,
+          "pnl_nav_pct": -5.089518985803022
         }
       ],
       "criteres": {
@@ -1654,11 +1654,11 @@
         "4_profondeur_suffisante": {
           "detail": {
             "DCOILBRENTEU": {
-              "percentile": 81.66666666666667,
+              "percentile": 77.77777777777779,
               "fenetre_utilisee": "5 ans",
               "drapeau": "suffisante",
-              "n_obs": 2529,
-              "profondeur_annees": 9.97,
+              "n_obs": 2533,
+              "profondeur_annees": 9.98,
               "fenetre_reduite": false
             },
             "DTWEXBGS": {
@@ -1717,12 +1717,12 @@
             },
             {
               "k": -1.0,
-              "n": 155,
+              "n": 158,
               "n_effectif": 3
             },
             {
               "k": -0.5,
-              "n": 499,
+              "n": 500,
               "n_effectif": 8
             },
             {
@@ -1841,49 +1841,49 @@
         },
         "12_esperance_positive": {
           "ok": false,
-          "esperance_pct_nav": -0.2705631819934935,
-          "gain_maximal_pct_nav": 3.2128524420631575,
-          "perte_maximale_pct_nav": -5.0912624050652875,
-          "ratio_gain_max_sur_perte_max": 0.6310522197533359,
+          "esperance_pct_nav": -0.2673508819650867,
+          "gain_maximal_pct_nav": 3.2122086079166237,
+          "perte_maximale_pct_nav": -5.089518985803022,
+          "ratio_gain_max_sur_perte_max": 0.6311418852895393,
           "note": "le ratio est publié pour information et ne peut jamais fonder une admission seul (T-001, faute E-018). L'espérance décide."
         },
         "13_esperance_non_portee_par_derive": {
           "ok": true,
-          "esperance_avec_derive": -0.2705631819934935,
-          "esperance_sans_derive": -0.12979119425885596,
-          "derive_en_sigma": 0.06978868622053093,
+          "esperance_avec_derive": -0.2673508819650867,
+          "esperance_sans_derive": -0.1311110785657321,
+          "derive_en_sigma": 0.06854497408497191,
           "note": "bandes recentrées sur la moyenne d'échantillon : si le signe de l'espérance change, elle était portée par la dérive en échantillon, pas par la forme de la distribution"
         },
         "16_arete_conditionnelle_mesuree": {
           "ok": false,
           "t_minimum_exige": 2.0,
           "mesurable": true,
-          "esperance_conditionnelle_pct_nav": -0.05061494464412091,
-          "esperance_hors_declenchement_pct_nav": -0.47449848401792033,
-          "esperance_inconditionnelle_pct_nav": -0.27809396030644745,
-          "ecart_pct_nav": 0.4238835393737994,
-          "erreur_type_ecart": 0.5042258653238417,
-          "t_ecart": 0.8406620297067823,
+          "esperance_conditionnelle_pct_nav": -0.050555721577049906,
+          "esperance_hors_declenchement_pct_nav": -0.468982612125236,
+          "esperance_inconditionnelle_pct_nav": -0.27541999069898254,
+          "ecart_pct_nav": 0.4184268905481861,
+          "erreur_type_ecart": 0.5042131800072427,
+          "t_ecart": 0.8298610729338247,
           "n_declenchements": 1144,
           "n_blocs_independants_declenchement": 19,
-          "n_hors": 1325,
+          "n_hors": 1329,
           "note": "un portier qui n'a jamais mesuré sa capacite a dire OUI ne mesure rien quand il dit NON (R-051). Ce critere est le seul qui teste une capacite PREDICTIVE ; les criteres 12 a 14 testent la forme de la distribution inconditionnelle.",
           "declenchements": {
             "disponible": true,
             "masque": "[False False False ... False False False]",
-            "n_dates": 2469,
+            "n_dates": 2473,
             "n_declenchements": 1144,
             "n_series_testees": 5,
             "classes_medianes": 1.0
           },
-          "ecart_minimal_detectable_pct_nav": 1.0084517306476835,
-          "ecart_minimal_detectable_annualise_pct": 4.2354972687202705,
+          "ecart_minimal_detectable_pct_nav": 1.0084263600144854,
+          "ecart_minimal_detectable_annualise_pct": 4.2353907120608385,
           "note_puissance": "écart minimal détectable au seuil déclaré. Un écart réel INFÉRIEUR à ce nombre est invisible pour ce portier, quelle que soit sa réalité : le refus ne porte alors aucune information sur le marché."
         },
         "14_esperance_stable_dans_le_temps": {
           "ok": false,
-          "esperance_premiere_moitie": -0.25177136028144337,
-          "esperance_seconde_moitie": -0.2075294758846576,
+          "esperance_premiere_moitie": -0.25110709620051824,
+          "esperance_seconde_moitie": -0.192529266896726,
           "note": "espérance exigée positive sur les deux moitiés disjointes de l'échantillon"
         },
         "15_enonce_sans_affirmation_politique_non_etayee": {
@@ -1904,7 +1904,7 @@
     },
     {
       "identifiant": "M005-DCOILWTICO-HAUSSE-ALIGNE",
-      "enonce": "À 60 séances, position dont le P&L est croissant avec la hausse de DCOILWTICO (prix_energie_wti), niveau 86.72 au 2026-12-01, percentile 73.09523809523809 sur 5 ans (profondeur réelle 9.97 ans, 2493 obs). Dossier de confirmation « aligne » : 3 séries retenues, 2 classes indépendantes. σ à l'horizon mesuré nan (?). Espérance +nan % de NAV, ratio n/d:1 (information).",
+      "enonce": "À 60 séances, position dont le P&L est croissant avec la hausse de DCOILWTICO (prix_energie_wti), niveau 83.58 au 2026-12-07, percentile 66.19047619047619 sur 5 ans (profondeur réelle 9.98 ans, 2497 obs). Dossier de confirmation « aligne » : 3 séries retenues, 2 classes indépendantes. σ à l'horizon mesuré nan (?). Espérance +nan % de NAV, ratio n/d:1 (information).",
       "instrument": "DCOILWTICO",
       "direction": 1,
       "regle_confirmation": "aligne",
@@ -1949,11 +1949,11 @@
         "4_profondeur_suffisante": {
           "detail": {
             "DCOILWTICO": {
-              "percentile": 73.09523809523809,
+              "percentile": 66.19047619047619,
               "fenetre_utilisee": "5 ans",
               "drapeau": "suffisante",
-              "n_obs": 2493,
-              "profondeur_annees": 9.97,
+              "n_obs": 2497,
+              "profondeur_annees": 9.98,
               "fenetre_reduite": false
             },
             "DTWEXBGS": {
@@ -2148,7 +2148,7 @@
     },
     {
       "identifiant": "M005-DCOILWTICO-HAUSSE-CONTRARIEN",
-      "enonce": "À 60 séances, position dont le P&L est croissant avec la hausse de DCOILWTICO (prix_energie_wti), niveau 86.72 au 2026-12-01, percentile 73.09523809523809 sur 5 ans (profondeur réelle 9.97 ans, 2493 obs). Dossier de confirmation « contrarien » : 2 séries retenues, 2 classes indépendantes. σ à l'horizon mesuré nan (?). Espérance +nan % de NAV, ratio n/d:1 (information).",
+      "enonce": "À 60 séances, position dont le P&L est croissant avec la hausse de DCOILWTICO (prix_energie_wti), niveau 83.58 au 2026-12-07, percentile 66.19047619047619 sur 5 ans (profondeur réelle 9.98 ans, 2497 obs). Dossier de confirmation « contrarien » : 2 séries retenues, 2 classes indépendantes. σ à l'horizon mesuré nan (?). Espérance +nan % de NAV, ratio n/d:1 (information).",
       "instrument": "DCOILWTICO",
       "direction": 1,
       "regle_confirmation": "contrarien",
@@ -2193,11 +2193,11 @@
         "4_profondeur_suffisante": {
           "detail": {
             "DCOILWTICO": {
-              "percentile": 73.09523809523809,
+              "percentile": 66.19047619047619,
               "fenetre_utilisee": "5 ans",
               "drapeau": "suffisante",
-              "n_obs": 2493,
-              "profondeur_annees": 9.97,
+              "n_obs": 2497,
+              "profondeur_annees": 9.98,
               "fenetre_reduite": false
             },
             "DTWEXBGS": {
@@ -2391,7 +2391,7 @@
     },
     {
       "identifiant": "M005-DCOILWTICO-BAISSE-ALIGNE",
-      "enonce": "À 60 séances, position dont le P&L est croissant avec la baisse de DCOILWTICO (prix_energie_wti), niveau 86.72 au 2026-12-01, percentile 73.09523809523809 sur 5 ans (profondeur réelle 9.97 ans, 2493 obs). Dossier de confirmation « aligne » : 2 séries retenues, 2 classes indépendantes. σ à l'horizon mesuré nan (?). Espérance +nan % de NAV, ratio n/d:1 (information).",
+      "enonce": "À 60 séances, position dont le P&L est croissant avec la baisse de DCOILWTICO (prix_energie_wti), niveau 83.58 au 2026-12-07, percentile 66.19047619047619 sur 5 ans (profondeur réelle 9.98 ans, 2497 obs). Dossier de confirmation « aligne » : 2 séries retenues, 2 classes indépendantes. σ à l'horizon mesuré nan (?). Espérance +nan % de NAV, ratio n/d:1 (information).",
       "instrument": "DCOILWTICO",
       "direction": -1,
       "regle_confirmation": "aligne",
@@ -2436,11 +2436,11 @@
         "4_profondeur_suffisante": {
           "detail": {
             "DCOILWTICO": {
-              "percentile": 73.09523809523809,
+              "percentile": 66.19047619047619,
               "fenetre_utilisee": "5 ans",
               "drapeau": "suffisante",
-              "n_obs": 2493,
-              "profondeur_annees": 9.97,
+              "n_obs": 2497,
+              "profondeur_annees": 9.98,
               "fenetre_reduite": false
             },
             "DTWEXBGS": {
@@ -2635,7 +2635,7 @@
     },
     {
       "identifiant": "M005-DCOILWTICO-BAISSE-CONTRARIEN",
-      "enonce": "À 60 séances, position dont le P&L est croissant avec la baisse de DCOILWTICO (prix_energie_wti), niveau 86.72 au 2026-12-01, percentile 73.09523809523809 sur 5 ans (profondeur réelle 9.97 ans, 2493 obs). Dossier de confirmation « contrarien » : 3 séries retenues, 2 classes indépendantes. σ à l'horizon mesuré nan (?). Espérance +nan % de NAV, ratio n/d:1 (information).",
+      "enonce": "À 60 séances, position dont le P&L est croissant avec la baisse de DCOILWTICO (prix_energie_wti), niveau 83.58 au 2026-12-07, percentile 66.19047619047619 sur 5 ans (profondeur réelle 9.98 ans, 2497 obs). Dossier de confirmation « contrarien » : 3 séries retenues, 2 classes indépendantes. σ à l'horizon mesuré nan (?). Espérance +nan % de NAV, ratio n/d:1 (information).",
       "instrument": "DCOILWTICO",
       "direction": -1,
       "regle_confirmation": "contrarien",
@@ -2680,11 +2680,11 @@
         "4_profondeur_suffisante": {
           "detail": {
             "DCOILWTICO": {
-              "percentile": 73.09523809523809,
+              "percentile": 66.19047619047619,
               "fenetre_utilisee": "5 ans",
               "drapeau": "suffisante",
-              "n_obs": 2493,
-              "profondeur_annees": 9.97,
+              "n_obs": 2497,
+              "profondeur_annees": 9.98,
               "fenetre_reduite": false
             },
             "DTWEXBGS": {
@@ -13064,7 +13064,7 @@
           "t_minimum_exige": 2.0,
           "mesurable": true,
           "esperance_conditionnelle_pct_nav": 0.501268370786315,
-          "esperance_hors_declenchement_pct_nav": 0.19744440546905054,
+          "esperance_hors_declenchement_pct_nav": 0.19744440546905048,
           "esperance_inconditionnelle_pct_nav": 0.29152942777659996,
           "ecart_pct_nav": 0.3038239653172645,
           "erreur_type_ecart": 0.23807288512825558,
@@ -13468,7 +13468,7 @@
           "t_minimum_exige": 2.0,
           "mesurable": true,
           "esperance_conditionnelle_pct_nav": -0.501268370786315,
-          "esperance_hors_declenchement_pct_nav": -0.19744440546905054,
+          "esperance_hors_declenchement_pct_nav": -0.19744440546905048,
           "esperance_inconditionnelle_pct_nav": -0.29152942777659996,
           "ecart_pct_nav": -0.3038239653172645,
           "erreur_type_ecart": 0.23807288512825558,

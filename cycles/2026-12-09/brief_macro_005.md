@@ -1,6 +1,6 @@
 # BRIEF MACRO n° 005 — arrêté au 2026-12-07
 
-*Produit par `apollon_macro.py` le 2026-12-09T04:19:39+00:00. Aucune valeur de ce document n'est saisie à la main : chacune porte sa série, sa date et sa profondeur. Bloc à copier tel quel.*
+*Produit par `apollon_macro.py` le 2026-12-09T18:57:48+00:00. Aucune valeur de ce document n'est saisie à la main : chacune porte sa série, sa date et sa profondeur. Bloc à copier tel quel.*
 
 **Grille de scénarios (R-029, §11), déclarée avant toute lecture de données et empreintée :** `[-2.0, -1.0, -0.5, 0.0, 0.5, 1.0, 2.0]` · empreinte SHA-256 `6aaeb3863c875923…` · symétrique : True · horizon 60 séances (3 mois pour les séries mensuelles).
 
@@ -32,8 +32,8 @@ Toutes les valeurs sont des FAITS lus dans le dépôt. Le retard est compté en 
 | BAMLH0A0HYM2 | risque_credit_hy | 3.63 | 2026-12-07 | 0 | 784 | 2.99 ans | 98.0 | REFUSÉ (insuffisante, -38 %) | 95.4 |
 | CPIAUCSL | inflation_globale | 337.5 | 2026-10-01 | 67 | 118 | 9.83 ans | 100.0 | 100.0 | 100.0 |
 | CPILFESL | inflation_sous_jacente | 339.9 | 2026-10-01 | 67 | 118 | 9.83 ans | 100.0 | 100.0 | 100.0 |
-| DCOILBRENTEU | prix_energie | 98.28 | 2026-12-01 | 4 | 2529 | 9.97 ans | 59.5 | 81.7 | 90.9 |
-| DCOILWTICO | prix_energie_wti | 86.72 | 2026-12-01 | 4 | 2493 | 9.97 ans | 48.0 | 73.1 | 86.4 |
+| DCOILBRENTEU | prix_energie | 95.19 | 2026-12-07 | 0 | 2533 | 9.98 ans | 51.6 | 77.8 | 88.9 |
+| DCOILWTICO | prix_energie_wti | 83.58 | 2026-12-07 | 0 | 2497 | 9.98 ans | 38.1 | 66.2 | 82.7 |
 | DEXJPUS | devise_usdjpy | 160.6 | 2026-12-04 | 1 | 2492 | 9.98 ans | 88.1 | 96.8 | 98.4 |
 | DEXUSEU | devise_eurusd | 1.084 | 2026-12-04 | 1 | 2492 | 9.98 ans | 1.2 | 39.1 | 24.3 |
 | DFF | politique_monetaire | 3.89 | 2026-12-07 | 0 | 3649 | 9.99 ans | 100.0 | 32.1 | 71.2 |
@@ -100,17 +100,17 @@ Toutes les valeurs sont des FAITS lus dans le dépôt. Le retard est compté en 
 | +1.0 | +0.3483 | +0.6965 | 81 | 1 | 0.1119 | 0.1598 | 0.70 | oui |
 | +2.0 | +0.6965 | +∞ | 48 | 1 | 0.0663 | 0.0668 | 0.99 | oui |
 
-**DCOILBRENTEU** (log) — σ à 60 pas = **0.24907** · estimateurs croisés : racine-h 0.25147, blocs disjoints 0.27266 (écart relatif 9.5 %) · dérive d'échantillon +0.01738 (+0.07 σ) · 2469 variations chevauchantes, 41 blocs indépendants · 2016-12-12 → 2026-12-01
+**DCOILBRENTEU** (log) — σ à 60 pas = **0.24901** · estimateurs croisés : racine-h 0.25140, blocs disjoints 0.27266 (écart relatif 9.5 %) · dérive d'échantillon +0.01707 (+0.07 σ) · 2473 variations chevauchantes, 41 blocs indépendants · 2016-12-12 → 2026-12-07
 
 | kσ | borne basse | borne haute | n | n indép. | p empirique | p gaussienne | emp./gauss. | estimable |
 |---:|---:|---:|---:|---:|---:|---:|---:|:---:|
-| -2.0 | −∞ | -0.3736 | 83 | 1 | 0.0336 | 0.0668 | 0.50 | oui |
-| -1.0 | -0.3736 | -0.1868 | 155 | 3 | 0.0628 | 0.1598 | 0.39 ⚠ | oui |
-| -0.5 | -0.1868 | -0.0623 | 499 | 8 | 0.2021 | 0.1747 | 1.16 | oui |
-| +0.0 | -0.0623 | +0.0623 | 784 | 13 | 0.3175 | 0.1974 | 1.61 | oui |
-| +0.5 | +0.0623 | +0.1868 | 589 | 10 | 0.2386 | 0.1747 | 1.37 | oui |
-| +1.0 | +0.1868 | +0.3736 | 216 | 4 | 0.0875 | 0.1598 | 0.55 | oui |
-| +2.0 | +0.3736 | +∞ | 143 | 2 | 0.0579 | 0.0668 | 0.87 | oui |
+| -2.0 | −∞ | -0.3735 | 83 | 1 | 0.0336 | 0.0668 | 0.50 | oui |
+| -1.0 | -0.3735 | -0.1868 | 158 | 3 | 0.0639 | 0.1598 | 0.40 ⚠ | oui |
+| -0.5 | -0.1868 | -0.0623 | 500 | 8 | 0.2022 | 0.1747 | 1.16 | oui |
+| +0.0 | -0.0623 | +0.0623 | 784 | 13 | 0.3170 | 0.1974 | 1.61 | oui |
+| +0.5 | +0.0623 | +0.1868 | 589 | 10 | 0.2382 | 0.1747 | 1.36 | oui |
+| +1.0 | +0.1868 | +0.3735 | 216 | 4 | 0.0873 | 0.1598 | 0.55 | oui |
+| +2.0 | +0.3735 | +∞ | 143 | 2 | 0.0578 | 0.0668 | 0.87 | oui |
 
 **DCOILWTICO** — non scénarisable : convention log inapplicable : 1 observation(s) non strictement positive(s), minimum -36.98 le 2020-04-20. Le prix a été négatif : aucun log-rendement n'existe. La série est déclarée NON SCÉNARISABLE plutôt que corrigée en silence.
 
@@ -230,10 +230,10 @@ Toutes les valeurs sont des FAITS lus dans le dépôt. Le retard est compté en 
 
 | candidat | verdict | espérance % NAV | sans dérive | 1re moitié | 2e moitié | gain max | perte max | ratio (info) | critères échoués |
 |---|:---:|---:|---:|---:|---:|---:|---:|---:|---|
-| M005-DCOILBRENTEU-HAUSSE-ALIGNE | REFUSEE | +0.271 | +0.130 | +0.252 | +0.208 | +5.09 | -3.21 | 1.58:1 | 16_arete_conditionnelle_mesuree |
-| M005-DCOILBRENTEU-HAUSSE-CONTRARIEN | REFUSEE | +0.271 | +0.130 | +0.252 | +0.208 | +5.09 | -3.21 | 1.58:1 | 16_arete_conditionnelle_mesuree |
-| M005-DCOILBRENTEU-BAISSE-ALIGNE | REFUSEE | -0.271 | -0.130 | -0.252 | -0.208 | +3.21 | -5.09 | 0.63:1 | 11_invalidation_non_deja_survenue, 12_esperance_positive, 16_arete_conditionnelle_mesuree, 14_esperance_stable_dans_le_temps |
-| M005-DCOILBRENTEU-BAISSE-CONTRARIEN | REFUSEE | -0.271 | -0.130 | -0.252 | -0.208 | +3.21 | -5.09 | 0.63:1 | 11_invalidation_non_deja_survenue, 12_esperance_positive, 16_arete_conditionnelle_mesuree, 14_esperance_stable_dans_le_temps |
+| M005-DCOILBRENTEU-HAUSSE-ALIGNE | REFUSEE | +0.267 | +0.131 | +0.251 | +0.193 | +5.09 | -3.21 | 1.58:1 | 16_arete_conditionnelle_mesuree |
+| M005-DCOILBRENTEU-HAUSSE-CONTRARIEN | REFUSEE | +0.267 | +0.131 | +0.251 | +0.193 | +5.09 | -3.21 | 1.58:1 | 16_arete_conditionnelle_mesuree |
+| M005-DCOILBRENTEU-BAISSE-ALIGNE | REFUSEE | -0.267 | -0.131 | -0.251 | -0.193 | +3.21 | -5.09 | 0.63:1 | 11_invalidation_non_deja_survenue, 12_esperance_positive, 16_arete_conditionnelle_mesuree, 14_esperance_stable_dans_le_temps |
+| M005-DCOILBRENTEU-BAISSE-CONTRARIEN | REFUSEE | -0.267 | -0.131 | -0.251 | -0.193 | +3.21 | -5.09 | 0.63:1 | 11_invalidation_non_deja_survenue, 12_esperance_positive, 16_arete_conditionnelle_mesuree, 14_esperance_stable_dans_le_temps |
 | M005-DCOILWTICO-HAUSSE-ALIGNE | REFUSEE | n/d | n/d | n/d | n/d | n/d | n/d | n/d | 5_bandes_estimables, 12_esperance_positive, 13_esperance_non_portee_par_derive, 16_arete_conditionnelle_mesuree, 14_esperance_stable_dans_le_temps |
 | M005-DCOILWTICO-HAUSSE-CONTRARIEN | REFUSEE | n/d | n/d | n/d | n/d | n/d | n/d | n/d | 5_bandes_estimables, 12_esperance_positive, 13_esperance_non_portee_par_derive, 16_arete_conditionnelle_mesuree, 14_esperance_stable_dans_le_temps |
 | M005-DCOILWTICO-BAISSE-ALIGNE | REFUSEE | n/d | n/d | n/d | n/d | n/d | n/d | n/d | 5_bandes_estimables, 11_invalidation_non_deja_survenue, 12_esperance_positive, 13_esperance_non_portee_par_derive, 16_arete_conditionnelle_mesuree, 14_esperance_stable_dans_le_temps |
@@ -339,7 +339,7 @@ Aucune prédiction émise ce cycle : aucune thèse n'a été transmise. Une pré
 - `BAMLH0A0HYM2` : percentile REFUSÉ sur 5 ans — profondeur réelle 784 obs / 2.99 ans (début 2023-12-11). R-011 : un percentile calculé sur une série tronquée est sans valeur.
 - `BAMLH0A0HYM2` : instrument NON ADMISSIBLE — P&L non calculable depuis le dépôt : l'OAS est un spread, et le dépôt ne contient pas le rendement de l'indice, donc pas la duration de spread. Aucune valeur ne peut être produite sans un chiffre extérieur aux données (E-002).
 - `BAMLC0A0CM` : instrument NON ADMISSIBLE — P&L non calculable depuis le dépôt : l'OAS est un spread, et le dépôt ne contient pas le rendement de l'indice, donc pas la duration de spread. Aucune valeur ne peut être produite sans un chiffre extérieur aux données (E-002).
-- Retards sur la date d'arrêté unique (E-014) : DCOILBRENTEU 4 séance(s), DCOILWTICO 4 séance(s), DEXJPUS 1 séance(s), DEXUSEU 1 séance(s), DTWEXBGS 1 séance(s)
+- Retards sur la date d'arrêté unique (E-014) : DEXJPUS 1 séance(s), DEXUSEU 1 séance(s), DTWEXBGS 1 séance(s)
 
 **Vérification tierce (R-032) : NON SATISFAITE pour ce brief.** Le moteur ne dispose d'aucune source extérieure au dépôt. Trois estimateurs **internes** de σ sont publiés côte à côte au §5 ; ce sont des contrôles de cohérence interne, **pas** une vérification tierce, et ils ne sont pas présentés comme telle.
 
