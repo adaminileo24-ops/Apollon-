@@ -1,9 +1,9 @@
 {
   "fraicheur": {
-    "genere_le_utc": "2026-12-10T08:35:36+00:00",
+    "genere_le_utc": "2026-12-10T20:53:32+00:00",
     "date_donnees": "2026-12-08",
     "validite_heures": 24.0,
-    "perime_apres_utc": "2026-12-11T08:35:36+00:00",
+    "perime_apres_utc": "2026-12-11T20:53:32+00:00",
     "execution_complete": true,
     "controle_attendu_de_l_aval": "REFUSER ce fichier si l'heure UTC courante dépasse `perime_apres_utc`, si `date_donnees` ne correspond pas à la date d'arrêté examinée, ou si `execution_complete` est absent ou faux."
   },
@@ -6112,19 +6112,19 @@
               "fenetre_reduite": false
             },
             "CPIAUCSL": {
-              "percentile": 100.0,
+              "percentile": 98.33333333333333,
               "fenetre_utilisee": "5 ans",
               "drapeau": "suffisante",
-              "n_obs": 118,
-              "profondeur_annees": 9.83,
+              "n_obs": 119,
+              "profondeur_annees": 9.92,
               "fenetre_reduite": false
             },
             "CPILFESL": {
               "percentile": 100.0,
               "fenetre_utilisee": "5 ans",
               "drapeau": "suffisante",
-              "n_obs": 118,
-              "profondeur_annees": 9.83,
+              "n_obs": 119,
+              "profondeur_annees": 9.92,
               "fenetre_reduite": false
             },
             "UNRATE": {
@@ -6237,9 +6237,9 @@
             {
               "serie": "CPIAUCSL",
               "role": "inflation_globale",
-              "percentile": 100.0,
+              "percentile": 98.3,
               "fenetre": "5 ans",
-              "niveau_risque_percentile": 100.0,
+              "niveau_risque_percentile": 98.3,
               "satisfait": true,
               "classe_independance": "CPIAUCSL"
             },
@@ -6287,8 +6287,8 @@
           "note": "« officielle » = date annoncée par l'émetteur, lue dans data/calendrier_publications.csv. « deduite » = extrapolée de la cadence observée : c'est une estimation, pas un fait daté, et le critère l'indique plutôt que de les confondre."
         },
         "11_invalidation_non_deja_survenue": {
-          "ok": true,
-          "deja_survenue": false,
+          "ok": false,
+          "deja_survenue": true,
           "erreur": ""
         },
         "12_esperance_positive": {
@@ -6346,6 +6346,7 @@
         }
       },
       "criteres_echoues": [
+        "11_invalidation_non_deja_survenue",
         "13_esperance_non_portee_par_derive",
         "16_arete_conditionnelle_mesuree",
         "14_esperance_stable_dans_le_temps"
@@ -6497,19 +6498,19 @@
               "fenetre_reduite": false
             },
             "CPIAUCSL": {
-              "percentile": 100.0,
+              "percentile": 98.33333333333333,
               "fenetre_utilisee": "5 ans",
               "drapeau": "suffisante",
-              "n_obs": 118,
-              "profondeur_annees": 9.83,
+              "n_obs": 119,
+              "profondeur_annees": 9.92,
               "fenetre_reduite": false
             },
             "CPILFESL": {
               "percentile": 100.0,
               "fenetre_utilisee": "5 ans",
               "drapeau": "suffisante",
-              "n_obs": 118,
-              "profondeur_annees": 9.83,
+              "n_obs": 119,
+              "profondeur_annees": 9.92,
               "fenetre_reduite": false
             },
             "UNRATE": {
@@ -6621,9 +6622,9 @@
             {
               "serie": "CPIAUCSL",
               "role": "inflation_globale",
-              "percentile": 100.0,
+              "percentile": 98.3,
               "fenetre": "5 ans",
-              "niveau_risque_percentile": 100.0,
+              "niveau_risque_percentile": 98.3,
               "satisfait": false,
               "classe_independance": "CPIAUCSL"
             },
@@ -6671,8 +6672,8 @@
           "note": "« officielle » = date annoncée par l'émetteur, lue dans data/calendrier_publications.csv. « deduite » = extrapolée de la cadence observée : c'est une estimation, pas un fait daté, et le critère l'indique plutôt que de les confondre."
         },
         "11_invalidation_non_deja_survenue": {
-          "ok": true,
-          "deja_survenue": false,
+          "ok": false,
+          "deja_survenue": true,
           "erreur": ""
         },
         "12_esperance_positive": {
@@ -6730,6 +6731,7 @@
         }
       },
       "criteres_echoues": [
+        "11_invalidation_non_deja_survenue",
         "13_esperance_non_portee_par_derive",
         "16_arete_conditionnelle_mesuree",
         "14_esperance_stable_dans_le_temps"
@@ -6881,19 +6883,19 @@
               "fenetre_reduite": false
             },
             "CPIAUCSL": {
-              "percentile": 100.0,
+              "percentile": 98.33333333333333,
               "fenetre_utilisee": "5 ans",
               "drapeau": "suffisante",
-              "n_obs": 118,
-              "profondeur_annees": 9.83,
+              "n_obs": 119,
+              "profondeur_annees": 9.92,
               "fenetre_reduite": false
             },
             "CPILFESL": {
               "percentile": 100.0,
               "fenetre_utilisee": "5 ans",
               "drapeau": "suffisante",
-              "n_obs": 118,
-              "profondeur_annees": 9.83,
+              "n_obs": 119,
+              "profondeur_annees": 9.92,
               "fenetre_reduite": false
             },
             "UNRATE": {
@@ -7005,9 +7007,9 @@
             {
               "serie": "CPIAUCSL",
               "role": "inflation_globale",
-              "percentile": 100.0,
+              "percentile": 98.3,
               "fenetre": "5 ans",
-              "niveau_risque_percentile": 100.0,
+              "niveau_risque_percentile": 98.3,
               "satisfait": false,
               "classe_independance": "CPIAUCSL"
             },
@@ -7055,8 +7057,8 @@
           "note": "« officielle » = date annoncée par l'émetteur, lue dans data/calendrier_publications.csv. « deduite » = extrapolée de la cadence observée : c'est une estimation, pas un fait daté, et le critère l'indique plutôt que de les confondre."
         },
         "11_invalidation_non_deja_survenue": {
-          "ok": false,
-          "deja_survenue": true,
+          "ok": true,
+          "deja_survenue": false,
           "erreur": ""
         },
         "12_esperance_positive": {
@@ -7114,7 +7116,6 @@
         }
       },
       "criteres_echoues": [
-        "11_invalidation_non_deja_survenue",
         "12_esperance_positive",
         "13_esperance_non_portee_par_derive",
         "16_arete_conditionnelle_mesuree",
@@ -7267,19 +7268,19 @@
               "fenetre_reduite": false
             },
             "CPIAUCSL": {
-              "percentile": 100.0,
+              "percentile": 98.33333333333333,
               "fenetre_utilisee": "5 ans",
               "drapeau": "suffisante",
-              "n_obs": 118,
-              "profondeur_annees": 9.83,
+              "n_obs": 119,
+              "profondeur_annees": 9.92,
               "fenetre_reduite": false
             },
             "CPILFESL": {
               "percentile": 100.0,
               "fenetre_utilisee": "5 ans",
               "drapeau": "suffisante",
-              "n_obs": 118,
-              "profondeur_annees": 9.83,
+              "n_obs": 119,
+              "profondeur_annees": 9.92,
               "fenetre_reduite": false
             },
             "UNRATE": {
@@ -7392,9 +7393,9 @@
             {
               "serie": "CPIAUCSL",
               "role": "inflation_globale",
-              "percentile": 100.0,
+              "percentile": 98.3,
               "fenetre": "5 ans",
-              "niveau_risque_percentile": 100.0,
+              "niveau_risque_percentile": 98.3,
               "satisfait": true,
               "classe_independance": "CPIAUCSL"
             },
@@ -7442,8 +7443,8 @@
           "note": "« officielle » = date annoncée par l'émetteur, lue dans data/calendrier_publications.csv. « deduite » = extrapolée de la cadence observée : c'est une estimation, pas un fait daté, et le critère l'indique plutôt que de les confondre."
         },
         "11_invalidation_non_deja_survenue": {
-          "ok": false,
-          "deja_survenue": true,
+          "ok": true,
+          "deja_survenue": false,
           "erreur": ""
         },
         "12_esperance_positive": {
@@ -7501,7 +7502,6 @@
         }
       },
       "criteres_echoues": [
-        "11_invalidation_non_deja_survenue",
         "12_esperance_positive",
         "13_esperance_non_portee_par_derive",
         "16_arete_conditionnelle_mesuree",
@@ -7664,19 +7664,19 @@
               "fenetre_reduite": false
             },
             "CPIAUCSL": {
-              "percentile": 100.0,
+              "percentile": 98.33333333333333,
               "fenetre_utilisee": "5 ans",
               "drapeau": "suffisante",
-              "n_obs": 118,
-              "profondeur_annees": 9.83,
+              "n_obs": 119,
+              "profondeur_annees": 9.92,
               "fenetre_reduite": false
             },
             "CPILFESL": {
               "percentile": 100.0,
               "fenetre_utilisee": "5 ans",
               "drapeau": "suffisante",
-              "n_obs": 118,
-              "profondeur_annees": 9.83,
+              "n_obs": 119,
+              "profondeur_annees": 9.92,
               "fenetre_reduite": false
             },
             "UNRATE": {
@@ -7800,9 +7800,9 @@
             {
               "serie": "CPIAUCSL",
               "role": "inflation_globale",
-              "percentile": 100.0,
+              "percentile": 98.3,
               "fenetre": "5 ans",
-              "niveau_risque_percentile": 100.0,
+              "niveau_risque_percentile": 98.3,
               "satisfait": true,
               "classe_independance": "CPIAUCSL"
             },
@@ -7850,8 +7850,8 @@
           "note": "« officielle » = date annoncée par l'émetteur, lue dans data/calendrier_publications.csv. « deduite » = extrapolée de la cadence observée : c'est une estimation, pas un fait daté, et le critère l'indique plutôt que de les confondre."
         },
         "11_invalidation_non_deja_survenue": {
-          "ok": true,
-          "deja_survenue": false,
+          "ok": false,
+          "deja_survenue": true,
           "erreur": ""
         },
         "12_esperance_positive": {
@@ -7909,6 +7909,7 @@
         }
       },
       "criteres_echoues": [
+        "11_invalidation_non_deja_survenue",
         "12_esperance_positive",
         "16_arete_conditionnelle_mesuree",
         "14_esperance_stable_dans_le_temps"
@@ -8070,19 +8071,19 @@
               "fenetre_reduite": false
             },
             "CPIAUCSL": {
-              "percentile": 100.0,
+              "percentile": 98.33333333333333,
               "fenetre_utilisee": "5 ans",
               "drapeau": "suffisante",
-              "n_obs": 118,
-              "profondeur_annees": 9.83,
+              "n_obs": 119,
+              "profondeur_annees": 9.92,
               "fenetre_reduite": false
             },
             "CPILFESL": {
               "percentile": 100.0,
               "fenetre_utilisee": "5 ans",
               "drapeau": "suffisante",
-              "n_obs": 118,
-              "profondeur_annees": 9.83,
+              "n_obs": 119,
+              "profondeur_annees": 9.92,
               "fenetre_reduite": false
             },
             "UNRATE": {
@@ -8204,9 +8205,9 @@
             {
               "serie": "CPIAUCSL",
               "role": "inflation_globale",
-              "percentile": 100.0,
+              "percentile": 98.3,
               "fenetre": "5 ans",
-              "niveau_risque_percentile": 100.0,
+              "niveau_risque_percentile": 98.3,
               "satisfait": false,
               "classe_independance": "CPIAUCSL"
             },
@@ -8254,8 +8255,8 @@
           "note": "« officielle » = date annoncée par l'émetteur, lue dans data/calendrier_publications.csv. « deduite » = extrapolée de la cadence observée : c'est une estimation, pas un fait daté, et le critère l'indique plutôt que de les confondre."
         },
         "11_invalidation_non_deja_survenue": {
-          "ok": true,
-          "deja_survenue": false,
+          "ok": false,
+          "deja_survenue": true,
           "erreur": ""
         },
         "12_esperance_positive": {
@@ -8313,6 +8314,7 @@
         }
       },
       "criteres_echoues": [
+        "11_invalidation_non_deja_survenue",
         "12_esperance_positive",
         "16_arete_conditionnelle_mesuree",
         "14_esperance_stable_dans_le_temps"
@@ -8474,19 +8476,19 @@
               "fenetre_reduite": false
             },
             "CPIAUCSL": {
-              "percentile": 100.0,
+              "percentile": 98.33333333333333,
               "fenetre_utilisee": "5 ans",
               "drapeau": "suffisante",
-              "n_obs": 118,
-              "profondeur_annees": 9.83,
+              "n_obs": 119,
+              "profondeur_annees": 9.92,
               "fenetre_reduite": false
             },
             "CPILFESL": {
               "percentile": 100.0,
               "fenetre_utilisee": "5 ans",
               "drapeau": "suffisante",
-              "n_obs": 118,
-              "profondeur_annees": 9.83,
+              "n_obs": 119,
+              "profondeur_annees": 9.92,
               "fenetre_reduite": false
             },
             "UNRATE": {
@@ -8608,9 +8610,9 @@
             {
               "serie": "CPIAUCSL",
               "role": "inflation_globale",
-              "percentile": 100.0,
+              "percentile": 98.3,
               "fenetre": "5 ans",
-              "niveau_risque_percentile": 100.0,
+              "niveau_risque_percentile": 98.3,
               "satisfait": false,
               "classe_independance": "CPIAUCSL"
             },
@@ -8658,8 +8660,8 @@
           "note": "« officielle » = date annoncée par l'émetteur, lue dans data/calendrier_publications.csv. « deduite » = extrapolée de la cadence observée : c'est une estimation, pas un fait daté, et le critère l'indique plutôt que de les confondre."
         },
         "11_invalidation_non_deja_survenue": {
-          "ok": false,
-          "deja_survenue": true,
+          "ok": true,
+          "deja_survenue": false,
           "erreur": ""
         },
         "12_esperance_positive": {
@@ -8717,7 +8719,6 @@
         }
       },
       "criteres_echoues": [
-        "11_invalidation_non_deja_survenue",
         "16_arete_conditionnelle_mesuree",
         "14_esperance_stable_dans_le_temps"
       ],
@@ -8878,19 +8879,19 @@
               "fenetre_reduite": false
             },
             "CPIAUCSL": {
-              "percentile": 100.0,
+              "percentile": 98.33333333333333,
               "fenetre_utilisee": "5 ans",
               "drapeau": "suffisante",
-              "n_obs": 118,
-              "profondeur_annees": 9.83,
+              "n_obs": 119,
+              "profondeur_annees": 9.92,
               "fenetre_reduite": false
             },
             "CPILFESL": {
               "percentile": 100.0,
               "fenetre_utilisee": "5 ans",
               "drapeau": "suffisante",
-              "n_obs": 118,
-              "profondeur_annees": 9.83,
+              "n_obs": 119,
+              "profondeur_annees": 9.92,
               "fenetre_reduite": false
             },
             "UNRATE": {
@@ -9014,9 +9015,9 @@
             {
               "serie": "CPIAUCSL",
               "role": "inflation_globale",
-              "percentile": 100.0,
+              "percentile": 98.3,
               "fenetre": "5 ans",
-              "niveau_risque_percentile": 100.0,
+              "niveau_risque_percentile": 98.3,
               "satisfait": true,
               "classe_independance": "CPIAUCSL"
             },
@@ -9064,8 +9065,8 @@
           "note": "« officielle » = date annoncée par l'émetteur, lue dans data/calendrier_publications.csv. « deduite » = extrapolée de la cadence observée : c'est une estimation, pas un fait daté, et le critère l'indique plutôt que de les confondre."
         },
         "11_invalidation_non_deja_survenue": {
-          "ok": false,
-          "deja_survenue": true,
+          "ok": true,
+          "deja_survenue": false,
           "erreur": ""
         },
         "12_esperance_positive": {
@@ -9123,7 +9124,6 @@
         }
       },
       "criteres_echoues": [
-        "11_invalidation_non_deja_survenue",
         "16_arete_conditionnelle_mesuree",
         "14_esperance_stable_dans_le_temps"
       ],
@@ -9284,19 +9284,19 @@
               "fenetre_reduite": false
             },
             "CPIAUCSL": {
-              "percentile": 100.0,
+              "percentile": 98.33333333333333,
               "fenetre_utilisee": "5 ans",
               "drapeau": "suffisante",
-              "n_obs": 118,
-              "profondeur_annees": 9.83,
+              "n_obs": 119,
+              "profondeur_annees": 9.92,
               "fenetre_reduite": false
             },
             "CPILFESL": {
               "percentile": 100.0,
               "fenetre_utilisee": "5 ans",
               "drapeau": "suffisante",
-              "n_obs": 118,
-              "profondeur_annees": 9.83,
+              "n_obs": 119,
+              "profondeur_annees": 9.92,
               "fenetre_reduite": false
             },
             "UNRATE": {
@@ -9420,9 +9420,9 @@
             {
               "serie": "CPIAUCSL",
               "role": "inflation_globale",
-              "percentile": 100.0,
+              "percentile": 98.3,
               "fenetre": "5 ans",
-              "niveau_risque_percentile": 100.0,
+              "niveau_risque_percentile": 98.3,
               "satisfait": true,
               "classe_independance": "CPIAUCSL"
             },
@@ -9470,8 +9470,8 @@
           "note": "« officielle » = date annoncée par l'émetteur, lue dans data/calendrier_publications.csv. « deduite » = extrapolée de la cadence observée : c'est une estimation, pas un fait daté, et le critère l'indique plutôt que de les confondre."
         },
         "11_invalidation_non_deja_survenue": {
-          "ok": true,
-          "deja_survenue": false,
+          "ok": false,
+          "deja_survenue": true,
           "erreur": ""
         },
         "12_esperance_positive": {
@@ -9529,6 +9529,7 @@
         }
       },
       "criteres_echoues": [
+        "11_invalidation_non_deja_survenue",
         "13_esperance_non_portee_par_derive",
         "16_arete_conditionnelle_mesuree",
         "14_esperance_stable_dans_le_temps"
@@ -9690,19 +9691,19 @@
               "fenetre_reduite": false
             },
             "CPIAUCSL": {
-              "percentile": 100.0,
+              "percentile": 98.33333333333333,
               "fenetre_utilisee": "5 ans",
               "drapeau": "suffisante",
-              "n_obs": 118,
-              "profondeur_annees": 9.83,
+              "n_obs": 119,
+              "profondeur_annees": 9.92,
               "fenetre_reduite": false
             },
             "CPILFESL": {
               "percentile": 100.0,
               "fenetre_utilisee": "5 ans",
               "drapeau": "suffisante",
-              "n_obs": 118,
-              "profondeur_annees": 9.83,
+              "n_obs": 119,
+              "profondeur_annees": 9.92,
               "fenetre_reduite": false
             },
             "UNRATE": {
@@ -9824,9 +9825,9 @@
             {
               "serie": "CPIAUCSL",
               "role": "inflation_globale",
-              "percentile": 100.0,
+              "percentile": 98.3,
               "fenetre": "5 ans",
-              "niveau_risque_percentile": 100.0,
+              "niveau_risque_percentile": 98.3,
               "satisfait": false,
               "classe_independance": "CPIAUCSL"
             },
@@ -9874,8 +9875,8 @@
           "note": "« officielle » = date annoncée par l'émetteur, lue dans data/calendrier_publications.csv. « deduite » = extrapolée de la cadence observée : c'est une estimation, pas un fait daté, et le critère l'indique plutôt que de les confondre."
         },
         "11_invalidation_non_deja_survenue": {
-          "ok": true,
-          "deja_survenue": false,
+          "ok": false,
+          "deja_survenue": true,
           "erreur": ""
         },
         "12_esperance_positive": {
@@ -9933,6 +9934,7 @@
         }
       },
       "criteres_echoues": [
+        "11_invalidation_non_deja_survenue",
         "13_esperance_non_portee_par_derive",
         "16_arete_conditionnelle_mesuree",
         "14_esperance_stable_dans_le_temps"
@@ -10094,19 +10096,19 @@
               "fenetre_reduite": false
             },
             "CPIAUCSL": {
-              "percentile": 100.0,
+              "percentile": 98.33333333333333,
               "fenetre_utilisee": "5 ans",
               "drapeau": "suffisante",
-              "n_obs": 118,
-              "profondeur_annees": 9.83,
+              "n_obs": 119,
+              "profondeur_annees": 9.92,
               "fenetre_reduite": false
             },
             "CPILFESL": {
               "percentile": 100.0,
               "fenetre_utilisee": "5 ans",
               "drapeau": "suffisante",
-              "n_obs": 118,
-              "profondeur_annees": 9.83,
+              "n_obs": 119,
+              "profondeur_annees": 9.92,
               "fenetre_reduite": false
             },
             "UNRATE": {
@@ -10228,9 +10230,9 @@
             {
               "serie": "CPIAUCSL",
               "role": "inflation_globale",
-              "percentile": 100.0,
+              "percentile": 98.3,
               "fenetre": "5 ans",
-              "niveau_risque_percentile": 100.0,
+              "niveau_risque_percentile": 98.3,
               "satisfait": false,
               "classe_independance": "CPIAUCSL"
             },
@@ -10278,8 +10280,8 @@
           "note": "« officielle » = date annoncée par l'émetteur, lue dans data/calendrier_publications.csv. « deduite » = extrapolée de la cadence observée : c'est une estimation, pas un fait daté, et le critère l'indique plutôt que de les confondre."
         },
         "11_invalidation_non_deja_survenue": {
-          "ok": false,
-          "deja_survenue": true,
+          "ok": true,
+          "deja_survenue": false,
           "erreur": ""
         },
         "12_esperance_positive": {
@@ -10337,7 +10339,6 @@
         }
       },
       "criteres_echoues": [
-        "11_invalidation_non_deja_survenue",
         "12_esperance_positive",
         "13_esperance_non_portee_par_derive",
         "16_arete_conditionnelle_mesuree",
@@ -10500,19 +10501,19 @@
               "fenetre_reduite": false
             },
             "CPIAUCSL": {
-              "percentile": 100.0,
+              "percentile": 98.33333333333333,
               "fenetre_utilisee": "5 ans",
               "drapeau": "suffisante",
-              "n_obs": 118,
-              "profondeur_annees": 9.83,
+              "n_obs": 119,
+              "profondeur_annees": 9.92,
               "fenetre_reduite": false
             },
             "CPILFESL": {
               "percentile": 100.0,
               "fenetre_utilisee": "5 ans",
               "drapeau": "suffisante",
-              "n_obs": 118,
-              "profondeur_annees": 9.83,
+              "n_obs": 119,
+              "profondeur_annees": 9.92,
               "fenetre_reduite": false
             },
             "UNRATE": {
@@ -10636,9 +10637,9 @@
             {
               "serie": "CPIAUCSL",
               "role": "inflation_globale",
-              "percentile": 100.0,
+              "percentile": 98.3,
               "fenetre": "5 ans",
-              "niveau_risque_percentile": 100.0,
+              "niveau_risque_percentile": 98.3,
               "satisfait": true,
               "classe_independance": "CPIAUCSL"
             },
@@ -10686,8 +10687,8 @@
           "note": "« officielle » = date annoncée par l'émetteur, lue dans data/calendrier_publications.csv. « deduite » = extrapolée de la cadence observée : c'est une estimation, pas un fait daté, et le critère l'indique plutôt que de les confondre."
         },
         "11_invalidation_non_deja_survenue": {
-          "ok": false,
-          "deja_survenue": true,
+          "ok": true,
+          "deja_survenue": false,
           "erreur": ""
         },
         "12_esperance_positive": {
@@ -10745,7 +10746,6 @@
         }
       },
       "criteres_echoues": [
-        "11_invalidation_non_deja_survenue",
         "12_esperance_positive",
         "13_esperance_non_portee_par_derive",
         "16_arete_conditionnelle_mesuree",
@@ -12659,12 +12659,12 @@
           "ok": false,
           "t_minimum_exige": 2.0,
           "mesurable": true,
-          "esperance_conditionnelle_pct_nav": 0.18248441919945024,
+          "esperance_conditionnelle_pct_nav": 0.18248441919945016,
           "esperance_hors_declenchement_pct_nav": 0.5879339073889132,
           "esperance_inconditionnelle_pct_nav": 0.2911223938081277,
-          "ecart_pct_nav": -0.4054494881894629,
-          "erreur_type_ecart": 0.20361228738197484,
-          "t_ecart": -1.9912820262602486,
+          "ecart_pct_nav": -0.405449488189463,
+          "erreur_type_ecart": 0.20361228738197487,
+          "t_ecart": -1.9912820262602489,
           "n_declenchements": 1795,
           "n_blocs_independants_declenchement": 29,
           "n_hors": 657,
@@ -12677,8 +12677,8 @@
             "n_series_testees": 7,
             "classes_medianes": 2.0
           },
-          "ecart_minimal_detectable_pct_nav": 0.4072245747639497,
-          "ecart_minimal_detectable_annualise_pct": 1.7103432140085888,
+          "ecart_minimal_detectable_pct_nav": 0.40722457476394974,
+          "ecart_minimal_detectable_annualise_pct": 1.710343214008589,
           "note_puissance": "écart minimal détectable au seuil déclaré. Un écart réel INFÉRIEUR à ce nombre est invisible pour ce portier, quelle que soit sa réalité : le refus ne porte alors aucune information sur le marché."
         },
         "14_esperance_stable_dans_le_temps": {
@@ -13067,8 +13067,8 @@
           "esperance_hors_declenchement_pct_nav": 0.1968883178862734,
           "esperance_inconditionnelle_pct_nav": 0.2911223938081277,
           "ecart_pct_nav": 0.30442945212172157,
-          "erreur_type_ecart": 0.23811581896272985,
-          "t_ecart": 1.2784931864160238,
+          "erreur_type_ecart": 0.23811581896272982,
+          "t_ecart": 1.278493186416024,
           "n_declenchements": 759,
           "n_blocs_independants_declenchement": 12,
           "n_hors": 1693,
@@ -13081,8 +13081,8 @@
             "n_series_testees": 7,
             "classes_medianes": 1.0
           },
-          "ecart_minimal_detectable_pct_nav": 0.4762316379254597,
-          "ecart_minimal_detectable_annualise_pct": 2.000172879286931,
+          "ecart_minimal_detectable_pct_nav": 0.47623163792545964,
+          "ecart_minimal_detectable_annualise_pct": 2.0001728792869304,
           "note_puissance": "écart minimal détectable au seuil déclaré. Un écart réel INFÉRIEUR à ce nombre est invisible pour ce portier, quelle que soit sa réalité : le refus ne porte alors aucune information sur le marché."
         },
         "14_esperance_stable_dans_le_temps": {
@@ -13471,8 +13471,8 @@
           "esperance_hors_declenchement_pct_nav": -0.1968883178862734,
           "esperance_inconditionnelle_pct_nav": -0.2911223938081277,
           "ecart_pct_nav": -0.30442945212172157,
-          "erreur_type_ecart": 0.23811581896272985,
-          "t_ecart": -1.2784931864160238,
+          "erreur_type_ecart": 0.23811581896272982,
+          "t_ecart": -1.278493186416024,
           "n_declenchements": 759,
           "n_blocs_independants_declenchement": 12,
           "n_hors": 1693,
@@ -13485,8 +13485,8 @@
             "n_series_testees": 7,
             "classes_medianes": 1.0
           },
-          "ecart_minimal_detectable_pct_nav": 0.4762316379254597,
-          "ecart_minimal_detectable_annualise_pct": 2.000172879286931,
+          "ecart_minimal_detectable_pct_nav": 0.47623163792545964,
+          "ecart_minimal_detectable_annualise_pct": 2.0001728792869304,
           "note_puissance": "écart minimal détectable au seuil déclaré. Un écart réel INFÉRIEUR à ce nombre est invisible pour ce portier, quelle que soit sa réalité : le refus ne porte alors aucune information sur le marché."
         },
         "14_esperance_stable_dans_le_temps": {
@@ -13873,12 +13873,12 @@
           "ok": false,
           "t_minimum_exige": 2.0,
           "mesurable": true,
-          "esperance_conditionnelle_pct_nav": -0.18248441919945024,
+          "esperance_conditionnelle_pct_nav": -0.18248441919945016,
           "esperance_hors_declenchement_pct_nav": -0.5879339073889132,
           "esperance_inconditionnelle_pct_nav": -0.2911223938081277,
-          "ecart_pct_nav": 0.4054494881894629,
-          "erreur_type_ecart": 0.20361228738197484,
-          "t_ecart": 1.9912820262602486,
+          "ecart_pct_nav": 0.405449488189463,
+          "erreur_type_ecart": 0.20361228738197487,
+          "t_ecart": 1.9912820262602489,
           "n_declenchements": 1795,
           "n_blocs_independants_declenchement": 29,
           "n_hors": 657,
@@ -13891,8 +13891,8 @@
             "n_series_testees": 7,
             "classes_medianes": 2.0
           },
-          "ecart_minimal_detectable_pct_nav": 0.4072245747639497,
-          "ecart_minimal_detectable_annualise_pct": 1.7103432140085888,
+          "ecart_minimal_detectable_pct_nav": 0.40722457476394974,
+          "ecart_minimal_detectable_annualise_pct": 1.710343214008589,
           "note_puissance": "écart minimal détectable au seuil déclaré. Un écart réel INFÉRIEUR à ce nombre est invisible pour ce portier, quelle que soit sa réalité : le refus ne porte alors aucune information sur le marché."
         },
         "14_esperance_stable_dans_le_temps": {

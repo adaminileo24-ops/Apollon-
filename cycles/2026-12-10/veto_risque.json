@@ -1,6 +1,6 @@
 {
   "date_arrete": "2026-12-09",
-  "horodatage": "2026-12-10T08:36:29+00:00",
+  "horodatage": "2026-12-10T20:54:06+00:00",
   "statut": "AUCUNE IDEE SOUMISE",
   "entete": "VETO — 0 idée(s) soumise(s), 0 bloquée(s) — AUCUNE IDEE SOUMISE (source lue, liste vide)",
   "source": "trading_resultats.json",
@@ -57,9 +57,9 @@
   },
   "sigma_marche_par_paire": {
     "Brent / WTI": 0.011553846528024393,
-    "S&P 500 / Nasdaq 100": 0.011553846528024393,
+    "S&P 500 / Nasdaq 100": 0.01155154660054205,
     "10 ans / 2 ans": 0.011553846528024393,
-    "Haut rendement / Investment grade": 0.009875174788083994,
+    "Haut rendement / Investment grade": 0.009868612760205592,
     "30 ans / 10 ans": 0.011553846528024393
   },
   "mesures_utilisees": {
