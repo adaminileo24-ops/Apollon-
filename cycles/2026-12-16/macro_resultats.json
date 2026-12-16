@@ -1,9 +1,9 @@
 {
   "fraicheur": {
-    "genere_le_utc": "2026-12-16T08:59:50+00:00",
+    "genere_le_utc": "2026-12-16T15:58:41+00:00",
     "date_donnees": "2026-12-14",
     "validite_heures": 24.0,
-    "perime_apres_utc": "2026-12-17T08:59:50+00:00",
+    "perime_apres_utc": "2026-12-17T15:58:41+00:00",
     "execution_complete": true,
     "controle_attendu_de_l_aval": "REFUSER ce fichier si l'heure UTC courante dépasse `perime_apres_utc`, si `date_donnees` ne correspond pas à la date d'arrêté examinée, ou si `execution_complete` est absent ou faux."
   },
@@ -144,8 +144,8 @@
         "INDPRO",
         "PAYEMS"
       ],
-      "correlation": 0.9165,
-      "n": 116,
+      "correlation": 0.9163,
+      "n": 117,
       "seuil": 0.9
     },
     {
@@ -155,7 +155,7 @@
         "UNRATE"
       ],
       "correlation": -0.9202,
-      "n": 115,
+      "n": 116,
       "seuil": 0.9
     },
     {
@@ -604,11 +604,11 @@
               "fenetre_reduite": false
             },
             "INDPRO": {
-              "percentile": 98.33333333333333,
+              "percentile": 96.66666666666667,
               "fenetre_utilisee": "5 ans",
               "drapeau": "suffisante",
-              "n_obs": 119,
-              "profondeur_annees": 9.83,
+              "n_obs": 120,
+              "profondeur_annees": 9.92,
               "fenetre_reduite": false
             }
           },
@@ -722,9 +722,9 @@
             {
               "serie": "INDPRO",
               "role": "activite_industrielle",
-              "percentile": 98.3,
+              "percentile": 96.7,
               "fenetre": "5 ans",
-              "niveau_risque_percentile": 1.7,
+              "niveau_risque_percentile": 3.3,
               "satisfait": false,
               "classe_independance": "INDPRO"
             }
@@ -967,11 +967,11 @@
               "fenetre_reduite": false
             },
             "INDPRO": {
-              "percentile": 98.33333333333333,
+              "percentile": 96.66666666666667,
               "fenetre_utilisee": "5 ans",
               "drapeau": "suffisante",
-              "n_obs": 119,
-              "profondeur_annees": 9.83,
+              "n_obs": 120,
+              "profondeur_annees": 9.92,
               "fenetre_reduite": false
             }
           },
@@ -1084,9 +1084,9 @@
             {
               "serie": "INDPRO",
               "role": "activite_industrielle",
-              "percentile": 98.3,
+              "percentile": 96.7,
               "fenetre": "5 ans",
-              "niveau_risque_percentile": 1.7,
+              "niveau_risque_percentile": 3.3,
               "satisfait": true,
               "classe_independance": "INDPRO"
             }
@@ -1329,11 +1329,11 @@
               "fenetre_reduite": false
             },
             "INDPRO": {
-              "percentile": 98.33333333333333,
+              "percentile": 96.66666666666667,
               "fenetre_utilisee": "5 ans",
               "drapeau": "suffisante",
-              "n_obs": 119,
-              "profondeur_annees": 9.83,
+              "n_obs": 120,
+              "profondeur_annees": 9.92,
               "fenetre_reduite": false
             }
           },
@@ -1446,9 +1446,9 @@
             {
               "serie": "INDPRO",
               "role": "activite_industrielle",
-              "percentile": 98.3,
+              "percentile": 96.7,
               "fenetre": "5 ans",
-              "niveau_risque_percentile": 1.7,
+              "niveau_risque_percentile": 3.3,
               "satisfait": true,
               "classe_independance": "INDPRO"
             }
@@ -1694,11 +1694,11 @@
               "fenetre_reduite": false
             },
             "INDPRO": {
-              "percentile": 98.33333333333333,
+              "percentile": 96.66666666666667,
               "fenetre_utilisee": "5 ans",
               "drapeau": "suffisante",
-              "n_obs": 119,
-              "profondeur_annees": 9.83,
+              "n_obs": 120,
+              "profondeur_annees": 9.92,
               "fenetre_reduite": false
             }
           },
@@ -1812,9 +1812,9 @@
             {
               "serie": "INDPRO",
               "role": "activite_industrielle",
-              "percentile": 98.3,
+              "percentile": 96.7,
               "fenetre": "5 ans",
-              "niveau_risque_percentile": 1.7,
+              "niveau_risque_percentile": 3.3,
               "satisfait": false,
               "classe_independance": "INDPRO"
             }
@@ -1989,11 +1989,11 @@
               "fenetre_reduite": false
             },
             "INDPRO": {
-              "percentile": 98.33333333333333,
+              "percentile": 96.66666666666667,
               "fenetre_utilisee": "5 ans",
               "drapeau": "suffisante",
-              "n_obs": 119,
-              "profondeur_annees": 9.83,
+              "n_obs": 120,
+              "profondeur_annees": 9.92,
               "fenetre_reduite": false
             }
           },
@@ -2071,9 +2071,9 @@
             {
               "serie": "INDPRO",
               "role": "activite_industrielle",
-              "percentile": 98.3,
+              "percentile": 96.7,
               "fenetre": "5 ans",
-              "niveau_risque_percentile": 1.7,
+              "niveau_risque_percentile": 3.3,
               "satisfait": false,
               "classe_independance": "INDPRO"
             }
@@ -2233,11 +2233,11 @@
               "fenetre_reduite": false
             },
             "INDPRO": {
-              "percentile": 98.33333333333333,
+              "percentile": 96.66666666666667,
               "fenetre_utilisee": "5 ans",
               "drapeau": "suffisante",
-              "n_obs": 119,
-              "profondeur_annees": 9.83,
+              "n_obs": 120,
+              "profondeur_annees": 9.92,
               "fenetre_reduite": false
             }
           },
@@ -2314,9 +2314,9 @@
             {
               "serie": "INDPRO",
               "role": "activite_industrielle",
-              "percentile": 98.3,
+              "percentile": 96.7,
               "fenetre": "5 ans",
-              "niveau_risque_percentile": 1.7,
+              "niveau_risque_percentile": 3.3,
               "satisfait": true,
               "classe_independance": "INDPRO"
             }
@@ -2476,11 +2476,11 @@
               "fenetre_reduite": false
             },
             "INDPRO": {
-              "percentile": 98.33333333333333,
+              "percentile": 96.66666666666667,
               "fenetre_utilisee": "5 ans",
               "drapeau": "suffisante",
-              "n_obs": 119,
-              "profondeur_annees": 9.83,
+              "n_obs": 120,
+              "profondeur_annees": 9.92,
               "fenetre_reduite": false
             }
           },
@@ -2557,9 +2557,9 @@
             {
               "serie": "INDPRO",
               "role": "activite_industrielle",
-              "percentile": 98.3,
+              "percentile": 96.7,
               "fenetre": "5 ans",
-              "niveau_risque_percentile": 1.7,
+              "niveau_risque_percentile": 3.3,
               "satisfait": true,
               "classe_independance": "INDPRO"
             }
@@ -2720,11 +2720,11 @@
               "fenetre_reduite": false
             },
             "INDPRO": {
-              "percentile": 98.33333333333333,
+              "percentile": 96.66666666666667,
               "fenetre_utilisee": "5 ans",
               "drapeau": "suffisante",
-              "n_obs": 119,
-              "profondeur_annees": 9.83,
+              "n_obs": 120,
+              "profondeur_annees": 9.92,
               "fenetre_reduite": false
             }
           },
@@ -2802,9 +2802,9 @@
             {
               "serie": "INDPRO",
               "role": "activite_industrielle",
-              "percentile": 98.3,
+              "percentile": 96.7,
               "fenetre": "5 ans",
-              "niveau_risque_percentile": 1.7,
+              "niveau_risque_percentile": 3.3,
               "satisfait": false,
               "classe_independance": "INDPRO"
             }
@@ -12667,8 +12667,8 @@
           "esperance_hors_declenchement_pct_nav": 0.5826039902335005,
           "esperance_inconditionnelle_pct_nav": 0.2837327607125071,
           "ecart_pct_nav": -0.4071892070905808,
-          "erreur_type_ecart": 0.20436799309569317,
-          "t_ecart": -1.9924314024061427,
+          "erreur_type_ecart": 0.20436799309569315,
+          "t_ecart": -1.992431402406143,
           "n_declenchements": 1799,
           "n_blocs_independants_declenchement": 29,
           "n_hors": 652,
@@ -12681,8 +12681,8 @@
             "n_series_testees": 7,
             "classes_medianes": 2.0
           },
-          "ecart_minimal_detectable_pct_nav": 0.40873598619138635,
-          "ecart_minimal_detectable_annualise_pct": 1.7166911420038227,
+          "ecart_minimal_detectable_pct_nav": 0.4087359861913863,
+          "ecart_minimal_detectable_annualise_pct": 1.7166911420038224,
           "note_puissance": "écart minimal détectable au seuil déclaré. Un écart réel INFÉRIEUR à ce nombre est invisible pour ce portier, quelle que soit sa réalité : le refus ne porte alors aucune information sur le marché."
         },
         "14_esperance_stable_dans_le_temps": {
@@ -13071,8 +13071,8 @@
           "esperance_hors_declenchement_pct_nav": 0.18822310768713624,
           "esperance_inconditionnelle_pct_nav": 0.2837327607125071,
           "ecart_pct_nav": 0.312125546086912,
-          "erreur_type_ecart": 0.239098195373014,
-          "t_ecart": 1.3054282806274176,
+          "erreur_type_ecart": 0.23909819537301402,
+          "t_ecart": 1.3054282806274173,
           "n_declenchements": 750,
           "n_blocs_independants_declenchement": 12,
           "n_hors": 1701,
@@ -13085,8 +13085,8 @@
             "n_series_testees": 7,
             "classes_medianes": 1.0
           },
-          "ecart_minimal_detectable_pct_nav": 0.478196390746028,
-          "ecart_minimal_detectable_annualise_pct": 2.0084248411333174,
+          "ecart_minimal_detectable_pct_nav": 0.47819639074602804,
+          "ecart_minimal_detectable_annualise_pct": 2.008424841133318,
           "note_puissance": "écart minimal détectable au seuil déclaré. Un écart réel INFÉRIEUR à ce nombre est invisible pour ce portier, quelle que soit sa réalité : le refus ne porte alors aucune information sur le marché."
         },
         "14_esperance_stable_dans_le_temps": {
@@ -13475,8 +13475,8 @@
           "esperance_hors_declenchement_pct_nav": -0.18822310768713624,
           "esperance_inconditionnelle_pct_nav": -0.2837327607125071,
           "ecart_pct_nav": -0.312125546086912,
-          "erreur_type_ecart": 0.239098195373014,
-          "t_ecart": -1.3054282806274176,
+          "erreur_type_ecart": 0.23909819537301402,
+          "t_ecart": -1.3054282806274173,
           "n_declenchements": 750,
           "n_blocs_independants_declenchement": 12,
           "n_hors": 1701,
@@ -13489,8 +13489,8 @@
             "n_series_testees": 7,
             "classes_medianes": 1.0
           },
-          "ecart_minimal_detectable_pct_nav": 0.478196390746028,
-          "ecart_minimal_detectable_annualise_pct": 2.0084248411333174,
+          "ecart_minimal_detectable_pct_nav": 0.47819639074602804,
+          "ecart_minimal_detectable_annualise_pct": 2.008424841133318,
           "note_puissance": "écart minimal détectable au seuil déclaré. Un écart réel INFÉRIEUR à ce nombre est invisible pour ce portier, quelle que soit sa réalité : le refus ne porte alors aucune information sur le marché."
         },
         "14_esperance_stable_dans_le_temps": {
@@ -13881,8 +13881,8 @@
           "esperance_hors_declenchement_pct_nav": -0.5826039902335005,
           "esperance_inconditionnelle_pct_nav": -0.2837327607125071,
           "ecart_pct_nav": 0.4071892070905808,
-          "erreur_type_ecart": 0.20436799309569317,
-          "t_ecart": 1.9924314024061427,
+          "erreur_type_ecart": 0.20436799309569315,
+          "t_ecart": 1.992431402406143,
           "n_declenchements": 1799,
           "n_blocs_independants_declenchement": 29,
           "n_hors": 652,
@@ -13895,8 +13895,8 @@
             "n_series_testees": 7,
             "classes_medianes": 2.0
           },
-          "ecart_minimal_detectable_pct_nav": 0.40873598619138635,
-          "ecart_minimal_detectable_annualise_pct": 1.7166911420038227,
+          "ecart_minimal_detectable_pct_nav": 0.4087359861913863,
+          "ecart_minimal_detectable_annualise_pct": 1.7166911420038224,
           "note_puissance": "écart minimal détectable au seuil déclaré. Un écart réel INFÉRIEUR à ce nombre est invisible pour ce portier, quelle que soit sa réalité : le refus ne porte alors aucune information sur le marché."
         },
         "14_esperance_stable_dans_le_temps": {

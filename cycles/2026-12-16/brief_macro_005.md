@@ -1,6 +1,6 @@
 # BRIEF MACRO n° 005 — arrêté au 2026-12-14
 
-*Produit par `apollon_macro.py` le 2026-12-16T08:59:50+00:00. Aucune valeur de ce document n'est saisie à la main : chacune porte sa série, sa date et sa profondeur. Bloc à copier tel quel.*
+*Produit par `apollon_macro.py` le 2026-12-16T15:58:41+00:00. Aucune valeur de ce document n'est saisie à la main : chacune porte sa série, sa date et sa profondeur. Bloc à copier tel quel.*
 
 **Grille de scénarios (R-029, §11), déclarée avant toute lecture de données et empreintée :** `[-2.0, -1.0, -0.5, 0.0, 0.5, 1.0, 2.0]` · empreinte SHA-256 `6aaeb3863c875923…` · symétrique : True · horizon 60 séances (3 mois pour les séries mensuelles).
 
@@ -42,7 +42,7 @@ Toutes les valeurs sont des FAITS lus dans le dépôt. Le retard est compté en 
 | DGS2 | taux_nominal_2a | 4.72 | 2026-12-14 | 0 | 2496 | 9.98 ans | 84.1 | 83.5 | 91.7 |
 | DGS30 | taux_nominal_30a | 5.24 | 2026-12-14 | 0 | 2496 | 9.98 ans | 70.2 | 94.0 | 97.0 |
 | DTWEXBGS | dollar_large | 125.2 | 2026-12-11 | 1 | 2490 | 9.98 ans | 99.6 | 89.0 | 94.3 |
-| INDPRO | activite_industrielle | 102.2 | 2026-10-01 | 74 | 119 | 9.83 ans | 91.7 | 98.3 | 94.1 |
+| INDPRO | activite_industrielle | 102.3 | 2026-11-01 | 43 | 120 | 9.92 ans | 83.3 | 96.7 | 93.3 |
 | NASDAQ100 | prix_actions_tech | 2.595e+04 | 2026-12-14 | 0 | 2511 | 9.98 ans | 33.3 | 86.4 | 93.2 |
 | OVXCLS | volatilite_implicite_petrole | 40.11 | 2026-12-14 | 0 | 2512 | 9.98 ans | 9.9 | 51.3 | 64.2 |
 | PAYEMS | emploi | 1.592e+05 | 2026-11-01 | 43 | 120 | 9.92 ans | 91.7 | 98.3 | 99.2 |
@@ -74,8 +74,8 @@ Toutes les valeurs sont des FAITS lus dans le dépôt. Le retard est compté en 
 - identité comptable : T10Y2Y = DGS10 - DGS2 — T10Y2Y, DGS10, DGS2 (résidu max 0.0000)
 - corrélation des variations à 60 séances : BAMLC0A0CM / BAMLH0A0HYM2 = +0.938 sur 723 points (seuil 0.9)
 - corrélation des variations à 60 séances : DGS10 / DGS30 = +0.966 sur 2436 points (seuil 0.9)
-- corrélation des variations à 60 séances : INDPRO / PAYEMS = +0.916 sur 116 points (seuil 0.9)
-- corrélation des variations à 60 séances : INDPRO / UNRATE = -0.920 sur 115 points (seuil 0.9)
+- corrélation des variations à 60 séances : INDPRO / PAYEMS = +0.916 sur 117 points (seuil 0.9)
+- corrélation des variations à 60 séances : INDPRO / UNRATE = -0.920 sur 116 points (seuil 0.9)
 - corrélation des variations à 60 séances : NASDAQ100 / SP500 = +0.905 sur 2450 points (seuil 0.9)
 - corrélation des variations à 60 séances : PAYEMS / UNRATE = -0.983 sur 116 points (seuil 0.9)
 - corrélation des variations à 60 séances : VIXCLS / VXDCLS = +0.929 sur 2450 points (seuil 0.9)
