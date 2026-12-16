@@ -18,21 +18,21 @@
       {
         "alpha_injecte_pct": 0.0,
         "taux_detection": 0.055,
-        "alpha_moyen_recupere_pct": -0.21712774602924143,
-        "t_moyen": -0.09238342432741022,
-        "se_alpha_pct": 2.409280818119891
+        "alpha_moyen_recupere_pct": -0.21712774602924093,
+        "t_moyen": -0.09238342432741,
+        "se_alpha_pct": 2.4092808181198913
       },
       {
         "alpha_injecte_pct": 3.0,
         "taux_detection": 0.21,
-        "alpha_moyen_recupere_pct": 2.782872253970758,
+        "alpha_moyen_recupere_pct": 2.7828722539707593,
         "t_moyen": 1.1840633960681237,
         "se_alpha_pct": 2.4092808181198904
       },
       {
         "alpha_injecte_pct": 6.0,
         "taux_detection": 0.65,
-        "alpha_moyen_recupere_pct": 5.782872253970758,
+        "alpha_moyen_recupere_pct": 5.78287225397076,
         "t_moyen": 2.460510216463658,
         "se_alpha_pct": 2.4092808181198913
       },
@@ -41,7 +41,7 @@
         "taux_detection": 0.96,
         "alpha_moyen_recupere_pct": 8.782872253970758,
         "t_moyen": 3.736957036859191,
-        "se_alpha_pct": 2.4092808181198913
+        "se_alpha_pct": 2.409280818119891
       },
       {
         "alpha_injecte_pct": 12.0,
@@ -91,7 +91,7 @@
         "alpha_t": -2.220378603835462,
         "beta": 0.3736155641678634,
         "gamma_timing": 2.4378856399962996,
-        "gamma_t": 12.432625540232145
+        "gamma_t": 12.432625540232149
       },
       "alpha_min_detectable": 5.586651467180727,
       "retenue": false
@@ -127,10 +127,10 @@
       "treynor_mazuy": {
         "disponible": true,
         "alpha_annualise_pct": -6.2386286740894485,
-        "alpha_t": -2.1864791486005455,
+        "alpha_t": -2.186479148600546,
         "beta": 0.3797154253345715,
         "gamma_timing": 2.3900634045148976,
-        "gamma_t": 12.12827106729388
+        "gamma_t": 12.128271067293882
       },
       "alpha_min_detectable": 5.574856290726117,
       "retenue": false
@@ -166,10 +166,10 @@
       "treynor_mazuy": {
         "disponible": true,
         "alpha_annualise_pct": 0.9758812627659957,
-        "alpha_t": 0.3334740124850003,
+        "alpha_t": 0.33347401248500036,
         "beta": 0.3778655961211763,
         "gamma_timing": 0.1545438384822512,
-        "gamma_t": 0.7646276173525182
+        "gamma_t": 0.7646276173525184
       },
       "alpha_min_detectable": 5.620624988076806,
       "retenue": false
