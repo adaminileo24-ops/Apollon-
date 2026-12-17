@@ -1,5 +1,5 @@
 {
-  "date_arrete": "2026-12-16",
+  "date_arrete": "2026-12-17",
   "date_donnees_sp500": "2026-12-16",
   "n_series": 26,
   "n_cotations_sp500": 2512,
@@ -1739,46 +1739,90 @@
     }
   ],
   "regime": {
-    "volatilite": "HAUTE",
-    "vix": 25.4,
+    "volatilite": "MOYENNE",
+    "vix": 23.77,
     "courbe": "PLATE",
-    "pente_2s10s": 0.19,
+    "pente_2s10s": 0.18,
     "tendance": "BAISSIERE",
     "ecart_ma200_pct": -5.4416640535972505,
     "credit": "ELARGISSEMENT",
-    "hy_oas": 3.91,
-    "hy_vs_ma60_pb": 54.500000000000036,
-    "regime": "HAUTE / PLATE / BAISSIERE / ELARGISSEMENT"
+    "hy_oas": 3.89,
+    "hy_vs_ma60_pb": 50.566666666666734,
+    "regime": "MOYENNE / PLATE / BAISSIERE / ELARGISSEMENT"
   },
   "percentiles": {
     "VIXCLS": {
       "disponible": true,
-      "valeur": 25.4,
-      "date": "2026-12-15",
-      "n_obs_total": 2545,
-      "pct_252": 91.26984126984127,
+      "valeur": 23.77,
+      "date": "2026-12-16",
+      "n_obs_total": 2546,
+      "pct_252": 86.5079365079365,
       "n_obs_252": 252,
       "profondeur_252": {
-        "n_obs": 2545,
+        "n_obs": 2546,
         "cible": 252,
-        "ecart_pct": 909.92,
+        "ecart_pct": 910.32,
         "etat": "suffisante"
       },
-      "pct_2520": 85.59523809523809,
+      "pct_2520": 81.78571428571428,
       "n_obs_2520": 2520,
       "profondeur_2520": {
-        "n_obs": 2545,
+        "n_obs": 2546,
         "cible": 2520,
-        "ecart_pct": 0.99,
+        "ecart_pct": 1.03,
         "etat": "suffisante"
       }
     },
     "T10Y2Y": {
       "disponible": true,
-      "valeur": 0.19,
+      "valeur": 0.18,
+      "date": "2026-12-17",
+      "n_obs_total": 2499,
+      "pct_252": 1.984126984126984,
+      "n_obs_252": 252,
+      "profondeur_252": {
+        "n_obs": 2499,
+        "cible": 252,
+        "ecart_pct": 891.67,
+        "etat": "suffisante"
+      },
+      "pct_2520": 31.652661064425768,
+      "n_obs_2520": 2499,
+      "profondeur_2520": {
+        "n_obs": 2499,
+        "cible": 2520,
+        "ecart_pct": -0.83,
+        "etat": "marginale"
+      }
+    },
+    "BAMLH0A0HYM2": {
+      "disponible": true,
+      "valeur": 3.89,
+      "date": "2026-12-16",
+      "n_obs_total": 786,
+      "pct_252": 99.20634920634922,
+      "n_obs_252": 252,
+      "profondeur_252": {
+        "n_obs": 786,
+        "cible": 252,
+        "ecart_pct": 211.9,
+        "etat": "suffisante"
+      },
+      "pct_2520": 97.83715012722645,
+      "n_obs_2520": 786,
+      "profondeur_2520": {
+        "n_obs": 786,
+        "cible": 2520,
+        "ecart_pct": -68.81,
+        "etat": "insuffisante"
+      }
+    },
+    "DGS10": {
+      "disponible": true,
+      "valeur": 4.9,
       "date": "2026-12-16",
       "n_obs_total": 2498,
-      "pct_252": 2.380952380952381,
+      "pct_252": 76.19047619047619,
       "n_obs_252": 252,
       "profondeur_252": {
         "n_obs": 2498,
@@ -1786,7 +1830,7 @@
         "ecart_pct": 891.27,
         "etat": "suffisante"
       },
-      "pct_2520": 33.026421136909526,
+      "pct_2520": 97.43795036028823,
       "n_obs_2520": 2498,
       "profondeur_2520": {
         "n_obs": 2498,
@@ -1795,69 +1839,25 @@
         "etat": "marginale"
       }
     },
-    "BAMLH0A0HYM2": {
-      "disponible": true,
-      "valeur": 3.91,
-      "date": "2026-12-15",
-      "n_obs_total": 785,
-      "pct_252": 99.60317460317461,
-      "n_obs_252": 252,
-      "profondeur_252": {
-        "n_obs": 785,
-        "cible": 252,
-        "ecart_pct": 211.51,
-        "etat": "suffisante"
-      },
-      "pct_2520": 97.96178343949045,
-      "n_obs_2520": 785,
-      "profondeur_2520": {
-        "n_obs": 785,
-        "cible": 2520,
-        "ecart_pct": -68.85,
-        "etat": "insuffisante"
-      }
-    },
-    "DGS10": {
-      "disponible": true,
-      "valeur": 4.84,
-      "date": "2026-12-15",
-      "n_obs_total": 2497,
-      "pct_252": 73.80952380952381,
-      "n_obs_252": 252,
-      "profondeur_252": {
-        "n_obs": 2497,
-        "cible": 252,
-        "ecart_pct": 890.87,
-        "etat": "suffisante"
-      },
-      "pct_2520": 96.99639567480978,
-      "n_obs_2520": 2497,
-      "profondeur_2520": {
-        "n_obs": 2497,
-        "cible": 2520,
-        "ecart_pct": -0.91,
-        "etat": "marginale"
-      }
-    },
     "DFII10": {
       "disponible": true,
-      "valeur": 2.77,
-      "date": "2026-12-15",
-      "n_obs_total": 2497,
-      "pct_252": 84.12698412698413,
+      "valeur": 2.81,
+      "date": "2026-12-16",
+      "n_obs_total": 2498,
+      "pct_252": 88.88888888888889,
       "n_obs_252": 252,
       "profondeur_252": {
-        "n_obs": 2497,
+        "n_obs": 2498,
         "cible": 252,
-        "ecart_pct": 890.87,
+        "ecart_pct": 891.27,
         "etat": "suffisante"
       },
-      "pct_2520": 98.39807769323188,
-      "n_obs_2520": 2497,
+      "pct_2520": 98.8791032826261,
+      "n_obs_2520": 2498,
       "profondeur_2520": {
-        "n_obs": 2497,
+        "n_obs": 2498,
         "cible": 2520,
-        "ecart_pct": -0.91,
+        "ecart_pct": -0.87,
         "etat": "marginale"
       }
     }
@@ -1872,52 +1872,52 @@
       "DEXUSEU",
       "VIXCLS"
     ],
-    "correlation_moyenne_signee": -0.014177821629437074,
+    "correlation_moyenne_signee": -0.01417782162943709,
     "correlation_signee_max": {
       "paire": "SP500 / NASDAQ100",
-      "valeur": 0.9345304891789452
+      "valeur": 0.9345304891789451
     },
     "correlation_signee_min": {
       "paire": "SP500 / VIXCLS",
       "valeur": -0.7332413217549552
     },
-    "correlation_absolue_moyenne_POUR_MEMOIRE": 0.24819057502531788,
+    "correlation_absolue_moyenne_POUR_MEMOIRE": 0.24819057502531786,
     "n_effectif_paris_correlation": 3.529613716164574,
-    "n_effectif_paris_covariance": 1.3765213368643192,
-    "n_effectif_paris_opposable": 1.3765213368643192,
+    "n_effectif_paris_covariance": 1.3765213368643183,
+    "n_effectif_paris_opposable": 1.3765213368643183,
     "base_n_eff_opposable": "covariance",
     "motif_base_opposable": "la volatilité de panier est calculée à poids ÉGAUX sur les rendements bruts ; la matrice correspondant à cette pondération est la covariance. N_eff sur la corrélation décrirait un portefeuille pondéré en risque, qui n'est pas celui-ci.",
-    "n_effectif_paris": 1.3765213368643192,
+    "n_effectif_paris": 1.3765213368643183,
     "contributions_variance_pct": {
-      "SP500": -6.474700804538906,
-      "NASDAQ100": -8.17816958583829,
-      "OBLIG10A": 0.6386604354901152,
-      "DCOILBRENTEU": 18.650832030189207,
-      "DEXUSEU": 0.2623256535251996,
+      "SP500": -6.474700804538908,
+      "NASDAQ100": -8.178169585838296,
+      "OBLIG10A": 0.6386604354901153,
+      "DCOILBRENTEU": 18.65083203018921,
+      "DEXUSEU": 0.26232565352519976,
       "VIXCLS": 95.10105227117268
     },
     "actif_dominant_variance": {
       "actif": "VIXCLS",
       "part_variance_pct": 95.10105227117268
     },
-    "lambda_max_sur_n": 0.4427207427766335,
+    "lambda_max_sur_n": 0.44272074277663337,
     "ratio_diversification": 2.0915811584371746,
     "volatilite_panier_equipondere": 0.011916088520034021,
     "note": "seule la corrélation SIGNÉE entre dans une limite ; |ρ| est publiée pour mémoire et n'est opposable à rien",
     "matrice": {
       "SP500": {
         "SP500": 1.0,
-        "NASDAQ100": 0.9345304891789452,
+        "NASDAQ100": 0.9345304891789451,
         "OBLIG10A": -0.11493220265309957,
         "DCOILBRENTEU": 0.17459625912967938,
         "DEXUSEU": 0.11606617350040607,
         "VIXCLS": -0.7332413217549552
       },
       "NASDAQ100": {
-        "SP500": 0.9345304891789452,
+        "SP500": 0.9345304891789451,
         "NASDAQ100": 1.0,
         "OBLIG10A": -0.06887026448233201,
-        "DCOILBRENTEU": 0.12057990451558452,
+        "DCOILBRENTEU": 0.12057990451558427,
         "DEXUSEU": 0.09647117957536817,
         "VIXCLS": -0.7146087602566693
       },
@@ -1926,22 +1926,22 @@
         "NASDAQ100": -0.06887026448233201,
         "OBLIG10A": 1.0,
         "DCOILBRENTEU": -0.17333937203242514,
-        "DEXUSEU": 0.1926535288602519,
+        "DEXUSEU": 0.19265352886025192,
         "VIXCLS": 0.12019811570887101
       },
       "DCOILBRENTEU": {
         "SP500": 0.17459625912967938,
-        "NASDAQ100": 0.12057990451558452,
+        "NASDAQ100": 0.12057990451558427,
         "OBLIG10A": -0.17333937203242514,
         "DCOILBRENTEU": 1.0,
-        "DEXUSEU": -0.024871469995551187,
+        "DEXUSEU": -0.024871469995551166,
         "VIXCLS": -0.08571678358262459
       },
       "DEXUSEU": {
         "SP500": 0.11606617350040607,
         "NASDAQ100": 0.09647117957536817,
-        "OBLIG10A": 0.1926535288602519,
-        "DCOILBRENTEU": -0.024871469995551187,
+        "OBLIG10A": 0.19265352886025192,
+        "DCOILBRENTEU": -0.024871469995551166,
         "DEXUSEU": 1.0,
         "VIXCLS": -0.052182800153005235
       },
@@ -1959,37 +1959,37 @@
     "disponible": true,
     "conditionnement": "EXOGÈNE — VIXCLS > percentile 80 (22.96)",
     "n_seances_conditionnelles": 487,
-    "correlation_moyenne_signee_complet": -0.014177821629437074,
+    "correlation_moyenne_signee_complet": -0.01417782162943709,
     "correlation_moyenne_signee_stress": -0.011720680305513646,
-    "delta_observe": 0.0024571413239234275,
+    "delta_observe": 0.002457141323923443,
     "null_correlation_constante": {
       "n_simulations": 2000,
-      "delta_moyen": -6.29694073286249e-05,
+      "delta_moyen": -6.296940732862322e-05,
       "ic90": [
-        -0.014811212491244681,
-        0.014842818398052819
+        -0.014811212491244678,
+        0.014842818398052808
       ]
     },
-    "ecart_au_null": 0.0025201107312520523,
+    "ecart_au_null": 0.002520110731252066,
     "significatif_a_90pct": false,
     "methode_biaisee_pour_memoire": {
       "conditionnement": "queue gauche 1 % du S&P 500, corrélations INCLUANT le S&P 500",
       "correlation_moyenne_signee": 0.10469005481876881,
-      "artefact_estime": 0.11886787644820589,
+      "artefact_estime": 0.1188678764482059,
       "note": "biais de sélection Boyer-Gibson-Loretan — NON OPPOSABLE"
     },
     "reproduction_chiffre_doctrine": {
       "disponible": true,
       "construction": "moyenne des |ρ| sur le décile des pires séances du S&P 500, corrélations incluant le S&P 500. Appliquée ici au panier CORRIGÉ (10 ans converti en rendement obligataire) ; la même construction est appliquée au panier D'ORIGINE dans la clé `chiffre_doctrine_produit`, dont la valeur est CALCULÉE et non affirmée.",
       "valeur_reproduite": 0.2289016721293171,
-      "valeur_complet": 0.24819057502531788,
-      "delta_observe": -0.01928890289600077,
+      "valeur_complet": 0.24819057502531786,
+      "delta_observe": -0.019288902896000742,
       "null_delta_moyen": -0.08033370511995827,
       "null_ic90": [
-        -0.1032057089301149,
-        -0.054930102208724844
+        -0.10320570893011492,
+        -0.05493010220872493
       ],
-      "ecart_au_null": 0.0610448022239575,
+      "ecart_au_null": 0.06104480222395753,
       "chiffre_doctrine_produit": {
         "disponible": true,
         "construction": "moyenne des |ρ| du panier D'ORIGINE (DGS10 en log(taux), non corrigé) sur le décile inférieur du S&P 500, corrélations incluant le S&P 500",
@@ -2107,38 +2107,38 @@
     "n_non_traitees": 4,
     "non_traitees": [
       {
-        "id": "AL-895950b0",
+        "id": "AL-ba4e01c1",
         "type": "DRAWDOWN",
         "niveau": "REDUCTION",
-        "premiere_date_donnees": "2026-12-16",
-        "derniere_date_donnees": "2026-12-16",
+        "premiere_date_donnees": "2026-12-17",
+        "derniere_date_donnees": "2026-12-17",
         "derniere_mesure": "-10.81 %",
         "occurrences": 1
       },
       {
-        "id": "AL-4f9091b4",
+        "id": "AL-e92f8f3b",
         "type": "VAR",
         "niveau": "ALERTE",
-        "premiere_date_donnees": "2026-12-16",
-        "derniere_date_donnees": "2026-12-16",
+        "premiere_date_donnees": "2026-12-17",
+        "derniere_date_donnees": "2026-12-17",
         "derniere_mesure": "-3.10 %",
         "occurrences": 1
       },
       {
-        "id": "AL-21d4a43d",
+        "id": "AL-837ae7c6",
         "type": "CORRELATION_MAX",
         "niveau": "ALERTE",
-        "premiere_date_donnees": "2026-12-16",
-        "derniere_date_donnees": "2026-12-16",
+        "premiere_date_donnees": "2026-12-17",
+        "derniere_date_donnees": "2026-12-17",
         "derniere_mesure": "0.935 (SP500 / NASDAQ100)",
         "occurrences": 1
       },
       {
-        "id": "AL-47837783",
+        "id": "AL-74d7946c",
         "type": "CONCENTRATION",
         "niveau": "ALERTE",
-        "premiere_date_donnees": "2026-12-16",
-        "derniere_date_donnees": "2026-12-16",
+        "premiere_date_donnees": "2026-12-17",
+        "derniere_date_donnees": "2026-12-17",
         "derniere_mesure": "N_eff covariance 1.377 (N_eff corrélation 3.530, non opposable)",
         "occurrences": 1
       }
