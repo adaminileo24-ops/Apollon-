@@ -18,15 +18,15 @@
       {
         "alpha_injecte_pct": 0.0,
         "taux_detection": 0.035,
-        "alpha_moyen_recupere_pct": -0.21220175659199328,
-        "t_moyen": -0.08929580149872578,
+        "alpha_moyen_recupere_pct": -0.21220175659199408,
+        "t_moyen": -0.08929580149872614,
         "se_alpha_pct": 2.2005107035805684
       },
       {
         "alpha_injecte_pct": 3.0,
         "taux_detection": 0.19,
-        "alpha_moyen_recupere_pct": 2.7877982434080075,
-        "t_moyen": 1.1828041872698198,
+        "alpha_moyen_recupere_pct": 2.7877982434080066,
+        "t_moyen": 1.1828041872698194,
         "se_alpha_pct": 2.2005107035805684
       },
       {
@@ -39,7 +39,7 @@
       {
         "alpha_injecte_pct": 9.0,
         "taux_detection": 0.97,
-        "alpha_moyen_recupere_pct": 8.787798243408009,
+        "alpha_moyen_recupere_pct": 8.787798243408007,
         "t_moyen": 3.7270041648069103,
         "se_alpha_pct": 2.200510703580569
       },
@@ -91,7 +91,7 @@
         "alpha_t": -2.181281800890228,
         "beta": 0.3797626829635125,
         "gamma_timing": 2.3901164121776017,
-        "gamma_t": 12.1159392509423
+        "gamma_t": 12.115939250942303
       },
       "alpha_min_detectable": 5.585967511609318,
       "retenue": false
@@ -169,7 +169,7 @@
         "alpha_t": 0.35233127226252303,
         "beta": 0.3778429125317163,
         "gamma_timing": 0.15363273956215734,
-        "gamma_t": 0.7593966645079583
+        "gamma_t": 0.7593966645079584
       },
       "alpha_min_detectable": 5.6315049120603,
       "retenue": false
