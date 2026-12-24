@@ -1,6 +1,6 @@
 {
-  "date_arrete": "2026-12-23",
-  "horodatage": "2026-12-24T12:27:34+00:00",
+  "date_arrete": "2026-12-24",
+  "horodatage": "2026-12-24T23:48:07+00:00",
   "statut": "AUCUNE IDEE SOUMISE",
   "entete": "VETO — 0 idée(s) soumise(s), 0 bloquée(s) — AUCUNE IDEE SOUMISE (source lue, liste vide)",
   "source": "trading_resultats.json",
@@ -59,11 +59,11 @@
     "Brent / WTI": 0.011595469322974459,
     "S&P 500 / Nasdaq 100": 0.011594190570327312,
     "10 ans / 2 ans": 0.011595469322974459,
-    "Haut rendement / Investment grade": 0.010009294739164523,
+    "Haut rendement / Investment grade": 0.010006509145769431,
     "30 ans / 10 ans": 0.011595469322974459
   },
   "mesures_utilisees": {
-    "date_arrete": "2026-12-23",
+    "date_arrete": "2026-12-24",
     "var_retenue_pct": -3.1,
     "var_limite_fondee": true,
     "pire_episode_pct": -30.943899333383275
@@ -73,13 +73,13 @@
   "n_non_soumises": 2,
   "non_soumises": [
     {
-      "id": "brent_wti_20261223",
+      "id": "brent_wti_20261224",
       "nom": "Brent / WTI",
       "verdict": "REFUSEE",
       "statut_risque": "NON_SOUMISE_REFUSEE_EN_AMONT"
     },
     {
-      "id": "hy_ig_20261223",
+      "id": "hy_ig_20261224",
       "nom": "Haut rendement / Investment grade",
       "verdict": "REFUSEE",
       "statut_risque": "NON_SOUMISE_REFUSEE_EN_AMONT"
