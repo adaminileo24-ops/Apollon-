@@ -18,35 +18,35 @@
       {
         "alpha_injecte_pct": 0.0,
         "taux_detection": 0.035,
-        "alpha_moyen_recupere_pct": -0.21211072040714563,
-        "t_moyen": -0.08929580149872628,
+        "alpha_moyen_recupere_pct": -0.2121107204071445,
+        "t_moyen": -0.08929580149872575,
         "se_alpha_pct": 2.1995666675726193
       },
       {
         "alpha_injecte_pct": 3.0,
         "taux_detection": 0.19,
-        "alpha_moyen_recupere_pct": 2.787889279592854,
-        "t_moyen": 1.1833501621715181,
+        "alpha_moyen_recupere_pct": 2.7878892795928563,
+        "t_moyen": 1.1833501621715188,
         "se_alpha_pct": 2.199566667572619
       },
       {
         "alpha_injecte_pct": 6.0,
         "taux_detection": 0.695,
-        "alpha_moyen_recupere_pct": 5.787889279592855,
+        "alpha_moyen_recupere_pct": 5.787889279592856,
         "t_moyen": 2.455996125841763,
         "se_alpha_pct": 2.199566667572618
       },
       {
         "alpha_injecte_pct": 9.0,
         "taux_detection": 0.97,
-        "alpha_moyen_recupere_pct": 8.787889279592855,
-        "t_moyen": 3.7286420895120074,
+        "alpha_moyen_recupere_pct": 8.787889279592857,
+        "t_moyen": 3.728642089512008,
         "se_alpha_pct": 2.19956666757262
       },
       {
         "alpha_injecte_pct": 12.0,
         "taux_detection": 1.0,
-        "alpha_moyen_recupere_pct": 11.787889279592855,
+        "alpha_moyen_recupere_pct": 11.787889279592857,
         "t_moyen": 5.001288053182253,
         "se_alpha_pct": 2.199566667572619
       }
@@ -74,26 +74,26 @@
       "facteurs": {
         "disponible": true,
         "n_obs": 2438,
-        "alpha_annualise_pct": 1.7742416087316661,
-        "alpha_t": 0.6352495266197875,
+        "alpha_annualise_pct": 1.7742416087316617,
+        "alpha_t": 0.6352495266197861,
         "betas": {
-          "Mkt-RF": 0.4000609146885918,
-          "SMB": 0.02827350542179604,
-          "HML": -0.009509433422307513,
-          "RMW": 0.044344454190146015,
-          "CMA": 0.22059023743181044
+          "Mkt-RF": 0.4000609146885921,
+          "SMB": 0.028273505421795967,
+          "HML": -0.009509433422307454,
+          "RMW": 0.04434445419014596,
+          "CMA": 0.2205902374318103
         },
-        "r2": 0.4081166446909342
+        "r2": 0.40811664469093434
       },
       "treynor_mazuy": {
         "disponible": true,
-        "alpha_annualise_pct": -6.236629397926436,
-        "alpha_t": -2.1812818008902277,
-        "beta": 0.37976268296351234,
+        "alpha_annualise_pct": -6.2366293979264364,
+        "alpha_t": -2.181281800890228,
+        "beta": 0.3797626829635125,
         "gamma_timing": 2.3901164121776017,
-        "gamma_t": 12.115939250942304
+        "gamma_t": 12.1159392509423
       },
-      "alpha_min_detectable": 5.585967511609319,
+      "alpha_min_detectable": 5.585967511609318,
       "retenue": false
     },
     {
@@ -113,26 +113,26 @@
       "facteurs": {
         "disponible": true,
         "n_obs": 2438,
-        "alpha_annualise_pct": 1.5685450207859366,
-        "alpha_t": 0.562569701223519,
+        "alpha_annualise_pct": 1.5685450207859286,
+        "alpha_t": 0.5625697012235162,
         "betas": {
-          "Mkt-RF": 0.37730693420877,
-          "SMB": 0.03233400200635456,
-          "HML": 0.0003313390659147042,
-          "RMW": 0.028521423709117533,
-          "CMA": 0.17719201668126036
+          "Mkt-RF": 0.37730693420877043,
+          "SMB": 0.03233400200635442,
+          "HML": 0.000331339065914737,
+          "RMW": 0.02852142370911745,
+          "CMA": 0.17719201668126017
         },
-        "r2": 0.3844844304741969
+        "r2": 0.3844844304741971
       },
       "treynor_mazuy": {
         "disponible": true,
-        "alpha_annualise_pct": -5.809370621855313,
-        "alpha_t": -2.0384083764825434,
-        "beta": 0.3631626282524676,
+        "alpha_annualise_pct": -5.809370621855315,
+        "alpha_t": -2.0384083764825442,
+        "beta": 0.36316262825246753,
         "gamma_timing": 2.1671378396198455,
         "gamma_t": 11.021097414634683
       },
-      "alpha_min_detectable": 5.576357977952053,
+      "alpha_min_detectable": 5.5763579779520525,
       "retenue": false
     },
     {
@@ -152,24 +152,24 @@
       "facteurs": {
         "disponible": true,
         "n_obs": 2438,
-        "alpha_annualise_pct": 1.9646222019150266,
-        "alpha_t": 0.6977254686247853,
+        "alpha_annualise_pct": 1.9646222019150215,
+        "alpha_t": 0.6977254686247835,
         "betas": {
-          "Mkt-RF": 0.3565437784662447,
-          "SMB": 0.022110713065211625,
-          "HML": -0.04692150443055053,
-          "RMW": -0.03358925698999207,
-          "CMA": -0.07944705365457604
+          "Mkt-RF": 0.35654377846624496,
+          "SMB": 0.022110713065211562,
+          "HML": -0.046921504430550556,
+          "RMW": -0.03358925698999199,
+          "CMA": -0.07944705365457598
         },
         "r2": 0.4035383168111605
       },
       "treynor_mazuy": {
         "disponible": true,
-        "alpha_annualise_pct": 1.033100273188079,
-        "alpha_t": 0.3523312722625234,
-        "beta": 0.3778429125317162,
+        "alpha_annualise_pct": 1.0331002731880778,
+        "alpha_t": 0.35233127226252303,
+        "beta": 0.3778429125317163,
         "gamma_timing": 0.15363273956215734,
-        "gamma_t": 0.7593966645079584
+        "gamma_t": 0.7593966645079583
       },
       "alpha_min_detectable": 5.6315049120603,
       "retenue": false
