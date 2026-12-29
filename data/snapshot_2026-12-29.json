@@ -1,6 +1,6 @@
 {
   "date": "2026-12-29",
-  "generated_at": "2026-12-29T02:36:41",
+  "generated_at": "2026-12-29T13:31:27",
   "regime": {
     "volatilite": "BASSE",
     "courbe": "PLATE",
@@ -340,12 +340,12 @@
       "label": "Nasdaq 100",
       "unit": "idx",
       "section": "RISQUE",
-      "value": 28003.51,
-      "date": "2026-12-24",
-      "chg_1d": 138.47,
-      "chg_20d": 1956.61,
+      "value": 27924.63,
+      "date": "2026-12-28",
+      "chg_1d": -78.88,
+      "chg_20d": 1198.24,
       "debut_historique": "2017-01-03",
-      "n_observations": 2510,
+      "n_observations": 2511,
       "profondeur_tronquee": true
     }
   },
