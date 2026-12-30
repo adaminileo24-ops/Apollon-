@@ -1,14 +1,14 @@
 {
   "date": "2026-12-30",
-  "generated_at": "2026-12-30T00:58:13",
+  "generated_at": "2026-12-30T12:50:13",
   "regime": {
     "volatilite": "MOYENNE",
     "courbe": "PLATE",
-    "tendance": "HAUSSIERE",
-    "_spx_vs_ma200_pct": 0.32,
+    "tendance": "BAISSIERE",
+    "_spx_vs_ma200_pct": -0.07,
     "credit": "ELARGISSEMENT",
     "_hy_vs_ma60_pb": 7.2,
-    "regime": "MOYENNE / PLATE / HAUSSIERE / ELARGISSEMENT",
+    "regime": "MOYENNE / PLATE / BAISSIERE / ELARGISSEMENT",
     "politique_couverture": "OPPORTUNISTE"
   },
   "alertes_qualite": [
@@ -328,24 +328,24 @@
       "label": "S&P 500",
       "unit": "idx",
       "section": "RISQUE",
-      "value": 7418.97,
-      "date": "2026-12-28",
-      "chg_1d": -11.96,
-      "chg_20d": 121.48,
+      "value": 7393.4,
+      "date": "2026-12-29",
+      "chg_1d": -25.57,
+      "chg_20d": 48.67,
       "debut_historique": "2017-01-03",
-      "n_observations": 2510,
+      "n_observations": 2511,
       "profondeur_tronquee": true
     },
     "NASDAQ100": {
       "label": "Nasdaq 100",
       "unit": "idx",
       "section": "RISQUE",
-      "value": 27924.63,
-      "date": "2026-12-28",
-      "chg_1d": -78.88,
-      "chg_20d": 1198.24,
+      "value": 27755.77,
+      "date": "2026-12-29",
+      "chg_1d": -168.86,
+      "chg_20d": 690.34,
       "debut_historique": "2017-01-03",
-      "n_observations": 2511,
+      "n_observations": 2512,
       "profondeur_tronquee": true
     }
   },
