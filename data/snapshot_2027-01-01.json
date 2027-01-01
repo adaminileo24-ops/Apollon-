@@ -1,6 +1,6 @@
 {
   "date": "2027-01-01",
-  "generated_at": "2027-01-01T00:56:04",
+  "generated_at": "2027-01-01T13:39:25",
   "regime": {
     "volatilite": "MOYENNE",
     "courbe": "PLATE",
@@ -322,12 +322,12 @@
       "label": "Nasdaq 100",
       "unit": "idx",
       "section": "RISQUE",
-      "value": 27555.18,
-      "date": "2026-12-30",
-      "chg_1d": -200.59,
-      "chg_20d": 31.41,
+      "value": 27264.36,
+      "date": "2026-12-31",
+      "chg_1d": -290.82,
+      "chg_20d": -103.2,
       "debut_historique": "2017-01-03",
-      "n_observations": 2513,
+      "n_observations": 2514,
       "profondeur_tronquee": false
     }
   },
